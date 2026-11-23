@@ -1,7 +1,7 @@
 'use client';
 import { useRouter } from 'next/navigation';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 import { validateForm } from '../../utils/validationContactForm';
 import { getSessionId } from '../../utils/session';
@@ -26,6 +26,11 @@ export default function Checkout() {
       template || ""
     );
 
+  const [isSubmittingPayment, setIsSubmittingPayment] = useState(false);
+  // React's state update is async, so a rapid double-click can fire the
+  // handler twice before the re-render disables the button. A ref flips
+  // synchronously, so it's the actual guard; state only drives the UI.
+  const isSubmittingRef = useRef(false);
   const [deliveryMethod, setDeliveryMethod] = useState('');
   const [cityQuery, setCityQuery] = useState('');
   const [filteredCities, setFilteredCities] = useState([]);
@@ -228,6 +233,8 @@ const showLoader = (message = 'Переходимо на оплату...') => {
 const handleWayforpayClick = async () => {
   console.log('🟡 Клік по кнопці WayForPay');
 
+  if (isSubmittingRef.current) return; // захист від подвійного кліку / повторної відправки
+
   const formValues = { firstName, lastName, email, phone };
   const validationErrors = validateForm(formValues);
   if (Object.keys(validationErrors).length > 0) {
@@ -235,6 +242,9 @@ const handleWayforpayClick = async () => {
     console.warn('⚠️ Помилки у формі:', validationErrors);
     return;
   }
+
+  isSubmittingRef.current = true;
+  setIsSubmittingPayment(true);
 
   const order = {
     firstName,
@@ -318,6 +328,8 @@ const handleWayforpayClick = async () => {
   } catch (error) {
     console.error('❌ Помилка під час ініціації оплати:', error);
     alert('Не вдалося ініціювати оплату через WayForPay.');
+    isSubmittingRef.current = false;
+    setIsSubmittingPayment(false);
   }
 };
 
@@ -419,14 +431,19 @@ const handleWayforpayClick = async () => {
   };
   
   const handleOrderWithoutPayment = async () => {
+    if (isSubmittingRef.current) return;
+
     const formValues = { firstName, lastName, email, phone };
     const validationErrors = validateForm(formValues);
-  
+
     if (Object.keys(validationErrors).length > 0) {
       setErrors(validationErrors);
       return;
     }
-  
+
+    isSubmittingRef.current = true;
+    setIsSubmittingPayment(true);
+
     const order = {
       firstName,
       lastName,
@@ -442,7 +459,7 @@ const handleWayforpayClick = async () => {
       paymentMethod: 'no-payment',
       sessionId,
     };
-  
+
     try {
       // Надсилаємо на бекенд (наприклад, у базу і на email)
       const res = await fetch(`${BACKEND_URL}/api/orders`, {
@@ -450,18 +467,23 @@ const handleWayforpayClick = async () => {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(order),
       });
-  
+
       if (!res.ok) throw new Error('Не вдалося надіслати замовлення без оплати');
-  
+
       alert('✅ Ваше замовлення прийнято! Очікуйте дзвінка 📞');
       resetForm(); // 🧹 Очищення форми
     } catch (error) {
       console.error('❌ Помилка при замовленні без оплати:', error);
       alert('Помилка при оформленні. Спробуйте пізніше.');
+    } finally {
+      isSubmittingRef.current = false;
+      setIsSubmittingPayment(false);
     }
   };
 
   const handleCryptoPayment = async () => {
+    if (isSubmittingRef.current) return;
+
     const formValues = { firstName, lastName, email, phone };
     const validationErrors = validateForm(formValues);
 
@@ -469,6 +491,9 @@ const handleWayforpayClick = async () => {
       setErrors(validationErrors);
       return;
     }
+
+    isSubmittingRef.current = true;
+    setIsSubmittingPayment(true);
 
     const order = {
       firstName,
@@ -542,6 +567,9 @@ const handleWayforpayClick = async () => {
     } catch (error) {
       console.error('❌ Error with crypto payment order:', error);
       alert(checkoutTranslations.cryptoError || 'Помилка при оформленні замовлення. Спробуйте пізніше.');
+    } finally {
+      isSubmittingRef.current = false;
+      setIsSubmittingPayment(false);
     }
   };
   
@@ -788,27 +816,30 @@ const handleWayforpayClick = async () => {
           <button
             type="button"
             onClick={handleCryptoPayment}
-            className="bg-purple-600 hover:bg-purple-700 text-white px-6 py-2 rounded-xl shadow flex items-center gap-2"
+            disabled={isSubmittingPayment}
+            className="bg-purple-600 hover:bg-purple-700 text-white px-6 py-2 rounded-xl shadow flex items-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
           >
-            💰 {checkoutTranslations.cryptoButton || 'Order with Crypto Payment'}
+            💰 {isSubmittingPayment ? 'Обробка...' : (checkoutTranslations.cryptoButton || 'Order with Crypto Payment')}
           </button>
         ) : (
           <button
             type="button"
             onClick={handleWayforpayClick}
-            className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-xl shadow flex items-center gap-2"
+            disabled={isSubmittingPayment}
+            className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-xl shadow flex items-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
           >
             <FiCreditCard />
-            {t.payButton || 'Pay'}
+            {isSubmittingPayment ? 'Обробка...' : (t.payButton || 'Pay')}
           </button>
         )}
 
         <button
           type="button"
           onClick={handleOrderWithoutPayment}
-          className="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-xl shadow flex items-center gap-2"
+          disabled={isSubmittingPayment}
+          className="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-xl shadow flex items-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
         >
-          📞 {t.contactManager || "Contact a manager"}
+          📞 {isSubmittingPayment ? 'Обробка...' : (t.contactManager || "Contact a manager")}
         </button>
       </div>
     </div>
