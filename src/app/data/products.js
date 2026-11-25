@@ -11143,26 +11143,7 @@ const products = [
       "/Dress/Satin Slip Dress/6.webp",
       "/Dress/Satin Slip Dress/7.webp",
       "/Dress/Satin Slip Dress/8.webp",
-      "/Dress/Satin Slip Dress/9.webp",
-      "/Dress/Satin Slip Dress/1.webp",
-      "/Dress/Satin Slip Dress/2.webp",
-      "/Dress/Satin Slip Dress/3.webp",
-      "/Dress/Satin Slip Dress/4.webp"
-    ],
-    "colorImages": [
-      [
-        "/Dress/Satin Slip Dress/5.webp",
-        "/Dress/Satin Slip Dress/6.webp",
-        "/Dress/Satin Slip Dress/7.webp",
-        "/Dress/Satin Slip Dress/8.webp",
-        "/Dress/Satin Slip Dress/9.webp"
-      ],
-      [
-        "/Dress/Satin Slip Dress/1.webp",
-        "/Dress/Satin Slip Dress/2.webp",
-        "/Dress/Satin Slip Dress/3.webp",
-        "/Dress/Satin Slip Dress/4.webp"
-      ]
+      "/Dress/Satin Slip Dress/9.webp"
     ],
     "sizes": [
       "XS",
@@ -11184,8 +11165,7 @@ const products = [
           "• Hem decorated with a wide lace insert adding lightness and elegance"
         ],
         "colors": [
-          "black",
-          "khaki"
+          "black"
         ]
       },
       "FR": {
@@ -11215,8 +11195,7 @@ const products = [
           "• Низ сукні прикрашений широкою вставкою з мережива для легкості та елегантності"
         ],
         "colors": [
-          "чорна",
-          "хакі"
+          "чорна"
         ]
       },
       "RU": {
