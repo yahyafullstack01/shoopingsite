@@ -11959,10 +11959,6 @@
     "image": "/Dress/Woolen trapeze dress/10.webp",
     "images": [
       "/Dress/Woolen trapeze dress/11.webp",
-      "/Dress/Woolen trapeze dress/6.webp",
-      "/Dress/Woolen trapeze dress/7.webp",
-      "/Dress/Woolen trapeze dress/8.webp",
-      "/Dress/Woolen trapeze dress/9.webp",
       "/Dress/Woolen trapeze dress/1.webp",
       "/Dress/Woolen trapeze dress/2.webp",
       "/Dress/Woolen trapeze dress/3.webp",
@@ -11973,12 +11969,6 @@
       [
         "/Dress/Woolen trapeze dress/10.webp",
         "/Dress/Woolen trapeze dress/11.webp"
-      ],
-      [
-        "/Dress/Woolen trapeze dress/6.webp",
-        "/Dress/Woolen trapeze dress/7.webp",
-        "/Dress/Woolen trapeze dress/8.webp",
-        "/Dress/Woolen trapeze dress/9.webp"
       ],
       [
         "/Dress/Woolen trapeze dress/1.webp",
@@ -12003,7 +11993,6 @@
         "color": "gray",
         "colors": [
           "gray",
-          "cornflower blue",
           "jeans"
         ]
       },
@@ -12014,7 +12003,6 @@
         "color": "gris",
         "colors": [
           "gris",
-          "bleu bleuet",
           "jeans"
         ]
       },
@@ -12029,7 +12017,6 @@
         "color": "сірий",
         "colors": [
           "сірий",
-          "васильковий",
           "джинсовий"
         ]
       }
