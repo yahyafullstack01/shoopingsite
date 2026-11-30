@@ -46,17 +46,33 @@ module.exports = {
     const productsPath = path.join(process.cwd(), 'src/app/data/products.json');
     const products = JSON.parse(fs.readFileSync(productsPath, 'utf8'));
 
-    const productPaths = products.map((p) => {
+    // Home + product pages also exist at /en and /ru (see plan:
+    // locale-prefixed SEO routing) — list all 3 URLs per page so Google
+    // can discover and index each language version.
+    const LOCALE_PREFIXES = ['', '/en', '/ru'];
+
+    const productPaths = products.flatMap((p) => {
       const name = p?.translations?.EN?.name || p?.name || 'product';
       const slugName = slugify(name);
       const slug = slugName ? `${p.id}-${slugName}` : String(p.id);
-      return { loc: `/product/${slug}`, changefreq: 'weekly', priority: 0.8 };
+      return LOCALE_PREFIXES.map((prefix) => ({
+        loc: `${prefix}/product/${slug}`,
+        changefreq: 'weekly',
+        priority: 0.8,
+      }));
     });
+
+    const homePaths = LOCALE_PREFIXES.filter(Boolean).map((prefix) => ({
+      loc: prefix,
+      changefreq: 'daily',
+      priority: 1,
+    }));
 
     return [
       { loc: '/All-products', changefreq: 'daily', priority: 0.9 },
       { loc: '/contact', changefreq: 'monthly', priority: 0.6 },
       { loc: '/new-products', changefreq: 'daily', priority: 0.8 },
+      ...homePaths,
       ...productPaths,
     ];
   },

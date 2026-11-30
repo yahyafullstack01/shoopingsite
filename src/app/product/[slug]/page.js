@@ -1,29 +1,15 @@
-import { readFile } from "fs/promises";
-import path from "path";
 import { notFound, redirect } from "next/navigation";
 import {
   generateProductSchema,
   generateBreadcrumbSchema,
 } from "../../seo/product-schema";
-import { getProductSlug, getProductIdFromSlug } from "../../utils/productSlug";
+import { buildProductMetadata, getBreadcrumbLabels } from "../../seo/product-metadata";
+import { getProductSlug } from "../../utils/productSlug";
+import { loadProducts, findProductBySlug } from "../../utils/loadProducts";
 import Layout from "../../components/Layout";
 import ProductPageClient from "./ProductPageClient";
 
-const PRODUCTS_JSON = path.join(process.cwd(), "src/app/data/products.json");
 const SITE_URL = "https://www.latore.store";
-
-async function loadProducts() {
-  const raw = await readFile(PRODUCTS_JSON, "utf8");
-  return JSON.parse(raw);
-}
-
-async function findProductBySlug(slug) {
-  const id = getProductIdFromSlug(slug);
-  if (!id) return null;
-  const products = await loadProducts();
-  const product = products.find((p) => String(p.id) === String(id));
-  return product ? { product, products } : null;
-}
 
 export async function generateStaticParams() {
   const products = await loadProducts();
@@ -36,29 +22,7 @@ export async function generateMetadata({ params }) {
   if (!found) return {};
 
   const { product } = found;
-  const name = product.translations?.EN?.name || product.name;
-  const descriptionRaw = product.translations?.EN?.description;
-  const description = Array.isArray(descriptionRaw)
-    ? descriptionRaw[0]
-    : descriptionRaw || `${name} — Latore Atelier`;
-  const canonicalSlug = getProductSlug(product);
-  const canonicalUrl = `${SITE_URL}/product/${canonicalSlug}`;
-  const image = product.image
-    ? `${SITE_URL}${typeof product.image === "string" ? product.image : ""}`
-    : `${SITE_URL}/logo-social.jpg`;
-
-  return {
-    title: `${name} | Latore Atelier`,
-    description,
-    alternates: { canonical: canonicalUrl },
-    openGraph: {
-      title: `${name} | Latore Atelier`,
-      description,
-      url: canonicalUrl,
-      type: "website",
-      images: [{ url: image, width: 1200, height: 1500 }],
-    },
-  };
+  return buildProductMetadata(product, "uk");
 }
 
 export default async function ProductPage({ params }) {
@@ -75,12 +39,13 @@ export default async function ProductPage({ params }) {
     redirect(`/product/${canonicalSlug}`);
   }
 
-  const productSchema = generateProductSchema(product, "EN");
+  const breadcrumbLabels = getBreadcrumbLabels("uk");
+  const productSchema = generateProductSchema(product, "UA");
   const breadcrumbSchema = generateBreadcrumbSchema([
-    { name: "Home", url: SITE_URL },
-    { name: "All products", url: `${SITE_URL}/All-products` },
+    { name: breadcrumbLabels.home, url: SITE_URL },
+    { name: breadcrumbLabels.allProducts, url: `${SITE_URL}/All-products` },
     {
-      name: product.translations?.EN?.name || product.name,
+      name: product.translations?.UA?.name || product.name,
       url: `${SITE_URL}/product/${canonicalSlug}`,
     },
   ]);

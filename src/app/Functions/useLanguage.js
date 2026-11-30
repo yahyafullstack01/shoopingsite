@@ -16,21 +16,25 @@ function readSavedLanguage() {
   if (typeof window === "undefined") return null;
   try {
     const saved = localStorage.getItem(LANG_KEY);
-    if (saved === "EN" || saved === "UA") return saved;
+    if (saved === "EN" || saved === "UA" || saved === "RU") return saved;
   } catch {
     /* ignore */
   }
   return null;
 }
 
-export function LanguageProvider({ children }) {
-  const [language, setLanguageState] = useState("EN");
+// initialLocale: set by RootProviders from the URL's /en or /ru segment,
+// when present it takes priority over localStorage/geolocation — a visitor
+// on a locale-prefixed route should see that locale's UI immediately,
+// not whatever was guessed last time or from their IP.
+export function LanguageProvider({ children, initialLocale }) {
+  const [language, setLanguageState] = useState(initialLocale || "EN");
   const [translations] = useState(translationsData);
 
   const setLanguage = useCallback((next) => {
     setLanguageState((prev) => {
       const value = typeof next === "function" ? next(prev) : next;
-      if (value === "EN" || value === "UA") {
+      if (value === "EN" || value === "UA" || value === "RU") {
         try {
           localStorage.setItem(LANG_KEY, value);
         } catch {
@@ -44,6 +48,11 @@ export function LanguageProvider({ children }) {
 
   // Restore saved language, or detect once via geolocation
   useEffect(() => {
+    if (initialLocale) {
+      setLanguageState(initialLocale);
+      return;
+    }
+
     const saved = readSavedLanguage();
     if (saved) {
       setLanguageState(saved);
