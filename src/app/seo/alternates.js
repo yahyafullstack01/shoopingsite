@@ -7,8 +7,13 @@
 
 const SITE_URL = "https://www.latore.store";
 
-function buildUrls(type, slug) {
-  const suffix = type === "product" ? `/product/${slug}` : "";
+function buildUrls(type, slugOrPath) {
+  const suffix =
+    type === "product"
+      ? `/product/${slugOrPath}`
+      : type === "path"
+        ? slugOrPath // e.g. "/All-products" — already a full root-relative path
+        : "";
   return {
     uk: `${SITE_URL}${suffix}`,
     en: `${SITE_URL}/en${suffix}`,
@@ -17,12 +22,15 @@ function buildUrls(type, slug) {
 }
 
 /**
- * @param {"home"|"product"} type
+ * @param {"home"|"product"|"path"} type - "path" is the generic case: any
+ *   catalog-type page identified by its root-relative UA path, e.g.
+ *   getAlternates("path", "en", "/All-products").
  * @param {"uk"|"en"|"ru"} locale - the locale of the page calling this
- * @param {string} [slug] - required when type === "product"
+ * @param {string} [slugOrPath] - product slug when type === "product",
+ *   or the root-relative path (e.g. "/All-products") when type === "path"
  */
-export function getAlternates(type, locale, slug) {
-  const urls = buildUrls(type, slug);
+export function getAlternates(type, locale, slugOrPath) {
+  const urls = buildUrls(type, slugOrPath);
   return {
     canonical: urls[locale],
     languages: {

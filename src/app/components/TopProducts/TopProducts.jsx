@@ -4,6 +4,7 @@ import { useState, useMemo } from "react";
 import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { useLanguage } from "../../Functions/useLanguage";
+import { useLocalePrefix, withLocale } from "../../utils/localePath";
 import products from "../../data/products";
 import { PRIORITY_TOP, prioritizeByIds } from "../../utils/priorities";
 import ProductCard from "../products/ProductCard";
@@ -27,6 +28,7 @@ const dedupeById = (list) => {
 
 export default function TopProducts() {
   const router = useRouter();
+  const localePrefix = useLocalePrefix();
   const { language, translateList } = useLanguage();
   const menuItems = translateList("home", "top_products") || [];
   const pageTranslations = translateList("home", "topProductsPage") || {};
@@ -156,7 +158,7 @@ export default function TopProducts() {
         </h2>
         <button
           type="button"
-          onClick={() => router.push("/Top-products")}
+          onClick={() => router.push(withLocale(localePrefix, "/Top-products"))}
           className="text-sm font-medium text-black hover:underline dark:text-white sm:text-base"
         >
           {menuItems[1] || "View All →"}

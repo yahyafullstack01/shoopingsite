@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import products from "../../data/products";
 import { PRIORITY_NEW, prioritizeByIds } from "../../utils/priorities";
 import { useLanguage } from "../../Functions/useLanguage";
+import { useLocalePrefix, withLocale } from "../../utils/localePath";
 import ProductCard from "../products/ProductCard";
 const ProductBanner = dynamic(() => import("../products/ProductBanner"));
 const QuickAddModal = dynamic(() => import("../QuickAddModal/QuickAddModal"));
@@ -17,6 +18,7 @@ const getId = (p) => Number(p?.id ?? p?._id ?? p?.productId);
 
 const NewArrivals = () => {
   const router = useRouter();
+  const localePrefix = useLocalePrefix();
   const [visibleCount, setVisibleCount] = useState(10);
   const { language, translateList } = useLanguage();
   const newArrivalsData = translateList("home", "newArrivals") || {};
@@ -153,7 +155,7 @@ const NewArrivals = () => {
         </h2>
         <button
           type="button"
-          onClick={() => router.push("/new-products")}
+          onClick={() => router.push(withLocale(localePrefix, "/new-products"))}
           className="text-sm font-medium text-black hover:underline dark:text-white sm:text-base"
         >
           {newArrivalsData.viewAll || "View All →"}

@@ -68,11 +68,18 @@ module.exports = {
       priority: 1,
     }));
 
+    // All-products, Top-products, new-products also exist at /en and /ru
+    // (Phase 2 of the locale-prefixed SEO routing plan).
+    const catalogPaths = LOCALE_PREFIXES.flatMap((prefix) => [
+      { loc: `${prefix}/All-products`, changefreq: 'daily', priority: 0.9 },
+      { loc: `${prefix}/Top-products`, changefreq: 'daily', priority: 0.8 },
+      { loc: `${prefix}/new-products`, changefreq: 'daily', priority: 0.8 },
+    ]);
+
     return [
-      { loc: '/All-products', changefreq: 'daily', priority: 0.9 },
       { loc: '/contact', changefreq: 'monthly', priority: 0.6 },
-      { loc: '/new-products', changefreq: 'daily', priority: 0.8 },
       ...homePaths,
+      ...catalogPaths,
       ...productPaths,
     ];
   },

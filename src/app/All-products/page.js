@@ -3,26 +3,12 @@ import path from "path";
 import { redirect } from "next/navigation";
 import { filterAndSortProducts, productMatchesQuery } from "../utils/products";
 import CatalogPageClient from "./CatalogPageClient";
-import seoConfig from "../../../next-seo.config";
+import { buildAllProductsMetadata } from "../seo/catalog-metadata";
 
 const PRODUCTS_JSON = path.join(process.cwd(), "src/app/data/products.json");
 const PAGE_SIZE = 12;
 
-const seo = seoConfig.allProducts;
-
-export const metadata = {
-  title: seo.title,
-  description: seo.description,
-  alternates: { canonical: seo.canonical },
-  robots: seo.robots,
-  openGraph: {
-    title: seo.openGraph.title,
-    description: seo.openGraph.description,
-    url: seo.openGraph.url,
-    type: seo.openGraph.type || "website",
-    images: seo.openGraph.images,
-  },
-};
+export const metadata = buildAllProductsMetadata("uk");
 
 function slimTranslations(translations) {
   if (!translations || typeof translations !== "object") return undefined;
@@ -79,8 +65,10 @@ function searchParamsToURLSearchParams(sp) {
   return q;
 }
 
-export default async function Products({ searchParams }) {
-  const sp = await searchParams;
+// Shared by both the UA route (this file) and the /en, /ru locale routes
+// (src/app/(locale-routes)/[locale]/All-products/page.js) — avoids
+// duplicating the ~80-line filter/pagination logic per locale.
+export async function buildCatalogData(sp) {
   const raw = JSON.parse(await readFile(PRODUCTS_JSON, "utf8"));
   const mapped = raw.map(mapRowForCatalog);
 
@@ -138,12 +126,6 @@ export default async function Products({ searchParams }) {
   );
   const safePage = Math.min(pageNum, totalPages);
 
-  if (pageNum !== safePage) {
-    const q = searchParamsToURLSearchParams(sp);
-    q.set("page", String(safePage));
-    redirect(`/All-products?${q.toString()}`);
-  }
-
   const productParam = sp?.product;
   const prefetchedProduct =
     productParam != null && productParam !== ""
@@ -155,6 +137,20 @@ export default async function Products({ searchParams }) {
     safePage * PAGE_SIZE
   );
 
+  return { pool, totalPages, pageNum, safePage, catalogPageItems, prefetchedProduct };
+}
+
+export default async function Products({ searchParams }) {
+  const sp = await searchParams;
+  const { pool, totalPages, pageNum, safePage, catalogPageItems, prefetchedProduct } =
+    await buildCatalogData(sp);
+
+  if (pageNum !== safePage) {
+    const q = searchParamsToURLSearchParams(sp);
+    q.set("page", String(safePage));
+    redirect(`/All-products?${q.toString()}`);
+  }
+
   return (
     <CatalogPageClient
       catalogPool={pool}
@@ -164,3 +160,5 @@ export default async function Products({ searchParams }) {
     />
   );
 }
+
+export { searchParamsToURLSearchParams };

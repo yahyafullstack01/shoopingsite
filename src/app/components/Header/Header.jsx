@@ -10,9 +10,15 @@ import { useLanguage } from "../../Functions/useLanguage";
 import { useRouter } from "next/navigation"
 import CartIcon from "../CartIcon/CartIcon";
 import HeaderSearch from "./HeaderSearch";
+import { useLocalePrefix, withLocale } from "../../utils/localePath";
 const Header = React.memo(({ isDarkMode, toggleDarkMode }) => {
   const { translateList, language, setLanguage } = useLanguage();
   const menuItems = translateList("home", "header") || [];
+  // Only "/" and "/All-products" have real /en, /ru destinations today —
+  // every other link below (favorites, contact, Conditions, black-friday,
+  // #about) intentionally stays unprefixed. See locale-prefixed SEO
+  // routing plan, Phase 2 §5.
+  const localePrefix = useLocalePrefix();
  
 
  const toggleLanguage = () => {
@@ -65,7 +71,7 @@ const [count, setCount] = useState(0);
     return () => window.removeEventListener('storage', handleStorageChange);
   }, []);
   const handleCategoryClick = (categoryPath) => {
-    router.push(`/All-products?category=${categoryPath}`, { scroll: true });
+    router.push(`${withLocale(localePrefix, "/All-products")}?category=${categoryPath}`, { scroll: true });
     setIsDesktopCategoriesOpen(false);
     setIsMobileCategoriesOpen(false);
     setIsCategoriesOpen(false);
@@ -116,7 +122,7 @@ useEffect(() => {
            <Head>
              <link rel="preload" as="image" href="/light-logo.avif" type="image/avif" media="(max-width: 480px)" />
            </Head>
-           <Link href="/" aria-label="Home">
+           <Link href={withLocale(localePrefix, "/")} aria-label="Home">
              <span className="sr-only">Latore Atelier</span>
              <Image
                src="/light-logo.avif"
@@ -160,7 +166,7 @@ useEffect(() => {
          <nav aria-label="Main Navigation" className="hidden lg:flex items-center space-x-4 lg:space-x-6">
            <ul className="flex space-x-4 text-xs sm:text-sm md:text-base lg:text-lg" role="menubar">
              <li className="min-w-[80px] text-center" role="menuitem">
-               <Link href="/" aria-label={`Go to ${menuItems[0]} page`}>
+               <Link href={withLocale(localePrefix, "/")} aria-label={`Go to ${menuItems[0]} page`}>
                  {menuItems[0]}
                </Link>
              </li>
@@ -244,7 +250,7 @@ useEffect(() => {
   aria-label="Toggle Language"
   className=" p-1 sm:p-2 rounded-full border border-gray-300 dark:border-gray-700 bg-white dark:bg-black hover:bg-gray-100 dark:hover:bg-gray-700 transition text-[11px] sm:text-sm font-semibold flex items-center justify-center"
 >
-  {language === "EN" ? "EN 🇬🇧" : "UA 🇺🇦"}
+  {language === "EN" ? "EN 🇬🇧" : language === "RU" ? "RU 🇷🇺" : "UA 🇺🇦"}
 </button>
 
    
@@ -285,7 +291,7 @@ useEffect(() => {
                aria-label={`Switch language, current language is ${language}`}
                className="p-1 sm:p-2 rounded-full border border-gray-300 hover:bg-gray-200 dark:border-gray-700 dark:hover:bg-gray-600 transition duration-300 text-xs sm:text-sm md:text-base lg:text-lg flex items-center justify-center"
              >
-                {language === "EN" ? "🇬🇧 EN" : "🇺🇦 UA"}
+                {language === "EN" ? "🇬🇧 EN" : language === "RU" ? "🇷🇺 RU" : "🇺🇦 UA"}
              </button>
              <button
                onClick={() => toggleDarkMode(!isDarkMode)}
@@ -298,7 +304,7 @@ useEffect(() => {
    
            <ul className="flex flex-col items-start space-y-4 p-6 text-xs sm:text-sm md:text-base lg:text-lg" role="menubar">
            <li className="text-center" role="menuitem">
-               <Link href="/" aria-label={`Go to ${menuItems[0]} page`}>
+               <Link href={withLocale(localePrefix, "/")} aria-label={`Go to ${menuItems[0]} page`}>
                  {menuItems[0]}
                </Link>
              </li>

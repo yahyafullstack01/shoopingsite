@@ -1,8 +1,8 @@
 import { readFile } from "fs/promises";
 import path from "path";
-import seoConfig from "../../../next-seo.config";
 import { PRIORITY_NEW, prioritizeByIds } from "../utils/priorities";
 import { getProductImageSrc } from "../utils/productData";
+import { buildNewProductsMetadata } from "../seo/catalog-metadata";
 import NewProductsPageClient from "./NewProductsPageClient";
 
 const PRODUCTS_JSON = path.join(process.cwd(), "src/app/data/products.json");
@@ -47,7 +47,9 @@ function mapRowForNewArrivals(p) {
   };
 }
 
-function generateNewProductsJsonLd(products) {
+// localePrefix: "" for the UA route, "/en" or "/ru" for the locale routes —
+// keeps the ItemList URLs pointing at the actual page the visitor is on.
+function generateNewProductsJsonLd(products, localePrefix = "") {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -58,7 +60,7 @@ function generateNewProductsJsonLd(products) {
       return {
         "@type": "ListItem",
         position: index + 1,
-        url: `https://www.latore.store/new-products?product=${product.id}`,
+        url: `https://www.latore.store${localePrefix}/new-products?product=${product.id}`,
         name,
         image: {
           "@type": "ImageObject",
@@ -71,24 +73,11 @@ function generateNewProductsJsonLd(products) {
   };
 }
 
-const seo = seoConfig.newProducts;
+export const metadata = buildNewProductsMetadata("uk");
 
-export const metadata = {
-  title: seo.title,
-  description: seo.description,
-  alternates: { canonical: seo.canonical },
-  robots: seo.robots,
-  openGraph: {
-    title: seo.openGraph.title,
-    description: seo.openGraph.description,
-    url: seo.openGraph.url,
-    type: seo.openGraph.type || "website",
-    images: seo.openGraph.images,
-  },
-};
-
-export default async function NewProductsPage({ searchParams }) {
-  const sp = await searchParams;
+// Shared by both the UA route (this file) and the /en, /ru locale routes
+// (src/app/(locale-routes)/[locale]/new-products/page.js).
+export async function buildNewProductsData(sp) {
   const raw = JSON.parse(await readFile(PRODUCTS_JSON, "utf8"));
 
   const newProductsRaw = raw.filter((p) => p.isNew === true);
@@ -101,6 +90,14 @@ export default async function NewProductsPage({ searchParams }) {
       ? raw.find((p) => String(p.id) === String(productParam)) ?? null
       : null;
 
+  return { newProducts, prefetchedProduct };
+}
+
+export { generateNewProductsJsonLd };
+
+export default async function NewProductsPage({ searchParams }) {
+  const sp = await searchParams;
+  const { newProducts, prefetchedProduct } = await buildNewProductsData(sp);
   const jsonLd = generateNewProductsJsonLd(newProducts);
 
   return (
