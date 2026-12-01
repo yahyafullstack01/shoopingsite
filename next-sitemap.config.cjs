@@ -11,6 +11,7 @@ module.exports = {
     '/success',
     '/payment-success',
     '/favorites',
+    '/black-friday', // sale ended, now just redirects to /All-products
   ],
 
   robotsTxtOptions: {
@@ -18,7 +19,7 @@ module.exports = {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/Cart', '/Checkout', '/success', '/payment-success', '/favorites'],
+        disallow: ['/Cart', '/Checkout', '/success', '/payment-success', '/favorites', '/black-friday'],
       },
     ],
   },

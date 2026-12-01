@@ -291,7 +291,7 @@
       ],
       "SizeCatalogue": [ "All", "S", "M", "L", "XL" ],
       "Categories": [
-        "All", "BLACK FRIDAY %", "New", "Top products", "Costumes", "Dresses", "Shirts", "Skirts", 
+        "All", "New", "Top products", "Costumes", "Dresses", "Shirts", "Skirts",
         "Sweaters",  "Pants", "Jackets", "Tops", "Outerwear", "Shorts "
       ],
       "PaginatedProducts": ["Prev", "Next"]
@@ -602,7 +602,7 @@
       ],
       "SizeCatalogue": [ "Усі", "S", "M", "L", "XL" ],
       "Categories": [
-        "Усі", "BLACK FRIDAY %", "Новинки", "Топ продажів", "Костюми", "Сукні", "Сорочки", "Спідниці", 
+        "Усі", "Новинки", "Топ продажів", "Костюми", "Сукні", "Сорочки", "Спідниці",
         "Светри", "Брюки", "Жакети", "Топи", "Верхній одяг", "Шорти"
       ],
       "PaginatedProducts": ["Попередня", "Наступна"]
@@ -935,7 +935,7 @@
       ],
       "SizeCatalogue": ["Все", "S", "M", "L", "XL"],
       "Categories": [
-        "Все", "BLACK FRIDAY %", "Новинки", "Топ продаж", "Костюмы", "Платья", "Рубашки", "Юбки",
+        "Все", "Новинки", "Топ продаж", "Костюмы", "Платья", "Рубашки", "Юбки",
         "Свитеры", "Брюки", "Жакеты", "Топы", "Верхняя одежда", "Шорты"
       ],
       "PaginatedProducts": ["Назад", "Далее"]

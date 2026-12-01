@@ -77,16 +77,11 @@ export default function Hero() {
     () => [
       {
         type: "image",
-        src: "/hoom/bannerblack1.webp?v=11",
-        mobileSrc: "/hoom/bannerblack1-mobile.webp?v=11",
-        alt: "Latore Black Friday banner",
-        // Same HTML type on mobile + desktop (text-free art)
-        overlay: "bf",
-        title: "Black Friday",
-        titleAccent: "%",
-        subtitle: "[ ЗНИЖКИ ДО -25% ДО КІНЦЯ ЛИСТОПАДА ]",
+        src: "/hoom/AutumnCollection-desk.webp?v=1",
+        mobileSrc: "/hoom/AutumnCollection-mobile.webp?v=1",
+        alt: "Latore Autumn Collection banner",
         ctaText: t[4],
-        ctaHref: "/black-friday",
+        ctaHref: "/All-products",
         fit: "cover",
         focus: "center",
         fitMobile: "cover",

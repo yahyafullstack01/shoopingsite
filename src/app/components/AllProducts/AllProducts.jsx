@@ -265,10 +265,6 @@ export default function AllProducts({
               selectedCategory={categoryFromURL || ""}
               handleCategorySelect={(category) => {
                 const slug = (category || "").toLowerCase();
-                if (slug === "black-friday") {
-                  router.push("/black-friday", { scroll: true });
-                  return;
-                }
                 const p = new URLSearchParams();
                 p.set("category", slug || "all");
                 p.set("page", "1");

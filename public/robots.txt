@@ -6,6 +6,7 @@ Disallow: /Checkout
 Disallow: /success
 Disallow: /payment-success
 Disallow: /favorites
+Disallow: /black-friday
 
 # Host
 Host: https://www.latore.store/
