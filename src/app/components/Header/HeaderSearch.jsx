@@ -8,6 +8,8 @@ import { useLanguage } from "../../Functions/useLanguage";
 import products from "../../data/products";
 import { productMatchesQuery } from "../../utils/products";
 import { getProductImageSrc } from "../../utils/productData";
+import { getCategoryPath } from "../../utils/categoryTranslation";
+import { useLocalePrefix, withLocale } from "../../utils/localePath";
 
 const inputClass =
   "min-w-0 flex-1 appearance-none border-0 bg-transparent text-base outline-none ring-0 shadow-none focus:border-0 focus:outline-none focus:ring-0 sm:text-sm";
@@ -44,6 +46,7 @@ function highlightMatch(text, query) {
 
 export default function HeaderSearch({ isDarkMode }) {
   const router = useRouter();
+  const localePrefix = useLocalePrefix();
   const { language, translateList } = useLanguage();
   const searchT = translateList("home", "search");
   const t =
@@ -107,10 +110,12 @@ export default function HeaderSearch({ isDarkMode }) {
     if (id == null) return;
     const cat = categorySlug(product);
     close();
-    router.push(
-      `/All-products?category=${encodeURIComponent(cat)}&product=${id}`,
-      { scroll: true }
-    );
+    const rawPath = getCategoryPath(cat);
+    const [pathOnly, existingQuery] = rawPath.split("?");
+    const targetPath = withLocale(localePrefix, pathOnly);
+    const p = new URLSearchParams(existingQuery || "");
+    p.set("product", String(id));
+    router.push(`${targetPath}?${p.toString()}`, { scroll: true });
   };
 
   const submit = (e) => {

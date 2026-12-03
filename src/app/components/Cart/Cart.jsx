@@ -19,6 +19,16 @@ import { getCartItemDisplay, getProductImageSrc } from '../../utils/productData'
 import { getBackendBaseUrl } from '../../utils/backendUrl';
 import { isFavorite, toggleFavorite } from '../../utils/favorites';
 import products from '../../data/products';
+import { getCategoryPath } from '../../utils/categoryTranslation';
+
+function goToCategoryProductPath(category, productId) {
+  const slug = (category || 'costumes').toLowerCase();
+  const rawPath = getCategoryPath(slug);
+  const [pathOnly, existingQuery] = rawPath.split('?');
+  const p = new URLSearchParams(existingQuery || '');
+  p.set('product', String(productId));
+  return `${pathOnly}?${p.toString()}`;
+}
 
 const toNum = (v) => Number(String(v ?? '').replace(/[^\d.]/g, '')) || 0;
 
@@ -244,11 +254,8 @@ export default function Cart() {
                             <button
                               type="button"
                               onClick={() => {
-                                const category = (
-                                  item.category || 'costumes'
-                                ).toLowerCase();
                                 router.push(
-                                  `/All-products?category=${category}&product=${item.productId}`
+                                  goToCategoryProductPath(item.category, item.productId)
                                 );
                               }}
                               className="flex w-11 items-center justify-center text-neutral-900 transition hover:bg-neutral-200/40 dark:text-neutral-100 dark:hover:bg-neutral-700/40"
@@ -307,11 +314,8 @@ export default function Cart() {
                               <button
                                 type="button"
                                 onClick={() => {
-                                  const category = (
-                                    item.category || 'costumes'
-                                  ).toLowerCase();
                                   router.push(
-                                    `/All-products?category=${category}&product=${item.productId}`
+                                    goToCategoryProductPath(item.category, item.productId)
                                   );
                                 }}
                                 className="flex items-center gap-2 text-sm font-medium text-neutral-900 transition hover:text-black dark:text-neutral-100 dark:hover:text-white"

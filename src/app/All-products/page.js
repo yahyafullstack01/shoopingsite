@@ -1,9 +1,10 @@
 import { readFile } from "fs/promises";
 import path from "path";
-import { redirect } from "next/navigation";
+import { redirect, permanentRedirect } from "next/navigation";
 import { filterAndSortProducts, productMatchesQuery } from "../utils/products";
 import CatalogPageClient from "./CatalogPageClient";
 import { buildAllProductsMetadata } from "../seo/catalog-metadata";
+import { dedicatedCategoryKeys } from "../utils/categoryTranslation";
 
 const PRODUCTS_JSON = path.join(process.cwd(), "src/app/data/products.json");
 const PAGE_SIZE = 12;
@@ -142,6 +143,19 @@ export async function buildCatalogData(sp) {
 
 export default async function Products({ searchParams }) {
   const sp = await searchParams;
+
+  // Categories with a dedicated page (src/app/[category]/page.js) now own
+  // the canonical URL — permanently redirect the old ?category= links so
+  // Google consolidates ranking signal there instead of treating this as
+  // duplicate content.
+  const categoryParam = (sp?.category ?? "").toString().toLowerCase();
+  if (dedicatedCategoryKeys.includes(categoryParam)) {
+    const q = searchParamsToURLSearchParams(sp);
+    q.delete("category");
+    const qs = q.toString();
+    permanentRedirect(`/${categoryParam}${qs ? `?${qs}` : ""}`);
+  }
+
   const { pool, totalPages, pageNum, safePage, catalogPageItems, prefetchedProduct } =
     await buildCatalogData(sp);
 

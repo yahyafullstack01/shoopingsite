@@ -11,6 +11,7 @@ import { useRouter } from "next/navigation"
 import CartIcon from "../CartIcon/CartIcon";
 import HeaderSearch from "./HeaderSearch";
 import { useLocalePrefix, withLocale } from "../../utils/localePath";
+import { getCategoryPath } from "../../utils/categoryTranslation";
 const Header = React.memo(({ isDarkMode, toggleDarkMode }) => {
   const { translateList, language, setLanguage } = useLanguage();
   const menuItems = translateList("home", "header") || [];
@@ -44,7 +45,7 @@ const [isMobileCategoriesOpen, setIsMobileCategoriesOpen] = useState(false);
     { name: menuItems[5], path: "" }, 
     { name: menuItems[6], path: "costumes" },
     { name: menuItems[7], path: "dresses" },
-    {name: menuItems[8], path: "Shirts"},
+    {name: menuItems[8], path: "shirts"},
     { name: menuItems[9], path: "skirts" },
     { name: menuItems[10], path: "sweaters" },
     { name: menuItems[11], path: "pants" },
@@ -71,7 +72,8 @@ const [count, setCount] = useState(0);
     return () => window.removeEventListener('storage', handleStorageChange);
   }, []);
   const handleCategoryClick = (categoryPath) => {
-    router.push(`${withLocale(localePrefix, "/All-products")}?category=${categoryPath}`, { scroll: true });
+    const slug = (categoryPath || "").toLowerCase();
+    router.push(withLocale(localePrefix, getCategoryPath(slug)), { scroll: true });
     setIsDesktopCategoriesOpen(false);
     setIsMobileCategoriesOpen(false);
     setIsCategoriesOpen(false);

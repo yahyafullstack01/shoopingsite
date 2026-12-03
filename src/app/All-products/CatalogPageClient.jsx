@@ -13,6 +13,9 @@ export default function CatalogPageClient({
   catalogTotalPages,
   catalogPageItems,
   prefetchedProduct,
+  category,
+  categoryMode,
+  basePath,
 }) {
   return (
     <div className="transition-colors">
@@ -22,6 +25,9 @@ export default function CatalogPageClient({
           catalogTotalPages={catalogTotalPages}
           catalogPageItems={catalogPageItems}
           prefetchedProduct={prefetchedProduct}
+          category={category}
+          categoryMode={categoryMode}
+          basePath={basePath}
         />
       </Layout>
     </div>

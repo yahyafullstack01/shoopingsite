@@ -77,10 +77,34 @@ module.exports = {
       { loc: `${prefix}/new-products`, changefreq: 'daily', priority: 0.8 },
     ]);
 
+    // 10 real category pages (Phase 3) × 3 locales — priority scaled
+    // roughly by product count (dresses/costumes highest, shorts/outerwear
+    // lowest, measured this session).
+    const CATEGORY_PRIORITY = {
+      dresses: 0.9,
+      costumes: 0.9,
+      pants: 0.8,
+      skirts: 0.8,
+      shirts: 0.8,
+      jackets: 0.8,
+      tops: 0.7,
+      sweaters: 0.7,
+      outerwear: 0.6,
+      shorts: 0.6,
+    };
+    const categoryPaths = LOCALE_PREFIXES.flatMap((prefix) =>
+      Object.entries(CATEGORY_PRIORITY).map(([slug, priority]) => ({
+        loc: `${prefix}/${slug}`,
+        changefreq: 'daily',
+        priority,
+      }))
+    );
+
     return [
       { loc: '/contact', changefreq: 'monthly', priority: 0.6 },
       ...homePaths,
       ...catalogPaths,
+      ...categoryPaths,
       ...productPaths,
     ];
   },

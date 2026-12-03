@@ -6,6 +6,8 @@ import Link from "next/link";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import { useLanguage } from "../../Functions/useLanguage";
 import { getProductImageSrc } from "../../utils/productData";
+import { getCategoryPath } from "../../utils/categoryTranslation";
+import { useLocalePrefix, withLocale } from "../../utils/localePath";
 import { getSessionId } from "../../utils/session";
 import { getBackendBaseUrl } from "../../utils/backendUrl";
 import {
@@ -29,6 +31,7 @@ function collectGallery(product) {
 
 export default function ProductPageClient({ product, relatedProducts = [] }) {
   const { language, translateList } = useLanguage();
+  const localePrefix = useLocalePrefix();
   const isUA = language === "UA";
 
   const [selectedColor, setSelectedColor] = useState(() => {
@@ -214,7 +217,7 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
                 <li aria-hidden>/</li>
                 <li>
                   <Link
-                    href={`/All-products?category=${String(product.category || "").toLowerCase()}`}
+                    href={withLocale(localePrefix, getCategoryPath(product.category))}
                     className="hover:underline"
                   >
                     {translatedCategory}

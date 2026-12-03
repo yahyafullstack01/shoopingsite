@@ -14,7 +14,8 @@ import {
   handleContactButtonClick
 } from "../../utils/products";
 import { useLanguage } from "../../Functions/useLanguage";
-import { translateCategory } from "../../utils/categoryTranslation";
+import { translateCategory, getCategoryPath } from "../../utils/categoryTranslation";
+import { useLocalePrefix, withLocale } from "../../utils/localePath";
 import { getSessionId } from '../../utils/session';
 import { getBackendBaseUrl } from '../../utils/backendUrl';
 import { getProductImageSrc } from "../../utils/productData";
@@ -25,14 +26,24 @@ export default function AllProducts({
   catalogTotalPages = 1,
   catalogPageItems = [],
   prefetchedProduct = null,
+  // category/categoryMode/basePath: used by the dedicated category routes
+  // (src/app/[category]/page.js and its locale variants). Defaults below
+  // preserve /All-products' exact current behavior untouched.
+  category = undefined,
+  categoryMode = "query",
+  basePath = "/All-products",
 }) {
   const { translateList, language } = useLanguage();
   const menuItems = translateList("Catalogues", "header") || [];
+  const localePrefix = useLocalePrefix();
 
   const router = useRouter();
   const searchParams = useSearchParams();
   const productId = searchParams.get("product");
-  const categoryFromURL = (searchParams.get("category") || "").toLowerCase();
+  const categoryFromURL =
+    categoryMode === "path"
+      ? (category || "").toLowerCase()
+      : (searchParams.get("category") || "").toLowerCase();
   const searchQuery = (searchParams.get("q") || "").trim();
   const searchT = translateList("home", "search");
   const searchLabels =
@@ -207,9 +218,9 @@ export default function AllProducts({
     if (pageFromUrl === pageFromUrlClamped) return;
     const p = new URLSearchParams(searchParams.toString());
     p.set("page", String(pageFromUrlClamped));
-    router.replace(`/All-products?${p.toString()}`, { scroll: false });
+    router.replace(`${basePath}?${p.toString()}`, { scroll: false });
     // eslint-disable-next-line react-hooks/exhaustive-deps -- only react to page/clamp; including searchParams would re-run on every query change
-  }, [pageFromUrl, pageFromUrlClamped, router]);
+  }, [pageFromUrl, pageFromUrlClamped, router, basePath]);
 
   const skipFilterPageResetRef = useRef(true);
   useEffect(() => {
@@ -220,15 +231,17 @@ export default function AllProducts({
     const p = new URLSearchParams(searchParams.toString());
     if (!p.get("page") || p.get("page") === "1") return;
     p.set("page", "1");
-    router.replace(`/All-products?${p.toString()}`, { scroll: false });
+    router.replace(`${basePath}?${p.toString()}`, { scroll: false });
     // eslint-disable-next-line react-hooks/exhaustive-deps -- reset page only when filters change; searchParams must not trigger (e.g. page=2 navigation)
-  }, [maxPrice, selectedSize, selectedColor, sortOrder, router]);
+  }, [maxPrice, selectedSize, selectedColor, sortOrder, router, basePath]);
 
   const onProductClick = (product) => {
     const p = new URLSearchParams(searchParams.toString());
-    p.set("category", categoryFromURL || "all");
+    if (categoryMode !== "path") {
+      p.set("category", categoryFromURL || "all");
+    }
     p.set("product", String(product.id));
-    router.push(`/All-products?${p.toString()}`, { scroll: false });
+    router.push(`${basePath}?${p.toString()}`, { scroll: false });
   };
 
   const onContactClick = (color, size, quantity) => {
@@ -245,7 +258,7 @@ export default function AllProducts({
   const handleCloseBanner = () => {
     const newParams = new URLSearchParams(searchParams.toString());
     newParams.delete("product");
-    router.push(`/All-products?${newParams.toString()}`, { scroll: false });
+    router.push(`${basePath}?${newParams.toString()}`, { scroll: false });
     setSelectedProduct(null);
   };
 
@@ -263,13 +276,19 @@ export default function AllProducts({
               selectedSize={selectedSize}
               handleSizeSelect={(size) => applySizeSelect(size, setSelectedSize)}
               selectedCategory={categoryFromURL || ""}
-              handleCategorySelect={(category) => {
-                const slug = (category || "").toLowerCase();
-                const p = new URLSearchParams();
-                p.set("category", slug || "all");
+              handleCategorySelect={(selectedCategory) => {
+                const slug = (selectedCategory || "").toLowerCase();
+                const rawTargetPath = getCategoryPath(slug);
+                // getCategoryPath already embeds "?category=X" for the
+                // query-based fallback (new/top-products); a dedicated
+                // route (/dresses) or plain /All-products needs no
+                // category param at all (absent = "all").
+                const [targetPathOnly, existingQuery] = rawTargetPath.split("?");
+                const targetPath = withLocale(localePrefix, targetPathOnly);
+                const p = new URLSearchParams(existingQuery || "");
                 p.set("page", "1");
                 if (searchQuery) p.set("q", searchQuery);
-                router.push(`/All-products?${p.toString()}`, { scroll: true });
+                router.push(`${targetPath}?${p.toString()}`, { scroll: true });
               }}
               isHorizontal={true}
             >
@@ -318,7 +337,7 @@ export default function AllProducts({
                       const p = new URLSearchParams(searchParams.toString());
                       p.delete("q");
                       p.set("page", "1");
-                      router.push(`/All-products?${p.toString()}`, {
+                      router.push(`${basePath}?${p.toString()}`, {
                         scroll: true,
                       });
                     }}
@@ -351,7 +370,7 @@ export default function AllProducts({
                 onPageChange={(next) => {
                   const p = new URLSearchParams(searchParams.toString());
                   p.set("page", String(next));
-                  router.push(`/All-products?${p.toString()}`, { scroll: false });
+                  router.push(`${basePath}?${p.toString()}`, { scroll: false });
                 }}
                 onProductClick={onProductClick}
                 onAddToCart={handleAddToCart}

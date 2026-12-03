@@ -1,4 +1,13 @@
 import { getProductImageSrc } from "../utils/productData";
+import { getCategoryPath } from "../utils/categoryTranslation";
+
+function categoryProductUrl(product) {
+  const rawPath = getCategoryPath(String(product.category || "").toLowerCase());
+  const [pathOnly, existingQuery] = rawPath.split("?");
+  const p = new URLSearchParams(existingQuery || "");
+  p.set("product", String(product.id));
+  return `https://www.latore.store${pathOnly}?${p.toString()}`;
+}
 
 const generateProductsJsonLd = (products) => {
   return {
@@ -9,7 +18,7 @@ const generateProductsJsonLd = (products) => {
       return {
       "@type": "ListItem",
       position: index + 1,
-      url: `https://www.latore.store/All-products?category=${String(product.category || "").toLowerCase()}&product=${product.id}`,
+      url: categoryProductUrl(product),
       name: product.translations?.EN?.name || "Unnamed Product", // Назва продукту
       image: {
         "@type": "ImageObject",
