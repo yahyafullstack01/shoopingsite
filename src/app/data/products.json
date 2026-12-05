@@ -8034,7 +8034,7 @@
     ],
     "translations": {
       "EN": {
-        "category": "Suits",
+        "category": "Costumes",
         "name": "Denim Set with Vest",
         "description": [
           "Structured denim in a modern interpretation. The suit combines a feminine silhouette with a subtle edge: a fitted vest with V-neckline and mini skirt with precise fit create a cohesive, striking look.",
@@ -9870,7 +9870,7 @@
     ],
     "translations": {
       "EN": {
-        "category": "New Year 2025",
+        "category": "Dresses",
         "name": "Satin Midi Slip Dress",
         "description": [
           "Thin lines, delicate satin sheen, and perfect fit create a look that feels luxurious without any extra accents.",
@@ -9887,7 +9887,7 @@
         ]
       },
       "FR": {
-        "category": "Nouvel An 2025",
+        "category": "Robes",
         "name": "Robe slip midi en satin",
         "description": [
           "Des lignes fines, une brillance satinée délicate et une coupe parfaite créent un look qui respire le luxe sans effort.",
@@ -9904,7 +9904,7 @@
         ]
       },
       "UA": {
-        "category": "New year 2025",
+        "category": "Сукні",
         "name": "Сукня комбінація-міді",
         "description": [
           "Тонкі лінії, делікатний блиск сатину та ідеальна посадка створюють образ, який виглядає дорого навіть без додаткових акцентів.",
@@ -9921,7 +9921,7 @@
         ]
       },
       "RU": {
-        "category": "Новый год 2025",
+        "category": "Платья",
         "name": "Сатиновое платье-комбинация миди",
         "description": [
           "Тонкие линии, деликатный блеск сатина и идеальная посадка создают образ, который выглядит роскошно без лишних деталей.",
