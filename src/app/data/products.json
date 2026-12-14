@@ -3602,88 +3602,6 @@
     }
   },
   {
-    "id": 342,
-    "price": 5200,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99473",
-    "size": "XS S M L XL",
-    "category": "Costumes",
-    "image": "/Costumes/Wool Skirt Suit/1.webp",
-    "images": [
-      "/Costumes/Wool Skirt Suit/2.webp",
-      "/Costumes/Wool Skirt Suit/3.webp",
-      "/Costumes/Wool Skirt Suit/4.webp",
-      "/Costumes/Wool Skirt Suit/5.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Costumes",
-        "name": "Wool Suit",
-        "description": [
-          "The Wool suit, made from 75% natural wool, is an elegant set consisting of a fitted jacket and a pleated midi skirt. Its structured silhouette and light gray shade create a refined, feminine look for the autumn-winter season.",
-          "The set consists of a fitted jacket and a midi-length skirt. The jacket features a defined shoulder line, classic lapels, and a two-button fastening. Its considered cut with shaped seams and a softly flared hem accentuates the waist and creates a feminine silhouette.",
-          "The midi skirt is finished with wide pleats that add volume and open beautifully in motion. The laconic light gray shade pairs easily with wardrobe basics and contrasting accessories.",
-          "Fabric: 75% natural wool.",
-          "Season: autumn, winter."
-        ],
-        "colors": [
-          "gray"
-        ]
-      },
-      "FR": {
-        "category": "Costumes",
-        "name": "Ensemble « Wool »",
-        "description": [
-          "L’ensemble « Wool », composé de 75 % de laine naturelle, réunit une veste cintrée et une jupe midi plissée. Sa silhouette structurée et sa nuance gris clair créent un look féminin et sobre pour la saison automne-hiver.",
-          "L’ensemble se compose d’une veste cintrée et d’une jupe midi. La veste présente une ligne d’épaules marquée, des revers classiques et une fermeture à deux boutons. Sa coupe étudiée, avec des coutures structurantes et un léger évasement vers le bas, souligne la taille et dessine une silhouette féminine.",
-          "La jupe midi est agrémentée de larges plis qui apportent du volume et s’ouvrent joliment en mouvement. La nuance gris clair épurée s’associe facilement aux pièces basiques et aux accessoires contrastants.",
-          "Tissu : 75 % laine naturelle.",
-          "Saison : automne, hiver."
-        ],
-        "colors": [
-          "gris"
-        ]
-      },
-      "UA": {
-        "category": "Костюми",
-        "name": "Костюм «Wool»",
-        "description": [
-          "Костюм «Wool» із 75% натуральної вовни — елегантний комплект із приталеного жакета та спідниці міді у складку. Структурний силует і світло-сірий відтінок створюють стриманий жіночний образ для осінньо-зимового сезону.",
-          "Комплект складається з приталеного жакета та спідниці довжини міді. Жакет має виражену лінію плечей, класичні лацкани та застібку на два ґудзики. Продуманий крій із рельєфними швами та м’яким розширенням донизу акцентує талію й формує жіночний силует.",
-          "Спідниця міді доповнена широкими складками, які додають моделі об’єму та красиво розкриваються під час руху. Лаконічний світло-сірий відтінок легко поєднується з базовими речами та контрастними аксесуарами.",
-          "Тканина: 75% натуральна вовна.",
-          "Сезон: осінь, зима."
-        ],
-        "colors": [
-          "сірий"
-        ]
-      },
-      "RU": {
-        "category": "Костюмы",
-        "name": "Костюм «Wool»",
-        "description": [
-          "Костюм «Wool» из 75% натуральной шерсти — элегантный комплект из приталенного жакета и юбки миди в складку. Структурный силуэт и светло-серый оттенок создают сдержанный женственный образ для осенне-зимнего сезона.",
-          "Комплект состоит из приталенного жакета и юбки длины миди. Жакет имеет выраженную линию плеч, классические лацканы и застежку на две пуговицы. Продуманный крой с рельефными швами и мягким расширением книзу акцентирует талию и формирует женственный силуэт.",
-          "Юбка миди дополнена широкими складками, которые добавляют модели объема и красиво раскрываются при движении. Лаконичный светло-серый оттенок легко сочетается с базовыми вещами и контрастными аксессуарами.",
-          "Ткань: 75% натуральная шерсть.",
-          "Сезон: осень, зима."
-        ],
-        "colors": [
-          "серый"
-        ]
-      }
-    }
-  },
-  {
     "id": 341,
     "price": 2100,
     "isTop": false,
@@ -3691,7 +3609,7 @@
     "isSpecialOffer": false,
     "sku": "99472",
     "size": "XS S M L XL",
-    "category": "Jackets",
+    "category": "Tops",
     "image": "/Jackets/Lui Pocket Jumper/1.webp",
     "images": [
       "/Jackets/Lui Pocket Jumper/2.webp",
@@ -3706,7 +3624,7 @@
     ],
     "translations": {
       "EN": {
-        "category": "Jackets",
+        "category": "Tops",
         "name": "Lui Pocket Jumper",
         "description": [
           "The Lui pocket jumper is a laconic design made from 75% natural wool with a soft, structured silhouette. A wide neckline, patch pockets, and minimalist cut make it a versatile foundation for an autumn-winter wardrobe.",
@@ -3720,7 +3638,7 @@
         ]
       },
       "FR": {
-        "category": "Vestes",
+        "category": "Hauts",
         "name": "Pull « Lui » à poches",
         "description": [
           "Le pull « Lui » à poches est un modèle épuré composé de 75 % de laine naturelle, à la silhouette souple et structurée. Sa large encolure, ses poches plaquées et sa coupe minimaliste en font une base polyvalente du vestiaire automne-hiver.",
@@ -3734,7 +3652,7 @@
         ]
       },
       "UA": {
-        "category": "Жакети",
+        "category": "Топи",
         "name": "Джемпер «Lui» із кишенями",
         "description": [
           "Джемпер «Lui» із кишенями — лаконічна модель із 75% натуральної вовни з м’яким, структурним силуетом. Широкий виріз, накладні кишені та мінімалістичний крій роблять його універсальною основою осінньо-зимового гардероба.",
@@ -3748,7 +3666,7 @@
         ]
       },
       "RU": {
-        "category": "Жакеты",
+        "category": "Топы",
         "name": "Джемпер «Lui» с карманами",
         "description": [
           "Джемпер «Lui» с карманами — лаконичная модель из 75% натуральной шерсти с мягким, структурным силуэтом. Широкий вырез, накладные карманы и минималистичный крой делают его универсальной основой осенне-зимнего гардероба.",
@@ -8010,96 +7928,6 @@
     }
   },
   {
-    "id": 291,
-    "price": 3650,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99422",
-    "size": "XS S M L XL",
-    "category": "Costumes",
-    "image": "/Costumes/Denim Vest Set/1.webp",
-    "images": [
-      "/Costumes/Denim Vest Set/2.webp",
-      "/Costumes/Denim Vest Set/3.webp",
-      "/Costumes/Denim Vest Set/4.webp",
-      "/Costumes/Denim Vest Set/5.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Costumes",
-        "name": "Denim Set with Vest",
-        "description": [
-          "Structured denim in a modern interpretation. The suit combines a feminine silhouette with a subtle edge: a fitted vest with V-neckline and mini skirt with precise fit create a cohesive, striking look.",
-          "Contrasting light stitching accentuates the lines, metallic buttons add character, and the dense denim holds its shape beautifully. Wear together for a total look or mix with basic shirts, tees, or knitwear.",
-          "Perfect for urban outfits, meetings, and events when you want to look stylish effortlessly.",
-          "Fabric: dense denim cotton",
-          "Details:",
-          "• Contrasting decorative stitching",
-          "• Functional pockets"
-        ],
-        "colors": [
-          "blue"
-        ]
-      },
-      "FR": {
-        "category": "Costumes",
-        "name": "Ensemble denim avec gilet",
-        "description": [
-          "Denim structuré dans une interprétation moderne. La tenue combine silhouette féminine et subtil caractère : gilet ajusté avec encolure en V et mini-jupe bien ajustée créent un look cohérent et expressif.",
-          "Les surpiqûres contrastantes soulignent les lignes, les boutons métalliques ajoutent du caractère, et le denim dense garde parfaitement sa forme. Portez ensemble pour un total look ou combinez avec des chemises basiques, t-shirts ou tricots.",
-          "Parfait pour les looks urbains, les réunions et événements, quand on veut être stylé sans effort.",
-          "Tissu : denim coton dense",
-          "Détails :",
-          "• Surpiqûres décoratives contrastantes",
-          "• Poches fonctionnelles"
-        ],
-        "colors": [
-          "bleu"
-        ]
-      },
-      "UA": {
-        "category": "Костюми",
-        "name": "Джинсовий комплект із жилетом",
-        "description": [
-          "Структурований денім у сучасному прочитанні. Костюм поєднує жіночність силуету та легку зухвалість фактури: приталений жилет із V-подібним вирізом та міні-спідниця з чіткою посадкою створюють цілісний, виразний образ.",
-          "Контрастна світла строчка підкреслює лінії крою, металеві ґудзики додають характеру, а щільний денім тримає форму та красиво моделює фігуру. Носіть разом для ефектного total look або комбінуйте окремо з базовими сорочками, футболками чи трикотажем.",
-          "Ідеальний варіант для міських образів, зустрічей і подій, коли хочеться виглядати стильно без зайвої складності.",
-          "Тканина: щільний джинс-котон",
-          "Деталі:",
-          "• контрастна декоративна строчка",
-          "• функціональні кишені"
-        ],
-        "colors": [
-          "синій"
-        ]
-      },
-      "RU": {
-        "category": "Костюмы",
-        "name": "Джинсовый комплект с жилетом",
-        "description": [
-          "Структурированный деним в современном прочтении. Костюм сочетает женственность силуэта и легкую дерзость фактуры: приталенный жилет с V-образным вырезом и мини-юбка с четкой посадкой создают цельный, выразительный образ.",
-          "Контрастная светлая строчка подчеркивает линии кроя, металлические пуговицы добавляют характер, а плотный деним держит форму и красиво моделирует фигуру. Носите вместе для эффектного total look или комбинируйте отдельно с базовыми рубашками, футболками или трикотажем.",
-          "Идеальный вариант для городских образов, встреч и мероприятий, когда хочется выглядеть стильно без лишней сложности.",
-          "Ткань: плотный джинс-коттон",
-          "Детали:",
-          "• контрастная декоративная строчка",
-          "• функциональные карманы"
-        ],
-        "colors": [
-          "синий"
-        ]
-      }
-    }
-  },
-  {
     "id": 286,
     "price": 1650,
     "isTop": false,
@@ -8958,92 +8786,6 @@
         ],
         "colors": [
           "тёмный шоколад"
-        ]
-      }
-    }
-  },
-  {
-    "id": 273,
-    "price": 5560,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99413",
-    "size": "XS S M L XL",
-    "category": "Costumes",
-    "image": "/Costumes/Deep Green Suit/1.webp",
-    "images": [
-      "/Costumes/Deep Green Suit/2.webp",
-      "/Costumes/Deep Green Suit/3.webp",
-      "/Costumes/Deep Green Suit/4.webp",
-      "/Costumes/Deep Green Suit/5.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Costumes",
-        "name": "Deep Green Suit",
-        "description": [
-          "An elegant wool suit in a deep shade — a timeless wardrobe investment. The fitted blazer and elongated straight trousers form a clear, refined silhouette and emphasize the figure without excessive strictness. Natural wool fabric provides comfort, warmth and perfect fit, maintaining its shape throughout the day.",
-          "Fabric: natural wool, 75% content",
-          "Details:",
-          "• Fitted blazer",
-          "• High waist",
-          "• Refined silhouette"
-        ],
-        "colors": [
-          "dark green"
-        ]
-      },
-      "FR": {
-        "category": "Costumes",
-        "name": "Costume Deep Green",
-        "description": [
-          "Un costume élégant en laine dans une teinte profonde — un investissement intemporel pour la garde-robe. Le blazer ajusté et le pantalon droit allongé forment une silhouette claire et raffinée et soulignent la silhouette sans rigueur excessive. Le tissu en laine naturelle offre confort, chaleur et ajustement parfait, conservant sa forme tout au long de la journée.",
-          "Tissu : laine naturelle, 75% de contenu",
-          "Détails :",
-          "• Blazer ajusté",
-          "• Taille haute",
-          "• Silhouette raffinée"
-        ],
-        "colors": [
-          "vert foncé"
-        ]
-      },
-      "UA": {
-        "category": "Костюми",
-        "name": "Костюм Deep green",
-        "description": [
-          "Елегантний вовняний костюм у глибокому відтінку — позачасова інвестиція в гардероб. Приталений жакет і подовжені прямі брюки формують чіткий, витончений силует та підкреслюють фігуру без зайвої строгості. Натуральна вовняна тканина забезпечує комфорт, тепло та ідеальну посадку, зберігаючи форму протягом дня.",
-          "Тканина: натуральна вовна, 75% у складі",
-          "Деталі:",
-          "• приталений жакет",
-          "• висока посадка",
-          "• витончений силует"
-        ],
-        "colors": [
-          "темно зелений"
-        ]
-      },
-      "RU": {
-        "category": "Костюмы",
-        "name": "Костюм Deep green",
-        "description": [
-          "Элегантный шерстяной костюм в глубоком оттенке — вневременная инвестиция в гардероб. Приталенный жакет и удлинённые прямые брюки формируют чёткий, изысканный силуэт и подчёркивают фигуру без лишней строгости. Натуральная шерстяная ткань обеспечивает комфорт, тепло и идеальную посадку, сохраняя форму в течение дня.",
-          "Ткань: натуральная шерсть, 75% в составе",
-          "Детали:",
-          "• приталенный жакет",
-          "• высокая посадка",
-          "• изысканный силуэт"
-        ],
-        "colors": [
-          "тёмно-зелёный"
         ]
       }
     }
@@ -9940,210 +9682,6 @@
     }
   },
   {
-    "id": 239,
-    "price": 4000,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99380",
-    "size": "XS S M L XL",
-    "category": "Costumes",
-    "image": "/Costumes/Deep Green/1.webp",
-    "images": [
-      "/Costumes/Deep Green/2.webp",
-      "/Costumes/Deep Green/3.webp",
-      "/Costumes/Deep Green/4.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Costumes",
-        "name": "Deep Green Costume",
-        "description": [
-          "A combination of English restraint and femininity, valued by latore.atelier aesthetics. Designed for autumn and transitional seasons when you want to look aristocratic yet comfortable.",
-          "The fitted vest in fine check beautifully shapes the waistline, while the voluminous midi skirt adds softness and a noble dynamic to the silhouette.",
-          "Fabric: Premium-quality natural wool providing warmth, comfort, and a pleasant tactile feel.",
-          "[ Composition: 75% wool ]",
-          "Details:",
-          "Vest: fitted yet comfortable",
-          "• Length: at the waist with a soft curved hem",
-          "Skirt: deep front pleats",
-          "• Length: below the knee",
-          "• Waistband at the waist"
-        ],
-        "colors": [
-          "dark green"
-        ]
-      },
-      "FR": {
-        "category": "Costumes",
-        "name": "Costume vert foncé",
-        "description": [
-          "Combinaison de retenue anglaise et de féminité, appréciée par l’esthétique de latore.atelier. Conçu pour l’automne et les saisons intermédiaires, lorsque l’on souhaite un look aristocratique mais confortable.",
-          "Le gilet ajusté en fine check met en valeur la taille, tandis que la jupe midi volumineuse apporte douceur et dynamique noble au silhouette.",
-          "Tissu : laine naturelle de qualité supérieure procurant chaleur, confort et toucher agréable.",
-          "[ Composition : 75% laine ]",
-          "Détails :",
-          "Gilet : coupe ajustée mais confortable",
-          "• Longueur : jusqu’à la taille avec un ourlet courbé doux",
-          "Jupe : plis profonds sur le devant",
-          "• Longueur : sous le genou",
-          "• Ceinture à la taille"
-        ],
-        "colors": [
-          "vert foncé"
-        ]
-      },
-      "UA": {
-        "category": "Костюми",
-        "name": "Костюм 'Deep green'",
-        "description": [
-          "Поєднання англійської стриманості та жіночності, які так цінує естетика latore.atelier. Комплект створений для осені та міжсезоння, коли хочеться виглядати аристократично, але комфортно.",
-          "Лаконічний жилет у дрібну клітинку чудово формує лінію талії, а об’ємна міді-спідниця додає силуету м’якості й благородної динаміки.",
-          "Тканина: Натуральна вовна преміум-якості, що забезпечує тепло, затишок і приємні тактильні відчуття.",
-          "[ Склад: 75% вовни ]",
-          "Деталі:",
-          "Жилет: приталений фасон, але комфортний",
-          "• Довжина: до лінії талії, з м’яким фігурним низом",
-          "Спідниця: глибокі складки спереду",
-          "• Довжина: нижче коліна",
-          "• Пояс на талії"
-        ],
-        "colors": [
-          "темно-зелений"
-        ]
-      },
-      "RU": {
-        "category": "Костюмы",
-        "name": "Костюм 'Deep green'",
-        "description": [
-          "Сочетание английской сдержанности и женственности, которое так ценит эстетика latore.atelier. Комплект создан для осени и межсезонья, когда хочется выглядеть аристократично, но комфортно.",
-          "Лаконичный жилет в мелкую клетку прекрасно формирует линию талии, а объемная миди-юбка добавляет силуэту мягкости и благородной динамики.",
-          "Ткань: натуральная шерсть премиум-качества, обеспечивающая тепло, уют и приятные тактильные ощущения.",
-          "[ Состав: 75% шерсти ]",
-          "Детали:",
-          "Жилет: приталенный фасон, но комфортный",
-          "• Длина: до линии талии, с мягким фигурным низом",
-          "Юбка: глубокие складки спереди",
-          "• Длина: ниже колена",
-          "• Пояс на талии"
-        ],
-        "colors": [
-          "тёмно-зелёный"
-        ]
-      }
-    }
-  },
-  {
-    "id": 237,
-    "price": 2000,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99378",
-    "size": "XS S M L XL",
-    "category": "Shirts",
-    "image": "/Shirts/Ruffled Blouse/1.webp",
-    "images": [
-      "/Shirts/Ruffled Blouse/2.webp",
-      "/Shirts/Ruffled Blouse/3.webp",
-      "/Shirts/Ruffled Blouse/4.webp",
-      "/Shirts/Ruffled Blouse/5.webp",
-      "/Shirts/Ruffled Blouse/6.webp",
-      "/Shirts/Ruffled Blouse/7.webp",
-      "/Shirts/Ruffled Blouse/8.webp"
-    ],
-    "colorImages": [
-      [
-        "/Shirts/Ruffled Blouse/1.webp",
-        "/Shirts/Ruffled Blouse/2.webp",
-        "/Shirts/Ruffled Blouse/3.webp",
-        "/Shirts/Ruffled Blouse/4.webp"
-      ],
-      [
-        "/Shirts/Ruffled Blouse/5.webp",
-        "/Shirts/Ruffled Blouse/6.webp",
-        "/Shirts/Ruffled Blouse/7.webp",
-        "/Shirts/Ruffled Blouse/8.webp"
-      ]
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Shirts",
-        "name": "Ruffled Blouse",
-        "description": [
-          "Airy, light, and incredibly expressive — this blouse will become your main romantic accent. The key design feature is cascading ruffles that trace the neckline and shoulders, adding volume and sophistication.",
-          "Fabric: 100% viscose.",
-          "Details:",
-          "• Delicate tie neckline can be worn two ways — untied for a relaxed look or tied for a more elegant appearance.",
-          "• Voluminous puff sleeves with soft gathers and elastic cuffs — feminine, comfortable, and charming."
-        ],
-        "colors": [
-          "camel",
-          "dark blue"
-        ]
-      },
-      "FR": {
-        "category": "Chemises",
-        "name": "Blouse à volants",
-        "description": [
-          "Aérienne, légère et incroyablement expressive — cette blouse deviendra votre touche romantique principale. L’élément clé du design : des volants en cascade le long du décolleté et des épaules, ajoutant volume et sophistication.",
-          "Tissu : 100 % viscose.",
-          "Détails :",
-          "• Encolure à lien délicat pouvant se porter de deux façons — dénouée pour un look décontracté ou nouée pour une allure plus élégante.",
-          "• Manches bouffantes avec fronces douces et poignets élastiques — féminines, confortables et pleines de charme."
-        ],
-        "colors": [
-          "camel",
-          "bleu foncé"
-        ]
-      },
-      "UA": {
-        "category": "Сорочки",
-        "name": "Блуза з воланами",
-        "description": [
-          "Повітряна, легка та неймовірно виразна — ця блуза стане вашим головним романтичним акцентом у гардеробі. Головна деталь моделі — каскадні волани, розташовані вздовж лінії декольте та плечей.",
-          "Тканина: 100% віскоза.",
-          "Деталі:",
-          "• Акуратна горловина на зав’язці, яку можна носити у двох варіантах: розв’язати для легкого розслабленого образу або зав’язати для більш елегантного вигляду.",
-          "• Об’ємні рукави-ліхтарі з м’якими зборками та еластичними манжетами — комфортні та дуже жіночні."
-        ],
-        "colors": [
-          "кемел",
-          "темно-синій"
-        ]
-      },
-      "RU": {
-        "category": "Рубашки",
-        "name": "Блуза с воланами",
-        "description": [
-          "Воздушная, лёгкая и невероятно выразительная — эта блуза станет вашим главным романтическим акцентом в гардеробе. Главная деталь модели — каскадные воланы, расположенные вдоль линии декольте и плеч.",
-          "Ткань: 100% вискоза.",
-          "Детали:",
-          "• Аккуратный вырез с завязкой, который можно носить двумя способами: развязав для расслабленного образа или завязав для более элегантного вида.",
-          "• Объёмные рукава-фонари с мягкими сборками и эластичными манжетами — удобные и очень женственные."
-        ],
-        "colors": [
-          "кемел",
-          "тёмно-синий"
-        ]
-      }
-    }
-  },
-  {
     "id": 233,
     "price": 3100,
     "isTop": false,
@@ -10335,99 +9873,6 @@
         ],
         "colors": [
           "гусиная лапка"
-        ]
-      }
-    }
-  },
-  {
-    "id": 231,
-    "price": 5560,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99372",
-    "size": "XS S M L XL",
-    "category": "Costumes",
-    "image": "/Costumes/Clariss Suit with Pants/10.webp",
-    "images": [
-      "/Costumes/Clariss Suit with Pants/11.webp",
-      "/Costumes/Clariss Suit with Pants/12.webp",
-      "/Costumes/Clariss Suit with Pants/13.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Costumes",
-        "name": "Clariss Suit with Pants",
-        "description": [
-          "The embodiment of understated elegance that works for every occasion — office, meeting, event, or city stroll. The structured fabric and perfect cut create a look that appears effortlessly refined.",
-          "Fabric: Premium-quality natural wool providing warmth, comfort, and a pleasant tactile feel.",
-          "[ Composition: 75% wool ]",
-          "Details:",
-          "Blazer: Elegant silhouette with a soft shoulder line and classic lapels.",
-          "• Double-button fastening with a subtle shine — a refined detail that elevates the blazer’s look.",
-          "Pants: Straight elongated silhouette that visually lengthens the legs and creates clean vertical lines.",
-          "• Pleats: carefully pressed at the front for a sleek, polished appearance."
-        ],
-        "colors": [
-          "dark green"
-        ]
-      },
-      "FR": {
-        "category": "Costumes",
-        "name": "Costume Clariss avec Pantalon",
-        "description": [
-          "L’incarnation de l’élégance discrète, parfaite pour toutes les occasions — bureau, rendez-vous, événement ou balade en ville. Le tissu structuré et la coupe parfaite créent une allure raffinée sans effort.",
-          "Tissu : laine naturelle de qualité supérieure offrant chaleur, confort et douceur au toucher.",
-          "[ Composition : 75% laine ]",
-          "Détails :",
-          "Veste : silhouette élégante avec une ligne d’épaule douce et des revers classiques.",
-          "• Fermeture à double bouton avec une brillance subtile — un accent qui rend la veste plus luxueuse.",
-          "Pantalon : silhouette droite et allongée, qui allonge visuellement les jambes et crée une belle verticalité.",
-          "• Plis : soigneusement repassés à l’avant pour un effet élancé et soigné."
-        ],
-        "colors": [
-          "vert foncé"
-        ]
-      },
-      "UA": {
-        "category": "Костюми",
-        "name": "Костюм \"Clariss\" з брюками",
-        "description": [
-          "Це втілення стриманої елегантності, яка працює на вас у будь-якій ситуації: офіс, зустріч, подія чи прогулянка містом. Структурна тканина та ідеальний крій створюють образ, який виглядає дорого без зайвих зусиль.",
-          "Тканина: Натуральна вовна преміум-якості, що забезпечує тепло, затишок і приємні тактильні відчуття.",
-          "[ Склад: 75% вовни ]",
-          "Деталі:",
-          "Жакет: елегантний силует із м’якою лінією плеча та класичними лацканами.",
-          "• Подвійна застібка на ґудзики з елегантним блиском — акцент, який робить жакет візуально дорожчим.",
-          "Брюки: Прямий подовжений силует, що візуально подовжує ноги та створює акуратну вертикаль ліній.",
-          "• Стрілки: акуратно прокладені спереду — для ефекту стрункості та доглянутого вигляду."
-        ],
-        "colors": [
-          "темно-зелений"
-        ]
-      },
-      "RU": {
-        "category": "Костюмы",
-        "name": "Костюм \"Clariss\" с брюками",
-        "description": [
-          "Воплощение сдержанной элегантности, подходящее для любой ситуации: офис, встреча, мероприятие или прогулка по городу. Структурированная ткань и идеальный крой создают образ, который выглядит дорого без усилий.",
-          "Ткань: натуральная шерсть премиум-качества, обеспечивающая тепло, уют и приятные тактильные ощущения.",
-          "[ Состав: 75% шерсти ]",
-          "Детали:",
-          "Жакет: элегантный силуэт с мягкой линией плеч и классическими лацканами.",
-          "• Двойная застёжка на пуговицы с лёгким блеском — акцент, делающий жакет визуально дороже.",
-          "Брюки: прямой удлинённый силуэт, визуально удлиняющий ноги и создающий аккуратную вертикаль линий.",
-          "• Стрелки: аккуратно проложены спереди — для эффекта стройности и ухоженности."
-        ],
-        "colors": [
-          "тёмно-зелёный"
         ]
       }
     }
@@ -10705,107 +10150,6 @@
         ],
         "colors": [
           "тёмный шоколад"
-        ]
-      }
-    }
-  },
-  {
-    "id": 223,
-    "price": 5400,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99364",
-    "size": "XS S M L XL",
-    "category": "Costumes",
-    "image": "/Costumes/Clariss Suit/6.webp",
-    "images": [
-      "/Costumes/Clariss Suit/7.webp",
-      "/Costumes/Clariss Suit/8.webp",
-      "/Costumes/Clariss Suit/9.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Costumes",
-        "name": "Clariss Suit",
-        "description": [
-          "Modern classics at its finest. The “Clariss” suit embodies elegance and architectural precision in tailoring.",
-          "The soft wool fabric holds its shape, while the light beige tone adds refined sophistication. The set includes an oversized blazer and a midi skirt with deep pleats, creating a graceful silhouette.",
-          "Fabric: Premium-quality natural wool providing warmth, comfort, and a pleasant tactile feel.",
-          "[ Composition: 75% wool ]",
-          "Details:",
-          "Blazer: Oversized cut",
-          "• Two front buttons",
-          "Skirt: Deep pleats at the front",
-          "• Length: below the knee",
-          "• Waistband accentuating the waist"
-        ],
-        "colors": [
-          "dark green"
-        ]
-      },
-      "FR": {
-        "category": "Costumes",
-        "name": "Costume Clariss",
-        "description": [
-          "Classique moderne dans sa forme la plus élégante. Le costume « Clariss » incarne l’élégance et la précision architecturale du tailoring.",
-          "Le tissu en laine douce garde sa forme, tandis que la teinte beige clair ajoute une touche de raffinement. L’ensemble comprend une veste oversize et une jupe midi à plis profonds, créant une silhouette gracieuse.",
-          "Tissu : laine naturelle de qualité supérieure offrant chaleur, confort et douceur au toucher.",
-          "[ Composition : 75% laine ]",
-          "Détails :",
-          "Veste : coupe oversize",
-          "• Deux boutons sur le devant",
-          "Jupe : plis profonds sur le devant",
-          "• Longueur : sous le genou",
-          "• Ceinture soulignant la taille"
-        ],
-        "colors": [
-          "vert foncé"
-        ]
-      },
-      "UA": {
-        "category": "Костюми",
-        "name": "Костюм \"Clariss\"",
-        "description": [
-          "Сучасна класика в найкращому виконанні. Костюм “Clariss” — це втілення елегантності та архітектурної точності крою.",
-          "М’яка вовняна тканина тримає форму, а світло-бежевий відтінок додає образу благородності. Комплект складається з oversize жакету та спідниці міді зі складками, які створюють витончений силует.",
-          "Тканина: Натуральна вовна преміум-якості, що забезпечує тепло, затишок і приємні тактильні відчуття.",
-          "[ Склад: 75% вовни ]",
-          "Деталі:",
-          "Жакет: Oversize крій",
-          "• Два ґудзики спереду",
-          "Спідниця: Глибокі складки спереду",
-          "• Довжина: нижче коліна",
-          "• Пояс на талії"
-        ],
-        "colors": [
-          "темно-зелений"
-        ]
-      },
-      "RU": {
-        "category": "Костюмы",
-        "name": "Костюм \"Clariss\"",
-        "description": [
-          "Современная классика в лучшем исполнении. Костюм “Clariss” — воплощение элегантности и архитектурной точности кроя.",
-          "Мягкая шерстяная ткань держит форму, а светло-бежевый оттенок придаёт образу благородство. Комплект состоит из oversize жакета и юбки миди с глубокими складками, создающими утончённый силуэт.",
-          "Ткань: натуральная шерсть премиум-качества, обеспечивающая тепло, уют и приятные тактильные ощущения.",
-          "[ Состав: 75% шерсти ]",
-          "Детали:",
-          "Жакет: Oversize крой",
-          "• Две пуговицы спереди",
-          "Юбка: глубокие складки спереди",
-          "• Длина: ниже колена",
-          "• Пояс на талии"
-        ],
-        "colors": [
-          "тёмно-зелёный"
         ]
       }
     }
@@ -11340,116 +10684,6 @@
         "colors": [
           "черный",
           "марсала"
-        ]
-      }
-    }
-  },
-  {
-    "id": 206,
-    "price": 5800,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99348",
-    "size": "XS S M L XL",
-    "category": "Costumes",
-    "image": "/Costumes/Khaki Suit/1.webp",
-    "images": [
-      "/Costumes/Khaki Suit/2.webp",
-      "/Costumes/Khaki Suit/3.webp",
-      "/Costumes/Khaki Suit/4.webp",
-      "/Costumes/Khaki Suit/5.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Costumes",
-        "name": "Khaki Suit",
-        "description": [
-          "An elegant suit in a deep khaki shade — the perfect balance of sophistication and effortless chic.",
-          "Designed for the modern woman who values minimalism, naturalness, and confidence in every move.",
-          "The relaxed cut adds ease and comfort.",
-          "Fabric: Dense premium suiting fabric that holds its shape while remaining soft to the touch.",
-          "[ Composition: 75% viscose, 25% polyester ]",
-          "Details:",
-          "Jacket: Relaxed fit",
-          "• Elongated cut",
-          "• Single-breasted fastening",
-          "Pants: Wide, relaxed silhouette",
-          "• High waist",
-          "• Zip and double button closure"
-        ],
-        "colors": [
-          "khaki"
-        ]
-      },
-      "FR": {
-        "category": "Costumes",
-        "name": "Costume «Khaki»",
-        "description": [
-          "Un costume élégant dans une teinte kaki profonde — un équilibre parfait entre rigueur et chic naturel.",
-          "Créé pour la femme moderne qui apprécie le minimalisme, la simplicité et la confiance dans chaque mouvement.",
-          "La coupe ample ajoute légèreté et confort.",
-          "Tissu : tissu de costume dense de qualité supérieure qui garde sa forme tout en étant agréable au toucher.",
-          "[ Composition : 75% viscose, 25% polyester ]",
-          "Détails :",
-          "Veste : coupe ample",
-          "• Coupe allongée",
-          "• Fermeture à un seul bouton",
-          "Pantalon : silhouette large et fluide",
-          "• Taille haute",
-          "• Fermeture à glissière et double bouton"
-        ],
-        "colors": [
-          "kaki"
-        ]
-      },
-      "UA": {
-        "category": "Костюми",
-        "name": "Костюм «Khaki»",
-        "description": [
-          "Витончений костюм у глибокому хакі відтінку — ідеальний баланс строгості та effortless-шику.",
-          "Створений для сучасної жінки, яка цінує мінімалізм, природність і впевненість у кожному русі.",
-          "Вільний крій додає легкості та комфорту.",
-          "Тканина: Щільна костюмна тканина преміум-класу, що тримає форму, але при цьому приємна до тіла.",
-          "[ Склад: 75% віскоза, 25% поліестер ]",
-          "Деталі:",
-          "Жакет: Вільна посадка",
-          "• Подовжений крій",
-          "• Однобортна застібка",
-          "Брюки: Широкий, вільний силует",
-          "• Висока посадка",
-          "• Застібка на блискавку та два ґудзики"
-        ],
-        "colors": [
-          "хакі"
-        ]
-      },
-      "RU": {
-        "category": "Костюмы",
-        "name": "Костюм «Khaki»",
-        "description": [
-          "Элегантный костюм глубокого хаки оттенка — идеальный баланс строгости и непринуждённого шика.",
-          "Создан для современной женщины, которая ценит минимализм, естественность и уверенность в каждом движении.",
-          "Свободный крой добавляет лёгкости и комфорта.",
-          "Ткань: плотная костюмная ткань премиум-класса, держащая форму и приятная к телу.",
-          "[ Состав: 75% вискоза, 25% полиэстер ]",
-          "Детали:",
-          "Жакет: свободная посадка",
-          "• Удлинённый крой",
-          "• Однобортная застёжка",
-          "Брюки: широкий, свободный силуэт",
-          "• Высокая посадка",
-          "• Застёжка на молнию и две пуговицы"
-        ],
-        "colors": [
-          "хаки"
         ]
       }
     }
@@ -13265,96 +12499,6 @@
         "colors": [
           "шоколад",
           "чёрный"
-        ]
-      }
-    }
-  },
-  {
-    "id": 160,
-    "price": 3100,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "98813",
-    "size": "XS S M L XL",
-    "category": "Dresses",
-    "image": "/Dress/Kriston Dress/1.webp",
-    "images": [
-      "/Dress/Kriston Dress/2.webp",
-      "/Dress/Kriston Dress/3.webp",
-      "/Dress/Kriston Dress/4.webp",
-      "/Dress/Kriston Dress/5.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Dresses",
-        "name": "Kriston Dress",
-        "description": [
-          "This dress is designed for women who value comfort and understated elegance. It combines minimalist tailoring with refined details, creating a stylish yet versatile look.",
-          "Fabric: Turkish cotton mélange. Comfortable, breathable, shape-retaining, and easy to care for.",
-          "[Composition: 80% wool, 20% polyester]",
-          "Details:",
-          "• Fitted silhouette with a flared midi skirt that creates a delicate feminine line.",
-          "• High waistline accentuated with a decorative strap and buttons on both sides.",
-          "• Back zipper closure for comfortable wear."
-        ],
-        "colors": [
-          "mocha-mousse"
-        ]
-      },
-      "FR": {
-        "category": "Robes",
-        "name": "Robe «Kriston»",
-        "description": [
-          "Cette robe est conçue pour les femmes qui apprécient le confort et l’élégance sobre. Elle associe une coupe minimaliste à des détails raffinés, créant un look élégant et polyvalent.",
-          "Tissu : mélange de coton turc. Agréable sur la peau, respirant, garde sa forme et facile d’entretien.",
-          "[Composition : 80% laine, 20% polyester]",
-          "Détails :",
-          "• Silhouette ajustée avec jupe midi évasée qui crée une ligne féminine délicate.",
-          "• Taille haute mise en valeur par une patte décorative avec boutons des deux côtés.",
-          "• Fermeture éclair au dos pour plus de confort."
-        ],
-        "colors": [
-          "moka-mousse"
-        ]
-      },
-      "UA": {
-        "category": "Сукні",
-        "name": "Сукня «Kriston»",
-        "description": [
-          "Ця сукня створена для жінок, які цінують комфорт і лаконічну елегантність. Вона поєднує мінімалізм крою та витончені деталі, які формують стильний і водночас універсальний образ.",
-          "Тканина: Турецький бавовняний меланж. Приємна до тіла, дихаюча, тримає форму та практична в догляді.",
-          "[Склад: 80% вовни, 20% поліестер]",
-          "Деталі:",
-          "• Силует приталений із розкльошеною спідницею міді, яка створює ніжну жіночну лінію.",
-          "• Висока лінія талії підкреслюється декоративним хлястиком із ґудзиками з обох боків.",
-          "• Спинка із застібкою-блискавкою забезпечує зручність у носінні."
-        ],
-        "colors": [
-          "мокко-мус"
-        ]
-      },
-      "RU": {
-        "category": "Платья",
-        "name": "Платье «Kriston»",
-        "description": [
-          "Это платье создано для женщин, которые ценят комфорт и лаконичную элегантность. Оно сочетает минимализм кроя и изысканные детали, формируя стильный и универсальный образ.",
-          "Ткань: турецкий хлопковый меланж. Приятная к телу, дышащая, держит форму и практична в уходе.",
-          "[Состав: 80% шерсть, 20% полиэстер]",
-          "Детали:",
-          "• Приталенный силуэт с расклёшенной юбкой миди, создающей нежную женственную линию.",
-          "• Высокая линия талии подчёркнута декоративным хлястиком с пуговицами по бокам.",
-          "• Застёжка-молния на спинке для удобства в носке."
-        ],
-        "colors": [
-          "мокко-мусс"
         ]
       }
     }
@@ -18138,11 +17282,7 @@
       "/Pants/Leather Flared Pants/7.webp",
       "/Pants/Leather Flared Pants/4.webp",
       "/Pants/Leather Flared Pants/8.webp",
-      "/Pants/Leather Flared Pants/9.webp",
-      "/Pants/Leather Flared Pants/14.webp",
-      "/Pants/Leather Flared Pants/15.webp",
-      "/Pants/Leather Flared Pants/16.webp",
-      "/Pants/Leather Flared Pants/17.webp"
+      "/Pants/Leather Flared Pants/9.webp"
     ],
     "colorImages": [
       [
@@ -18152,12 +17292,6 @@
         "/Pants/Leather Flared Pants/4.webp",
         "/Pants/Leather Flared Pants/8.webp",
         "/Pants/Leather Flared Pants/9.webp"
-      ],
-      [
-        "/Pants/Leather Flared Pants/14.webp",
-        "/Pants/Leather Flared Pants/15.webp",
-        "/Pants/Leather Flared Pants/16.webp",
-        "/Pants/Leather Flared Pants/17.webp"
       ]
     ],
     "sizes": [
@@ -18173,8 +17307,7 @@
         "name": "Leather Flared Pants",
         "description": "High-waisted flared pants with pleats running along the entire length.Fabric: High-quality eco-leather with a suede base. (Stretchy, does not crack.)",
         "colors": [
-          "Black",
-          "milk"
+          "Black"
         ]
       },
       "FR": {
@@ -18190,8 +17323,7 @@
         "name": "Шкіряні брюки кльош ",
         "description": "Брюки фасону кльош на високій посадці із стрілками по всій довжиніТканина: якісна екошкіра на замшевій основі. ( стречева, не тріскається )",
         "colors": [
-          "Чорний",
-          "молоко"
+          "Чорний"
         ]
       },
       "RU": {
@@ -18199,8 +17331,7 @@
         "name": "Брюки кльош",
         "description": "Брюки фасона клеш на высокой посадке со стрелками по всей длине Ткань: качественная экокожа на замшевой основе. (стречевая, не трескающаяся)",
         "colors": [
-          "Черный",
-          "молоко"
+          "Черный"
         ]
       }
     }
