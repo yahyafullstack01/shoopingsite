@@ -77,9 +77,9 @@ export default function Hero() {
     () => [
       {
         type: "image",
-        src: "/hoom/AutumnCollection-desk.webp?v=1",
-        mobileSrc: "/hoom/AutumnCollection-mobile.webp?v=1",
-        alt: "Latore Autumn Collection banner",
+        src: "/hoom/WinterCollection1-desk.webp?v=1",
+        mobileSrc: "/hoom/WinterCollection1-mobile.webp?v=1",
+        alt: "Latore Winter Collection banner",
         ctaText: t[4],
         ctaHref: "/All-products",
         fit: "cover",
@@ -104,9 +104,9 @@ export default function Hero() {
       },
       {
         type: "image",
-        src: "/hoom/Bannerdesk2.webp?v=4",
-        mobileSrc: "/hoom/Bannermob2.webp?v=12",
-        alt: "Latore banner 2",
+        src: "/hoom/WinterCollection2-desk.webp?v=1",
+        mobileSrc: "/hoom/WinterCollection2-mobile.webp?v=1",
+        alt: "Latore Winter Collection banner",
         ctaText: t[4],
         ctaHref: "/All-products",
         fit: "cover",
