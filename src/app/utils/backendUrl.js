@@ -4,5 +4,5 @@ export function getBackendBaseUrl() {
   if (typeof raw === "string" && raw.trim()) {
     return raw.replace(/\/$/, "");
   }
-  return "https://shoopingsite-backend-1.onrender.com";
+  return "https://shoopingsite-backend-4dzi.onrender.com";
 }
