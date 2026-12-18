@@ -5,6 +5,16 @@ import { useEffect } from "react";
 const INTERACTION_EVENTS = ["pointerdown", "keydown", "touchstart", "scroll", "mousemove"];
 const FALLBACK_DELAY_MS = 5000;
 
+function injectGoogleTagManager() {
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtm.js?id=GTM-T2WXP82J";
+  document.head.appendChild(s);
+}
+
 function injectGoogleAnalytics() {
   const s1 = document.createElement("script");
   s1.src = "https://www.googletagmanager.com/gtag/js?id=G-6ZG9YKXCTQ";
@@ -67,6 +77,7 @@ export default function DeferredAnalytics() {
       clearTimeout(fallbackTimer);
       // Stagger injection across separate ticks so the three scripts don't
       // bundle into one long main-thread task.
+      injectGoogleTagManager();
       injectGoogleAnalytics();
       setTimeout(injectClarity, 150);
       setTimeout(injectFacebookPixel, 300);

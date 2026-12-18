@@ -7,6 +7,7 @@ import { useRouter } from 'next/navigation';
 import { FiEdit3 } from 'react-icons/fi';
 import { useLanguage } from '../../Functions/useLanguage';
 import { getCartItemDisplay, getProductImageSrc } from '../../utils/productData';
+import { pushDataLayerEvent, toGtmItem } from '../../utils/gtm';
 
 const toNumber = (v) =>
   Number(String(v).replace(/[^\d.,-]/g, '').replace(',', '.')) || 0;
@@ -52,6 +53,17 @@ export default function OrderSummary() {
             0
           );
           setTotal(totalSum);
+
+          pushDataLayerEvent('begin_checkout', {
+            currency: 'UAH',
+            value: totalSum,
+            items: normalized.map((item) =>
+              toGtmItem(
+                { ...item, price: item.discountPrice ?? item.price },
+                { quantity: item.quantity, item_variant: item.color, item_size: item.size }
+              )
+            ),
+          });
         } else {
           console.error('❌ Cart API error:', data);
         }

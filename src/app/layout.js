@@ -127,6 +127,16 @@ export default function RootLayout({ children }) {
       </head>
 
       <body className="h-full transition-colors min-h-screen">
+        {process.env.NODE_ENV === "production" && (
+          <noscript>
+            <iframe
+              src="https://www.googletagmanager.com/ns.html?id=GTM-T2WXP82J"
+              height="0"
+              width="0"
+              style={{ display: "none", visibility: "hidden" }}
+            />
+          </noscript>
+        )}
         <RootProviders>{children}</RootProviders>
         <DeferredAnalytics />
       </body>

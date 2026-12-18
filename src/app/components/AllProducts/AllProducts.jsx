@@ -20,6 +20,7 @@ import { getSessionId } from '../../utils/session';
 import { getBackendBaseUrl } from '../../utils/backendUrl';
 import { getProductImageSrc } from "../../utils/productData";
 import Toast from "../../components/ToastCart/Toast";
+import { pushDataLayerEvent, toGtmItem } from "../../utils/gtm";
 
 export default function AllProducts({
   catalogPool = [],
@@ -145,6 +146,11 @@ export default function AllProducts({
       if (!res.ok) {
         throw new Error(data.message || data.error || res.statusText || "Cart error");
       }
+      pushDataLayerEvent("add_to_cart", {
+        currency: "UAH",
+        value: Number(discountPrice || price) * quantity,
+        items: [toGtmItem({ productId: product?.id, name, price: discountPrice || price }, { quantity, item_variant: chosenColor, item_size: chosenSize })],
+      });
       setLastProduct({
         name,
         price: discountPrice || price,

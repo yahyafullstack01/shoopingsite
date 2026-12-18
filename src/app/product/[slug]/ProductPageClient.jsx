@@ -10,6 +10,7 @@ import { getCategoryPath } from "../../utils/categoryTranslation";
 import { useLocalePrefix, withLocale } from "../../utils/localePath";
 import { getSessionId } from "../../utils/session";
 import { getBackendBaseUrl } from "../../utils/backendUrl";
+import { pushDataLayerEvent, toGtmItem } from "../../utils/gtm";
 import {
   ProductColorSwatches,
   ProductSizeButtons,
@@ -103,6 +104,16 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
   const price = product?.discountPrice ?? product?.price;
   const oldPrice = product?.discountPrice ? product?.price : null;
 
+  useEffect(() => {
+    pushDataLayerEvent("view_item", {
+      currency: "UAH",
+      value: Number(price) || 0,
+      items: [toGtmItem({ ...product, productId: product.id, price })],
+    });
+    // Fires once per product page load; `price` doesn't change after mount.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [product.id]);
+
   const goToSlide = useCallback(
     (i) => {
       setSlide(i);
@@ -158,6 +169,11 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
       if (!res.ok) {
         throw new Error(data.message || data.error || res.statusText || "Cart error");
       }
+      pushDataLayerEvent("add_to_cart", {
+        currency: "UAH",
+        value: Number(p.discountPrice || p.price || 0) * qty,
+        items: [toGtmItem({ ...p, productId: p.id, price: p.discountPrice || p.price }, { quantity: qty, item_variant: color, item_size: size })],
+      });
       return true;
     } catch (err) {
       console.error("❌ Помилка додавання в корзину:", err);

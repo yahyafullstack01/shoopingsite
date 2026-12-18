@@ -13,6 +13,7 @@ const QuickAddModal = dynamic(() => import("../QuickAddModal/QuickAddModal"));
 import Toast from "../ToastCart/Toast";
 import { getSessionId } from "../../utils/session";
 import { getBackendBaseUrl } from "../../utils/backendUrl";
+import { pushDataLayerEvent, toGtmItem } from "../../utils/gtm";
 
 const getId = (p) => Number(p?.id ?? p?._id ?? p?.productId);
 
@@ -113,6 +114,11 @@ export default function TopProducts() {
 
       const data = await res.json();
       if (data?.success || data?.message?.includes("додано") || res.ok) {
+        pushDataLayerEvent("add_to_cart", {
+          currency: "UAH",
+          value: Number(discountPrice || price) * quantity,
+          items: [toGtmItem({ productId: id, name, price: discountPrice || price }, { quantity, item_variant: selectedColor, item_size: selectedSize })],
+        });
         setLastProduct({
           name,
           image: product.image,
