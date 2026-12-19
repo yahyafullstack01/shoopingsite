@@ -1,5 +1,97 @@
 const products = [
   {
+    "id": 394,
+    "price": 3510,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99534",
+    "color": "powder blue",
+    "size": "XS S M L XL",
+    "category": "Costumes",
+    "image": "/Costumes/Silk Armani Suit with Pants/1.webp",
+    "images": [
+      "/Costumes/Silk Armani Suit with Pants/2.webp",
+      "/Costumes/Silk Armani Suit with Pants/3.webp",
+      "/Costumes/Silk Armani Suit with Pants/4.webp",
+      "/Costumes/Silk Armani Suit with Pants/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Costumes",
+        "name": "Silk Suit with Pants",
+        "description": [
+          "A silk set in a cool powder-blue shade — the embodiment of calm, lightness, and impeccable taste. The airy blouse and wide trousers create a soft, flowing silhouette that moves with the body.",
+          "Premium smooth silk with a delicate sheen.",
+          "A perfect fit and freedom of movement.",
+          "Visual lightness and refinement thanks to the soft, relaxed cut.",
+          "Versatile: from evening looks to stylish everyday sets.",
+          "Fabric: Armani silk.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "powder blue"
+        ]
+      },
+      "FR": {
+        "category": "Costumes",
+        "name": "Costume en soie avec pantalon",
+        "description": [
+          "Un ensemble en soie dans une teinte bleu poudré froid — l'incarnation du calme, de la légèreté et du goût irréprochable. La blouse aérienne et le pantalon ample créent une silhouette souple et fluide qui épouse les mouvements du corps.",
+          "Soie lisse premium à l'éclat délicat.",
+          "Coupe parfaite et confort de mouvement.",
+          "Légèreté visuelle et raffinement grâce à une coupe souple et ample.",
+          "Polyvalent : des looks du soir aux tenues quotidiennes élégantes.",
+          "Tissu : soie Armani.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "bleu poudré"
+        ]
+      },
+      "UA": {
+        "category": "Костюми",
+        "name": "Шовковий костюм з брюками",
+        "description": [
+          "Шовковий комплект у відтінку холодного блакиту — втілення спокою, легкості та бездоганного смаку. Повітряна блуза та широкі штани створюють м'яку, струмливу лінію силуету та рухаються разом із тілом.",
+          "Преміальний гладкий шовк із делікатним блиском.",
+          "Ідеальна посадка та комфорт руху.",
+          "Візуальна легкість та витонченість завдяки м'якому розширеному крою.",
+          "Універсальність: від вечірніх образів до стильних повсякденних сетів.",
+          "Тканина: шовк Армані.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "блакитний"
+        ]
+      },
+      "RU": {
+        "category": "Костюмы",
+        "name": "Шёлковый костюм с брюками",
+        "description": [
+          "Шёлковый комплект в оттенке холодного голубого — воплощение спокойствия, лёгкости и безупречного вкуса. Воздушная блуза и широкие брюки создают мягкую, струящуюся линию силуэта и двигаются вместе с телом.",
+          "Премиальный гладкий шёлк с деликатным блеском.",
+          "Идеальная посадка и комфорт движения.",
+          "Визуальная лёгкость и изысканность благодаря мягкому расширенному крою.",
+          "Универсальность: от вечерних образов до стильных повседневных сетов.",
+          "Ткань: шёлк Армани.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "голубой"
+        ]
+      }
+    }
+  },
+  {
     "id": 393,
     "price": 3350,
     "isNew": true,
