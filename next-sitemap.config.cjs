@@ -75,6 +75,7 @@ module.exports = {
       { loc: `${prefix}/All-products`, changefreq: 'daily', priority: 0.9 },
       { loc: `${prefix}/Top-products`, changefreq: 'daily', priority: 0.8 },
       { loc: `${prefix}/new-products`, changefreq: 'daily', priority: 0.8 },
+      { loc: `${prefix}/new-year-offers`, changefreq: 'daily', priority: 0.8 },
     ]);
 
     // 10 real category pages (Phase 3) × 3 locales — priority scaled

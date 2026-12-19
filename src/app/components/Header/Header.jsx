@@ -80,6 +80,16 @@ const [count, setCount] = useState(0);
     closeMenu();
   };
 
+  const newYearLabel =
+    translateList("home", "newYear")?.menuLabel || "NEW YEAR 2027";
+  const handleNewYearClick = () => {
+    router.push(withLocale(localePrefix, "/new-year-offers"), { scroll: true });
+    setIsDesktopCategoriesOpen(false);
+    setIsMobileCategoriesOpen(false);
+    setIsCategoriesOpen(false);
+    closeMenu();
+  };
+
  const catalogRef = useRef();
 const desktopCatalogRef = useRef();
 const mobileCatalogRef = useRef();
@@ -180,6 +190,15 @@ useEffect(() => {
       className="absolute left-0 top-full mt-2 w-52 rounded-md bg-white p-2 shadow-md z-50 dark:bg-gray-800"
       role="menu"
     >
+      <li role="menuitem">
+        <button
+          type="button"
+          onClick={handleNewYearClick}
+          className="mb-1 block w-full rounded-md bg-[#0a0a0a] px-4 py-2.5 text-left text-sm font-semibold uppercase tracking-wide text-[#c4a574] hover:bg-neutral-900"
+        >
+          {newYearLabel}
+        </button>
+      </li>
       {categories.map((category) => (
         <li key={category.path || "all"} role="menuitem">
           <button
@@ -306,6 +325,15 @@ useEffect(() => {
       className="absolute left-0 top-full z-50 mt-2 w-52 rounded-md bg-white p-2 shadow-md dark:bg-gray-800"
       role="menu"
     >
+      <li role="menuitem">
+        <button
+          type="button"
+          onClick={handleNewYearClick}
+          className="mb-1 block w-full rounded-md bg-[#0a0a0a] px-4 py-2.5 text-left text-sm font-semibold uppercase tracking-wide text-[#c4a574] hover:bg-neutral-900"
+        >
+          {newYearLabel}
+        </button>
+      </li>
       {categories.map((category) => (
         <li key={category.path || "all"} role="menuitem">
           <button

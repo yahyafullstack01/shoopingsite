@@ -3,6 +3,10 @@
 import dynamic from "next/dynamic";
 import Hero from "./components/Hero/Hero.jsx";
 
+const NewYearPromo = dynamic(
+  () => import("./components/NewYearPromo/NewYearPromo.jsx"),
+  { ssr: true }
+);
 const CategoryCatalog = dynamic(
   () => import("./components/CategoryCatalog/CategoryCatalog.jsx"),
   { ssr: true }
@@ -31,6 +35,7 @@ export default function Home() {
     <div className="transition-colors">
       <Hero />
       <CategoryCatalog />
+      <NewYearPromo />
       <NewArrivals />
       <TopProducts />
       <SpecialOffers />

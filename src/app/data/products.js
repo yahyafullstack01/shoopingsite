@@ -100,7 +100,8 @@ const products = [
           "графит"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 388,
@@ -182,7 +183,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 387,
@@ -289,7 +291,8 @@ const products = [
           "голубой"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 386,
@@ -370,7 +373,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 385,
@@ -456,7 +460,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 384,
@@ -543,7 +548,8 @@ const products = [
           "васильковый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 383,
@@ -623,7 +629,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 382,
@@ -703,7 +710,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 381,
@@ -785,7 +793,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 380,
@@ -894,7 +903,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 379,
@@ -1003,7 +1013,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 378,
@@ -1118,7 +1129,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 377,
@@ -1199,7 +1211,8 @@ const products = [
           "масляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 376,
@@ -1280,7 +1293,8 @@ const products = [
           "масляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 375,
@@ -1362,7 +1376,8 @@ const products = [
           "масляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 374,
@@ -1443,7 +1458,8 @@ const products = [
           "васильковый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 373,
@@ -1524,7 +1540,8 @@ const products = [
           "васильковый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 372,
@@ -1610,7 +1627,8 @@ const products = [
           "васильковый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 371,
@@ -1696,7 +1714,8 @@ const products = [
           "тёмно-синий"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 370,
@@ -1776,7 +1795,8 @@ const products = [
           "сливочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 369,
@@ -1860,7 +1880,8 @@ const products = [
           "сливочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 368,
@@ -1942,7 +1963,8 @@ const products = [
           "сливочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 367,
@@ -2024,7 +2046,8 @@ const products = [
           "голубой"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 366,
@@ -2125,7 +2148,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 365,
@@ -2207,7 +2231,8 @@ const products = [
           "мокко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 364,
@@ -2288,7 +2313,8 @@ const products = [
           "серый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 363,
@@ -2370,7 +2396,8 @@ const products = [
           "синий"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 362,
@@ -2453,7 +2480,8 @@ const products = [
           "синий"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 361,
@@ -2539,7 +2567,8 @@ const products = [
           "синий"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 360,
@@ -2619,7 +2648,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 359,
@@ -2701,7 +2731,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 358,
@@ -2782,7 +2813,8 @@ const products = [
           "серый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 357,
@@ -2862,7 +2894,8 @@ const products = [
           "серый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 356,
@@ -2944,7 +2977,8 @@ const products = [
           "серый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 355,
@@ -3039,7 +3073,8 @@ const products = [
           "графит"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 354,
@@ -3136,7 +3171,8 @@ const products = [
           "графит"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 353,
@@ -3237,7 +3273,8 @@ const products = [
           "серый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 352,
@@ -3334,7 +3371,8 @@ const products = [
           "графит"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 351,
@@ -3437,7 +3475,8 @@ const products = [
           "графит"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 349,
@@ -3517,7 +3556,8 @@ const products = [
           "серый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 348,
@@ -3599,7 +3639,8 @@ const products = [
           "серый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 341,
@@ -3679,7 +3720,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 340,
@@ -3764,7 +3806,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 339,
@@ -3844,7 +3887,8 @@ const products = [
           "серый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 338,
@@ -3925,7 +3969,8 @@ const products = [
           "серый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 337,
@@ -4042,7 +4087,8 @@ const products = [
           "голубой"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 336,
@@ -4153,7 +4199,8 @@ const products = [
           "беж"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 335,
@@ -4262,7 +4309,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 334,
@@ -4352,7 +4400,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 333,
@@ -4438,7 +4487,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 332,
@@ -4549,7 +4599,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 331,
@@ -4658,7 +4709,8 @@ const products = [
           "беж"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 330,
@@ -4746,7 +4798,8 @@ const products = [
           "мокко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 329,
@@ -4834,7 +4887,8 @@ const products = [
           "мокко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 328,
@@ -4927,7 +4981,8 @@ const products = [
           "мокко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 327,
@@ -5021,7 +5076,8 @@ const products = [
           "мокко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 326,
@@ -5111,7 +5167,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 325,
@@ -5201,7 +5258,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 324,
@@ -5290,7 +5348,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 323,
@@ -5379,7 +5438,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 322,
@@ -5471,7 +5531,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 321,
@@ -5559,7 +5620,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 320,
@@ -5653,7 +5715,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 319,
@@ -5743,7 +5806,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 318,
@@ -5832,7 +5896,8 @@ const products = [
           "кэмел"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 317,
@@ -5922,7 +5987,8 @@ const products = [
           "кэмел"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 316,
@@ -6016,7 +6082,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 315,
@@ -6105,7 +6172,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 314,
@@ -6198,7 +6266,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 313,
@@ -6292,7 +6361,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 312,
@@ -6381,7 +6451,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 311,
@@ -6471,7 +6542,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 310,
@@ -6561,7 +6633,8 @@ const products = [
           "голубой"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 309,
@@ -6655,7 +6728,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 308,
@@ -6745,7 +6819,8 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 307,
@@ -6835,7 +6910,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 306,
@@ -6925,7 +7001,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 305,
@@ -7034,7 +7111,8 @@ const products = [
           "темно-синий"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 304,
@@ -7124,7 +7202,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 303,
@@ -7210,7 +7289,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 302,
@@ -7290,7 +7370,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 301,
@@ -7374,7 +7455,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 300,
@@ -7487,7 +7569,8 @@ const products = [
           "беж"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 299,
@@ -7588,7 +7671,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 298,
@@ -7670,7 +7754,8 @@ const products = [
           "шоколад"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 294,
@@ -7754,7 +7839,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 295,
@@ -7838,7 +7924,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 100,
@@ -7925,7 +8012,8 @@ const products = [
           "голубой"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 286,
@@ -8018,7 +8106,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 284,
@@ -8112,7 +8201,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 1,
@@ -8202,7 +8292,8 @@ const products = [
           "мокко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 282,
@@ -8287,7 +8378,8 @@ const products = [
           "молочный шоколад"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 281,
@@ -8373,422 +8465,8 @@ const products = [
           "молочный шоколад"
         ]
       }
-    }
-  },
-  {
-    "id": 280,
-    "price": 2060,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99420",
-    "size": "XS S M L XL",
-    "category": "Pants",
-    "image": "/Pants/Checkered Pants/1.webp",
-    "images": [
-      "/Pants/Checkered Pants/2.webp",
-      "/Pants/Checkered Pants/3.webp",
-      "/Pants/Checkered Pants/4.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Pants",
-        "name": "Checkered Pants",
-        "description": [
-          "Straight-cut wool trousers — a universal base for a thoughtful wardrobe. The high waist and neat leg line create a clean, balanced silhouette and emphasize the figure without excess volume. The fabric is soft to the touch, dense and holds its shape well.",
-          "Fabric: natural wool, 75% content",
-          "Details:",
-          "• High waist",
-          "• 2 pockets"
-        ],
-        "colors": [
-          "dark chocolate"
-        ]
-      },
-      "FR": {
-        "category": "Pantalons",
-        "name": "Pantalon à carreaux",
-        "description": [
-          "Pantalon en laine à coupe droite — une base universelle pour une garde-robe réfléchie. La taille haute et la ligne nette des jambes créent une silhouette propre et équilibrée et soulignent la silhouette sans volume excessif. Le tissu est doux au toucher, dense et garde bien sa forme.",
-          "Tissu : laine naturelle, 75% de contenu",
-          "Détails :",
-          "• Taille haute",
-          "• 2 poches"
-        ],
-        "colors": [
-          "chocolat foncé"
-        ]
-      },
-      "UA": {
-        "category": "Брюки",
-        "name": "Картаті брюки",
-        "description": [
-          "Вовняні брюки прямого крою — універсальна база для продуманого гардероба. Висока посадка та акуратна лінія штанин створюють чистий, врівноважений силует і підкреслюють фігуру без зайвого обʼєму. Тканина мʼяка на дотик, щільна та добре тримає форму.",
-          "Тканина: натуральна вовна, 75% у складі",
-          "Деталі:",
-          "• висока посадка",
-          "• 2 кишені"
-        ],
-        "colors": [
-          "темний шоколад"
-        ]
-      },
-      "RU": {
-        "category": "Брюки",
-        "name": "Клетчатые брюки",
-        "description": [
-          "Шерстяные брюки прямого кроя — универсальная база для продуманного гардероба. Высокая посадка и аккуратная линия брючин создают чистый, сбалансированный силуэт и подчёркивают фигуру без лишнего объёма. Ткань мягкая на ощупь, плотная и хорошо держит форму.",
-          "Ткань: натуральная шерсть, 75% в составе",
-          "Детали:",
-          "• высокая посадка",
-          "• 2 кармана"
-        ],
-        "colors": [
-          "тёмный шоколад"
-        ]
-      }
-    }
-  },
-  {
-    "id": 279,
-    "price": 5560,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99419",
-    "size": "XS S M L XL",
-    "category": "Costumes",
-    "image": "/Costumes/Checkered Suit with Pants/1.webp",
-    "images": [
-      "/Costumes/Checkered Suit with Pants/2.webp",
-      "/Costumes/Checkered Suit with Pants/3.webp",
-      "/Costumes/Checkered Suit with Pants/4.webp",
-      "/Costumes/Checkered Suit with Pants/5.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Costumes",
-        "name": "Checkered Suit with Pants",
-        "description": [
-          "A wool suit in deep brown-graphite melange — the embodiment of restrained elegance and functional minimalism. The blazer with a clean fit and straight trousers form a refined, elongated silhouette, equally appropriate for both city looks and business meetings.",
-          "Fabric: natural wool, 75% content",
-          "Details:",
-          "• Cropped blazer",
-          "• High waist"
-        ],
-        "colors": [
-          "dark chocolate"
-        ]
-      },
-      "FR": {
-        "category": "Costumes",
-        "name": "Costume à carreaux avec pantalon",
-        "description": [
-          "Un costume en laine en mélange brun-graphite profond — l'incarnation de l'élégance sobre et du minimalisme fonctionnel. Le blazer avec une coupe nette et le pantalon droit forment une silhouette raffinée et allongée, également appropriée pour les looks urbains et les réunions d'affaires.",
-          "Tissu : laine naturelle, 75% de contenu",
-          "Détails :",
-          "• Blazer court",
-          "• Taille haute"
-        ],
-        "colors": [
-          "chocolat foncé"
-        ]
-      },
-      "UA": {
-        "category": "Костюми",
-        "name": "Картатий костюм із брюками",
-        "description": [
-          "Вовняний костюм у глибокому коричнево-графітовому меланжі — втілення стриманої елегантності та функціонального мінімалізму. Жакет із чіткою посадкою та прямі брюки формують витончений, витягнутий силует, який однаково доречний і для міських образів, і для ділових зустрічей.",
-          "Тканина: натуральна вовна, 75% у складі",
-          "Деталі:",
-          "• вкорочений жакет",
-          "• висока посадка"
-        ],
-        "colors": [
-          "темний шоколад"
-        ]
-      },
-      "RU": {
-        "category": "Костюмы",
-        "name": "Клетчатый костюм с брюками",
-        "description": [
-          "Шерстяной костюм в глубоком коричнево-графитовом меланже — воплощение сдержанной элегантности и функционального минимализма. Жакет с чёткой посадкой и прямые брюки формируют изысканный, вытянутый силуэт, одинаково уместный как для городских образов, так и для деловых встреч.",
-          "Ткань: натуральная шерсть, 75% в составе",
-          "Детали:",
-          "• укороченный жакет",
-          "• высокая посадка"
-        ],
-        "colors": [
-          "тёмный шоколад"
-        ]
-      }
-    }
-  },
-  {
-    "id": 278,
-    "price": 1900,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99418",
-    "size": "XS S M L XL",
-    "category": "Skirts",
-    "image": "/Skirts/Checkered Skirt/1.webp",
-    "images": [
-      "/Skirts/Checkered Skirt/2.webp",
-      "/Skirts/Checkered Skirt/3.webp",
-      "/Skirts/Checkered Skirt/4.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Skirts",
-        "name": "Checkered Skirt",
-        "description": [
-          "A classic wool A-line skirt — universal and feminine. The soft dense fabric drapes beautifully and provides a comfortable fit. The midi length makes the model practical and elegant at the same time. The skirt easily combines with the blazer from the set, knitwear or basic shirts, creating complete looks for every day.",
-          "Fabric: natural wool, 75% content",
-          "Details:",
-          "• A-line silhouette",
-          "• High waist",
-          "• Has pleating"
-        ],
-        "colors": [
-          "dark chocolate"
-        ]
-      },
-      "FR": {
-        "category": "Jupes",
-        "name": "Jupe à carreaux",
-        "description": [
-          "Une jupe trapèze classique en laine — universelle et féminine. Le tissu dense et doux se drape magnifiquement et offre un ajustement confortable. La longueur midi rend le modèle pratique et élégant à la fois. La jupe se combine facilement avec le blazer de l'ensemble, des tricots ou des chemises basiques, créant des looks complets pour tous les jours.",
-          "Tissu : laine naturelle, 75% de contenu",
-          "Détails :",
-          "• Silhouette trapèze",
-          "• Taille haute",
-          "• Avec plissage"
-        ],
-        "colors": [
-          "chocolat foncé"
-        ]
-      },
-      "UA": {
-        "category": "Спідниці",
-        "name": "Картата спідниця",
-        "description": [
-          "Класична вовняна спідниця А-силуету — універсальна та жіночна. М'яка щільна тканина красиво драпірується й забезпечує комфортну посадку. Довжина міді робить модель практичною та елегантною водночас. Спідниця легко комбінується з жакетом із комплекту, трикотажем або базовими сорочками, створюючи завершені образи на кожен день.",
-          "Тканина: натуральна вовна, 75% у складі",
-          "Деталі:",
-          "• А-силуету",
-          "• висока посадка",
-          "• має плісерування"
-        ],
-        "colors": [
-          "темний шоколад"
-        ]
-      },
-      "RU": {
-        "category": "Юбки",
-        "name": "Клетчатая юбка",
-        "description": [
-          "Классическая шерстяная юбка А-силуэта — универсальная и женственная. Мягкая плотная ткань красиво драпируется и обеспечивает комфортную посадку. Длина миди делает модель практичной и элегантной одновременно. Юбка легко комбинируется с жакетом из комплекта, трикотажем или базовыми рубашками, создавая завершённые образы на каждый день.",
-          "Ткань: натуральная шерсть, 75% в составе",
-          "Детали:",
-          "• А-силуэт",
-          "• высокая посадка",
-          "• имеет плиссировку"
-        ],
-        "colors": [
-          "тёмный шоколад"
-        ]
-      }
-    }
-  },
-  {
-    "id": 277,
-    "price": 3500,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99417",
-    "size": "XS S M L XL",
-    "category": "Jackets",
-    "image": "/Jackets/Checkered Jacket/1.webp",
-    "images": [
-      "/Jackets/Checkered Jacket/2.webp",
-      "/Jackets/Checkered Jacket/3.webp",
-      "/Jackets/Checkered Jacket/4.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Jackets",
-        "name": "Checkered Jacket",
-        "description": [
-          "A structured wool blazer with a refined V-neckline — an accent wardrobe base. Neat buttons, clean fit and noble fabric texture create an elegant, polished look. The blazer beautifully holds its shape, emphasizes the waist and easily combines with both skirts and trousers or jeans. Perfect option for office and city looks.",
-          "Fabric: natural wool, 75% content",
-          "Details:",
-          "• Cropped blazer",
-          "• Has lining"
-        ],
-        "colors": [
-          "dark chocolate"
-        ]
-      },
-      "FR": {
-        "category": "Vestes",
-        "name": "Veste à carreaux",
-        "description": [
-          "Un blazer en laine structuré avec un décolleté en V raffiné — une base de garde-robe d'accent. Des boutons soignés, une coupe nette et une texture de tissu noble créent un look élégant et soigné. Le blazer garde magnifiquement sa forme, souligne la taille et se combine facilement avec des jupes, des pantalons ou des jeans. Option parfaite pour les looks de bureau et de ville.",
-          "Tissu : laine naturelle, 75% de contenu",
-          "Détails :",
-          "• Blazer court",
-          "• Avec doublure"
-        ],
-        "colors": [
-          "chocolat foncé"
-        ]
-      },
-      "UA": {
-        "category": "Жакети",
-        "name": "Картатий жакет",
-        "description": [
-          "Структурований вовняний жакет із витонченим V-подібним вирізом — акцентна база гардероба. Акуратні ґудзики, чітка посадка та благородна текстура тканини створюють елегантний, зібраний образ. Жакет красиво тримає форму, підкреслює талію та легко поєднується як зі спідницями, так і з брюками чи джинсами. Ідеальний варіант для офісу та міських образів.",
-          "Тканина: натуральна вовна, 75% у складі",
-          "Деталі:",
-          "• вкорочений жакет",
-          "• має підклад"
-        ],
-        "colors": [
-          "темний шоколад"
-        ]
-      },
-      "RU": {
-        "category": "Жакеты",
-        "name": "Клетчатый жакет",
-        "description": [
-          "Структурированный шерстяной жакет с изысканным V-образным вырезом — акцентная база гардероба. Аккуратные пуговицы, чёткая посадка и благородная текстура ткани создают элегантный, собранный образ. Жакет красиво держит форму, подчёркивает талию и легко сочетается как с юбками, так и с брюками или джинсами. Идеальный вариант для офиса и городских образов.",
-          "Ткань: натуральная шерсть, 75% в составе",
-          "Детали:",
-          "• укороченный жакет",
-          "• имеет подкладку"
-        ],
-        "colors": [
-          "тёмный шоколад"
-        ]
-      }
-    }
-  },
-  {
-    "id": 276,
-    "price": 5400,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99416",
-    "size": "XS S M L XL",
-    "category": "Costumes",
-    "image": "/Costumes/Checkered Suit with Skirt/1.webp",
-    "images": [
-      "/Costumes/Checkered Suit with Skirt/2.webp",
-      "/Costumes/Checkered Suit with Skirt/3.webp",
-      "/Costumes/Checkered Suit with Skirt/4.webp",
-      "/Costumes/Checkered Suit with Skirt/5.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Costumes",
-        "name": "Checkered Suit with Skirt",
-        "description": [
-          "An elegant wool suit in noble checkered pattern — the embodiment of restrained femininity and timeless style. The thoughtful cut emphasizes the silhouette, while the soft natural wool provides comfort and warmth in the cool season. The suit is perfect for both business looks and stylish everyday outings. Wear as a set or combine pieces separately to create new looks.",
-          "Fabric: natural wool, 75% content",
-          "Details:",
-          "• Cropped blazer",
-          "• High waist",
-          "• Pleated skirt"
-        ],
-        "colors": [
-          "dark chocolate"
-        ]
-      },
-      "FR": {
-        "category": "Costumes",
-        "name": "Costume à carreaux avec jupe",
-        "description": [
-          "Un costume élégant en laine à motif à carreaux noble — l'incarnation de la féminité sobre et du style intemporel. La coupe réfléchie souligne la silhouette, tandis que la laine naturelle douce offre confort et chaleur en saison fraîche. Le costume est parfait pour les looks professionnels et les sorties quotidiennes élégantes. Portez en ensemble ou combinez les pièces séparément pour créer de nouveaux looks.",
-          "Tissu : laine naturelle, 75% de contenu",
-          "Détails :",
-          "• Blazer court",
-          "• Taille haute",
-          "• Jupe plissée"
-        ],
-        "colors": [
-          "chocolat foncé"
-        ]
-      },
-      "UA": {
-        "category": "Костюми",
-        "name": "Картатий костюм зі спідницею",
-        "description": [
-          "Елегантний вовняний костюм у благородній клітинці — втілення стриманої жіночності та позачасового стилю. Продуманий крій підкреслює силует, а м'яка натуральна вовна забезпечує комфорт і тепло в прохолодний сезон. Костюм ідеально підходить як для ділових образів, так і для стильних повсякденних виходів. Носіть комплектом або комбінуйте елементи окремо, створюючи нові образи.",
-          "Тканина: натуральна вовна, 75% у складі",
-          "Деталі:",
-          "• вкорочений жакет",
-          "• висока посадка",
-          "• плісерована спідниця"
-        ],
-        "colors": [
-          "темний шоколад"
-        ]
-      },
-      "RU": {
-        "category": "Костюмы",
-        "name": "Клетчатый костюм с юбкой",
-        "description": [
-          "Элегантный шерстяной костюм в благородную клетку — воплощение сдержанной женственности и вневременного стиля. Продуманный крой подчёркивает силуэт, а мягкая натуральная шерсть обеспечивает комфорт и тепло в прохладный сезон. Костюм идеально подходит как для деловых образов, так и для стильных повседневных выходов. Носите комплектом или комбинируйте элементы отдельно, создавая новые образы.",
-          "Ткань: натуральная шерсть, 75% в составе",
-          "Детали:",
-          "• укороченный жакет",
-          "• высокая посадка",
-          "• плиссированная юбка"
-        ],
-        "colors": [
-          "тёмный шоколад"
-        ]
-      }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 270,
@@ -8874,7 +8552,8 @@ const products = [
           "полынь"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 269,
@@ -8960,7 +8639,8 @@ const products = [
           "оливковый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 268,
@@ -9101,7 +8781,8 @@ const products = [
           "темно-синий"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 267,
@@ -9191,7 +8872,8 @@ const products = [
           "гусиная лапка"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 266,
@@ -9277,7 +8959,8 @@ const products = [
           "тёмно-синий"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 265,
@@ -9406,7 +9089,8 @@ const products = [
           "оливковый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 264,
@@ -9495,7 +9179,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 263,
@@ -9585,7 +9270,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 253,
@@ -9679,7 +9365,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": true
   },
   {
     "id": 233,
@@ -9773,7 +9460,8 @@ const products = [
           "какао"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 232,
@@ -9875,7 +9563,8 @@ const products = [
           "гусиная лапка"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 229,
@@ -9961,198 +9650,8 @@ const products = [
           "белый"
         ]
       }
-    }
-  },
-  {
-    "id": 227,
-    "price": 3500,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99368",
-    "size": "XS S M L XL",
-    "category": "Outerwear",
-    "image": "/Outerwear/Urban Mini Trench/1.webp",
-    "images": [
-      "/Outerwear/Urban Mini Trench/2.webp",
-      "/Outerwear/Urban Mini Trench/3.webp",
-      "/Outerwear/Urban Mini Trench/4.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Outerwear",
-        "name": "Urban Mini Trench",
-        "description": [
-          "The cropped trench coat sculpts the silhouette, accentuates the waist, and creates long-leg proportions.",
-          "Perfect for office outfits, smart casual looks, city strolls — easily pairs with turtlenecks, tops, or knitwear.",
-          "Fabric: Premium-quality natural wool providing warmth, comfort, and a pleasant tactile feel.",
-          "[ Composition: 75% wool ]",
-          "Details:",
-          "• Oversized silhouette with a soft yet structured volume.",
-          "• Shoulder area: softly contoured with accent lines that enhance the refined shape.",
-          "• Collar: wide trench-style lapels that add a sense of structure and sophistication."
-        ],
-        "colors": [
-          "dark chocolate"
-        ]
-      },
-      "FR": {
-        "category": "Vêtements d’extérieur",
-        "name": "Mini Trench Urban",
-        "description": [
-          "Le trench court sculpte la silhouette, souligne la taille et crée des proportions allongeantes.",
-          "Parfait pour les looks de bureau, le smart casual ou les promenades en ville — s’associe facilement avec un col roulé, un haut ou un tricot.",
-          "Tissu : laine naturelle de qualité supérieure offrant chaleur, confort et douceur au toucher.",
-          "[ Composition : 75% laine ]",
-          "Détails :",
-          "• Silhouette oversize avec volume souple mais structuré.",
-          "• Épaules : lignes douces et marquées ajoutant une touche raffinée.",
-          "• Col : larges revers de style trench qui apportent structure et élégance."
-        ],
-        "colors": [
-          "chocolat foncé"
-        ]
-      },
-      "UA": {
-        "category": "Верхній одяг",
-        "name": "Міні тренч \"Urban\"",
-        "description": [
-          "Вкорочений тренч моделює силует, виділяє талію та створює пропорції «ноги від вух».",
-          "Тренч підходить для офісних образів, smart casual, прогулянок містом та поєднується з водолазками, топами, гольфами, трикотажем.",
-          "Тканина: Натуральна вовна преміум-якості, що забезпечує тепло, затишок і приємні тактильні відчуття.",
-          "[ Склад: 75% вовни ]",
-          "Деталі:",
-          "• Oversize силует з м’яким, але структурним об’ємом.",
-          "• Плечова зона: м'яко окреслена, з акцентованими лініями, що додають силуету вишуканого вигляду.",
-          "• Комір: широкий тренчовий лацкан, що додає образу статусності та графічності."
-        ],
-        "colors": [
-          "темний шоколад"
-        ]
-      },
-      "RU": {
-        "category": "Верхняя одежда",
-        "name": "Мини-тренч \"Urban\"",
-        "description": [
-          "Укороченный тренч моделирует силуэт, подчёркивает талию и создаёт пропорции «ноги от ушей».",
-          "Подходит для офисных, smart casual и городских образов — сочетается с водолазками, топами и трикотажем.",
-          "Ткань: натуральная шерсть премиум-качества, обеспечивающая тепло, уют и приятные тактильные ощущения.",
-          "[ Состав: 75% шерсти ]",
-          "Детали:",
-          "• Oversize силуэт с мягким, но структурным объёмом.",
-          "• Плечевая зона: мягко очерчена, с акцентными линиями для утончённого силуэта.",
-          "• Воротник: широкий тренчевый лацкан, добавляющий образу статусности и графичности."
-        ],
-        "colors": [
-          "тёмный шоколад"
-        ]
-      }
-    }
-  },
-  {
-    "id": 226,
-    "price": 5560,
-    "isTop": false,
-    "isNew": false,
-    "isSpecialOffer": false,
-    "sku": "99367",
-    "size": "XS S M L XL",
-    "category": "Costumes",
-    "image": "/Costumes/Urban Suit/1.webp",
-    "images": [
-      "/Costumes/Urban Suit/2.webp",
-      "/Costumes/Urban Suit/3.webp",
-      "/Costumes/Urban Suit/4.webp",
-      "/Costumes/Urban Suit/5.webp"
-    ],
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "translations": {
-      "EN": {
-        "category": "Costumes",
-        "name": "Urban Suit",
-        "description": [
-          "The set perfectly holds its shape, looks premium from every angle, and adds a touch of Parisian chic to your look.",
-          "The cropped trench sculpts the silhouette, accentuates the waist, and creates the illusion of longer legs. The palazzo trousers with a deep rise and sharp pleats bring elegant softness and elongate the legs visually.",
-          "Fabric: Premium-quality natural wool providing warmth, comfort, and a pleasant tactile feel.",
-          "[ Composition: 75% wool ]",
-          "Details:",
-          "Trench: Oversized silhouette with soft yet structured volume.",
-          "• Shoulder area: softly contoured with defined lines that enhance the refined shape.",
-          "Pants: Classic mid-rise fit, comfortably fixed at the waist without constriction.",
-          "• Wide palazzo silhouette with smooth expansion from the hips."
-        ],
-        "colors": [
-          "dark chocolate"
-        ]
-      },
-      "FR": {
-        "category": "Costumes",
-        "name": "Costume Urban",
-        "description": [
-          "L’ensemble garde parfaitement sa forme, offre un aspect premium sous tous les angles et ajoute une touche de chic parisien à votre look.",
-          "Le trench court sculpte la silhouette, souligne la taille et allonge visuellement les jambes. Le pantalon palazzo à taille moyenne et plis marqués apporte douceur et élégance au mouvement.",
-          "Tissu : laine naturelle de qualité supérieure offrant chaleur, confort et douceur au toucher.",
-          "[ Composition : 75% laine ]",
-          "Détails :",
-          "Trench : silhouette oversize avec volume structuré mais souple.",
-          "• Épaules : ligne douce et définie, ajoutant de la sophistication au look.",
-          "Pantalon : taille moyenne classique, confortable à la taille.",
-          "• Silhouette large palazzo, légèrement évasée à partir des hanches."
-        ],
-        "colors": [
-          "chocolat foncé"
-        ]
-      },
-      "UA": {
-        "category": "Костюми",
-        "name": "Костюм \"Urban\"",
-        "description": [
-          "Комплект ідеально тримає форму, виглядає преміально з будь-якого ракурсу та додає образу харизму французького шику.",
-          "Вкорочений тренч моделює силует, виділяє талію та створює пропорції «ноги від вух». Брюки палаццо з глибокою посадкою та доглянутими стрілками додають образу елегантної м’якості та візуально подовжують ноги.",
-          "Тканина: Натуральна вовна преміум-якості, що забезпечує тепло, затишок і приємні тактильні відчуття.",
-          "[ Склад: 75% вовни ]",
-          "Деталі:",
-          "Тренч: oversize силует з м’яким, але структурним об’ємом.",
-          "• Плечова зона: м'яко окреслена, з акцентованими лініями, що додають силуету вишуканого вигляду.",
-          "Брюки: класична середня посадка, що комфортно фіксується на талії та не перетискає.",
-          "• Широкі палаццо з плавним розширенням від стегон."
-        ],
-        "colors": [
-          "темний шоколад"
-        ]
-      },
-      "RU": {
-        "category": "Костюмы",
-        "name": "Костюм \"Urban\"",
-        "description": [
-          "Комплект идеально держит форму, выглядит премиально под любым углом и добавляет образу харизму французского шика.",
-          "Укороченный тренч моделирует силуэт, подчёркивает талию и создаёт пропорции «ноги от ушей». Брюки палаццо с глубокой посадкой и ровными стрелками придают мягкость и визуально удлиняют ноги.",
-          "Ткань: натуральная шерсть премиум-качества, обеспечивающая тепло, уют и приятные тактильные ощущения.",
-          "[ Состав: 75% шерсти ]",
-          "Детали:",
-          "Тренч: oversize силуэт с мягким, но структурным объёмом.",
-          "• Плечевая зона: мягко очерчена, с акцентированными линиями для утончённого вида.",
-          "Брюки: классическая средняя посадка, удобно фиксируется на талии.",
-          "• Широкие палаццо с плавным расширением от бёдер."
-        ],
-        "colors": [
-          "тёмный шоколад"
-        ]
-      }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 222,
@@ -10230,7 +9729,8 @@ const products = [
           "серый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 205,
@@ -10324,7 +9824,8 @@ const products = [
           "мокко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 171,
@@ -10410,7 +9911,8 @@ const products = [
           "чёрная"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 158,
@@ -10511,7 +10013,8 @@ const products = [
           "полынь"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 209,
@@ -10609,7 +10112,8 @@ const products = [
           "марсала"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 102,
@@ -10686,7 +10190,8 @@ const products = [
           "марсала"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 201,
@@ -10780,7 +10285,8 @@ const products = [
           "марсала"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 13,
@@ -10837,7 +10343,8 @@ const products = [
           "графит"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 36,
@@ -10945,7 +10452,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 99,
@@ -11033,7 +10541,8 @@ const products = [
           "голубой"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 4,
@@ -11122,7 +10631,8 @@ const products = [
           "джинсовый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 30,
@@ -11181,7 +10691,8 @@ const products = [
           "Черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 27,
@@ -11266,7 +10777,8 @@ const products = [
           "кавовий"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 95,
@@ -11323,7 +10835,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 125,
@@ -11381,7 +10894,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 116,
@@ -11439,7 +10953,8 @@ const products = [
           "белая"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 14,
@@ -11497,7 +11012,8 @@ const products = [
           "білий"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 192,
@@ -11582,7 +11098,8 @@ const products = [
           "графит"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 191,
@@ -11697,7 +11214,8 @@ const products = [
           "графит"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 190,
@@ -11796,7 +11314,8 @@ const products = [
           "тёмный шоколад"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 189,
@@ -11906,7 +11425,8 @@ const products = [
           "чорний"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 26,
@@ -11965,7 +11485,8 @@ const products = [
           "черно-белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 182,
@@ -12047,7 +11568,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 181,
@@ -12129,7 +11651,8 @@ const products = [
           "молочный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 180,
@@ -12211,7 +11734,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 178,
@@ -12297,7 +11821,8 @@ const products = [
           "шоколад"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 175,
@@ -12384,7 +11909,8 @@ const products = [
           "масло"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 161,
@@ -12501,7 +12027,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 159,
@@ -12591,7 +12118,8 @@ const products = [
           "какао-пудра"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 153,
@@ -12689,7 +12217,8 @@ const products = [
           "шоколад"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 152,
@@ -12779,7 +12308,8 @@ const products = [
           "шоколад"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 151,
@@ -12865,7 +12395,8 @@ const products = [
           "масло"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 147,
@@ -12963,7 +12494,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 146,
@@ -13038,7 +12570,8 @@ const products = [
           "один цвет"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 145,
@@ -13113,7 +12646,8 @@ const products = [
           "конопляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 144,
@@ -13211,7 +12745,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 143,
@@ -13330,7 +12865,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 142,
@@ -13427,7 +12963,8 @@ const products = [
           "голубой"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 141,
@@ -13524,7 +13061,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 140,
@@ -13638,7 +13176,8 @@ const products = [
           "лимонный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 134,
@@ -13696,7 +13235,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 133,
@@ -13768,7 +13308,8 @@ const products = [
           "конопляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 132,
@@ -13842,7 +13383,8 @@ const products = [
           "молоко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 131,
@@ -13935,7 +13477,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 130,
@@ -14050,7 +13593,8 @@ const products = [
           "Желтый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 129,
@@ -14108,7 +13652,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 128,
@@ -14166,7 +13711,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 127,
@@ -14223,7 +13769,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 126,
@@ -14281,7 +13828,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 124,
@@ -14357,7 +13905,8 @@ const products = [
           "желтый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 123,
@@ -14435,7 +13984,8 @@ const products = [
           "конопляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 122,
@@ -14493,7 +14043,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 120,
@@ -14604,7 +14155,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 118,
@@ -14713,7 +14265,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 117,
@@ -14787,7 +14340,8 @@ const products = [
           "пудра"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 115,
@@ -14858,7 +14412,8 @@ const products = [
           "изумрудная"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 114,
@@ -14916,7 +14471,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 113,
@@ -14991,7 +14547,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 112,
@@ -15063,7 +14620,8 @@ const products = [
           "цвет воды"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 110,
@@ -15121,7 +14679,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 109,
@@ -15179,7 +14738,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 108,
@@ -15237,7 +14797,8 @@ const products = [
           "карамель"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 97,
@@ -15321,7 +14882,8 @@ const products = [
           "синий"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 92,
@@ -15420,7 +14982,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 91,
@@ -15515,7 +15078,8 @@ const products = [
           "оливка"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 90,
@@ -15573,7 +15137,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 81,
@@ -15629,7 +15194,8 @@ const products = [
           "конопляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 80,
@@ -15685,7 +15251,8 @@ const products = [
           "конопляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 79,
@@ -15741,7 +15308,8 @@ const products = [
           "конопляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 78,
@@ -15797,7 +15365,8 @@ const products = [
           "конопляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 77,
@@ -15855,7 +15424,8 @@ const products = [
           "конопляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 76,
@@ -15914,7 +15484,8 @@ const products = [
           "конопляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 75,
@@ -15973,7 +15544,8 @@ const products = [
           "конопляный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 74,
@@ -16048,7 +15620,8 @@ const products = [
           "молоко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 72,
@@ -16123,7 +15696,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 63,
@@ -16183,7 +15757,8 @@ const products = [
           "молоко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 62,
@@ -16246,7 +15821,8 @@ const products = [
           "молоко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 57,
@@ -16323,7 +15899,8 @@ const products = [
           "пудра"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 55,
@@ -16429,7 +16006,8 @@ const products = [
           "пудра"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 54,
@@ -16497,7 +16075,8 @@ const products = [
           "молоко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 53,
@@ -16565,7 +16144,8 @@ const products = [
           "молоко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 52,
@@ -16657,7 +16237,8 @@ const products = [
           "цвет воды"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 49,
@@ -16767,7 +16348,8 @@ const products = [
           "цвет воды"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 47,
@@ -16880,7 +16462,8 @@ const products = [
           "цвет воды"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 46,
@@ -16942,7 +16525,8 @@ const products = [
           "молоко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 45,
@@ -17056,7 +16640,8 @@ const products = [
           "молоко"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 44,
@@ -17152,7 +16737,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 23,
@@ -17205,7 +16791,8 @@ const products = [
         "description": "Жилет с подкладкой + брюки палаццо с высокой посадкой. Каждый элемент можно приобрести отдельно.\nТкань: костюмная ткань (75% вискоза, 25% полиэстер)",
         "color": "джинс"
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 28,
@@ -17264,7 +16851,8 @@ const products = [
           "Черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 29,
@@ -17334,7 +16922,8 @@ const products = [
           "Черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 37,
@@ -17418,7 +17007,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   },
   {
     "id": 38,
@@ -17476,7 +17066,8 @@ const products = [
           "черный"
         ]
       }
-    }
+    },
+    "isNewYearOffer": false
   }
 ];
 

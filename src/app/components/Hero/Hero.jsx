@@ -90,9 +90,9 @@ export default function Hero() {
       {
         type: "video",
         src: "/hoom/bannerblackvideo.mp4?v=9",
-        mobileSrc: "/hoom/bannerblackvideo-mobile.mp4?v=8",
+        mobileSrc: "/hoom/NewYearVideo-mobile.mp4?v=2",
         poster: "/hoom/optimized/BannerVideoPosterDesk.webp?v=9",
-        mobilePoster: "/hoom/optimized/BannerBlackVideoPosterMob.jpg?v=8",
+        mobilePoster: "/hoom/optimized/NewYearVideoPosterMob.webp?v=1",
         startAtSec: 2,
         alt: "Latore banner video",
         ctaText: t[4],

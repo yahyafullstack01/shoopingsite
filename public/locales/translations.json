@@ -56,6 +56,13 @@
         "sessionError": "Could not create session. Try refreshing the page.",
         "addToCartError": "Error adding to cart"
       },
+      "newYear": {
+        "menuLabel": "NEW YEAR 2027",
+        "heading": "New Year Collection",
+        "subtitle": "Festive looks for the season ahead",
+        "badge": "NEW YEAR",
+        "cta": "Shop the collection"
+      },
       "follow_us": ["Follow Us"],
       "Footer": ["Poltavskyi Shliakh St, 144 А Kharkiv", "Torhovyy Tsentr", "Kyyivsʹkyy Ivano Frankivsk"],
       "categoryCatalog": {
@@ -363,6 +370,13 @@
         "empty": "Пропозиції зʼявляться незабаром.",
         "sessionError": "Не вдалося створити сесію. Спробуйте оновити сторінку.",
         "addToCartError": "Помилка при додаванні до кошика"
+      },
+      "newYear": {
+        "menuLabel": "НОВИЙ РІК 2027",
+        "heading": "Новорічна колекція",
+        "subtitle": "Святкові образи для прийдешнього сезону",
+        "badge": "НОВИЙ РІК",
+        "cta": "До колекції"
       },
       "follow_us": ["Слідкуйте за нами"],
       "Footer": ["Вул.Полтавський шлях 144А Харків", "Торговий центр", "Київський Івано-Франківськ"],
@@ -686,6 +700,13 @@
         "empty": "Предложения появятся скоро.",
         "sessionError": "Не удалось создать сессию. Попробуйте обновить страницу.",
         "addToCartError": "Ошибка при добавлении в корзину"
+      },
+      "newYear": {
+        "menuLabel": "НОВЫЙ ГОД 2027",
+        "heading": "Новогодняя коллекция",
+        "subtitle": "Праздничные образы для нового сезона",
+        "badge": "НОВЫЙ ГОД",
+        "cta": "К коллекции"
       },
       "follow_us": ["Следите за нами"],
       "Footer": ["Ул. Полтавский шлях 144А Харьков", "Торговый центр", "Киевский Ивано-Франковск"],

@@ -37,6 +37,8 @@ const getProductSrc = (product) => {
 const NewYearOffersInfo = ({ products }) => {
   const { language, translateList } = useLanguage();
   const priceLabel = translateList("Infoform", "header")?.[8] || "Price";
+  const newYearT = translateList("home", "newYear") || {};
+  const addToCartLabel = translateList("home", "infoForm")?.addToCart || "ADD TO CART";
 
   const [selectedProduct, setSelectedProduct] = useState(null);
   const [showModal, setShowModal] = useState(false);
@@ -49,12 +51,7 @@ const NewYearOffersInfo = ({ products }) => {
   const onlyNewYear = useMemo(
     () =>
       Array.isArray(products)
-        ? products.filter(
-            (p) =>
-              p.isNewYearOffer === true ||
-              p.isNewYear === true ||
-              p.tags?.includes("new-year")
-          )
+        ? products.filter((p) => p.isNewYearOffer === true)
         : [],
     [products]
   );
@@ -126,11 +123,42 @@ const NewYearOffersInfo = ({ products }) => {
   }, []);
 
   return (
-    <section className="bg-white dark:bg-zinc-900 py-14 px-5">
-      <h2 className="text-3xl font-semibold text-center mb-8 uppercase">
-        Новорічні пропозиції
-      </h2>
+    <section className="bg-white dark:bg-zinc-900">
+      {/* Festive hero banner — reuses the Winter Collection photography
+          already on the homepage, in the brand's black/gold promo
+          palette (same as the former Black Friday treatment). */}
+      <div className="relative isolate flex h-[46vh] min-h-[320px] w-full items-center justify-center overflow-hidden bg-black sm:h-[52vh]">
+        <Image
+          src="/hoom/WinterCollection1-desk.webp"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="hidden object-cover opacity-70 sm:block"
+        />
+        <Image
+          src="/hoom/WinterCollection1-mobile.webp"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover opacity-70 sm:hidden"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/10" />
+        <div className="relative z-10 px-5 text-center text-[#f4f0ea]">
+          <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.45em] text-[#c4a574] sm:text-xs">
+            LATORE
+          </p>
+          <h2 className="text-3xl font-semibold uppercase tracking-wide sm:text-5xl">
+            {newYearT.menuLabel || "New Year 2027"}
+          </h2>
+          <p className="mx-auto mt-4 max-w-md text-sm text-white/80 sm:text-base">
+            {newYearT.subtitle || newYearT.heading || "Festive looks for the season ahead"}
+          </p>
+        </div>
+      </div>
 
+      <div className="px-5 py-14">
       <div className="grid gap-6 grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
         {orderedNewYear.map((product) => {
           const id = getId(product);
@@ -151,7 +179,7 @@ const NewYearOffersInfo = ({ products }) => {
               >
                 <Image
                   src={getProductSrc(product)}
-                  alt={product.name}
+                  alt={product.translations?.[language]?.name || product.name || "Product"}
                   width={300}
                   height={400}
                   className="w-full h-full object-cover rounded"
@@ -167,8 +195,8 @@ const NewYearOffersInfo = ({ products }) => {
                   {isFav ? <FaHeart className="text-red-600" /> : <FaRegHeart />}
                 </button>
 
-                <span className="absolute top-2 left-2 bg-black text-white text-xs px-2 py-1 rounded">
-                  NEW YEAR
+                <span className="absolute top-2 left-2 rounded bg-[#0a0a0a] px-2 py-1 text-xs font-semibold uppercase tracking-wide text-[#c4a574]">
+                  {newYearT.badge || "NEW YEAR"}
                 </span>
               </div>
 
@@ -193,13 +221,14 @@ const NewYearOffersInfo = ({ products }) => {
                   setSelectedProduct(product);
                   setShowModal(true);
                 }}
-                className="mt-3 w-full bg-green-600 text-white py-2 rounded"
+                className="mt-3 w-full rounded bg-[#0a0a0a] py-2 text-sm font-semibold uppercase tracking-wide text-[#c4a574] transition hover:bg-neutral-900"
               >
-                ДОДАТИ В КОШИК
+                {addToCartLabel}
               </button>
             </article>
           );
         })}
+      </div>
       </div>
 
       {showBanner && selectedProduct && (
