@@ -1,5 +1,171 @@
 [
   {
+    "id": 392,
+    "price": 3300,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99532",
+    "color": "chocolate",
+    "size": "XS S M L XL",
+    "category": "Dresses",
+    "image": "/Dress/Satin Belted Chocolate Dress/1.webp",
+    "images": [
+      "/Dress/Satin Belted Chocolate Dress/2.webp",
+      "/Dress/Satin Belted Chocolate Dress/3.webp",
+      "/Dress/Satin Belted Chocolate Dress/4.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Dresses",
+        "name": "Satin Belted Dress",
+        "description": [
+          "Designed for special occasions, this satin dress stands out with elegant simplicity and a refined play of textures. The soft sheen of satin highlights every movement, while the flawless silhouette flatters your femininity.",
+          "Voluminous sleeves with soft draping form an expressive silhouette and add contemporary elegance to the design.",
+          "An accent wide belt emphasizes the waist, structures the look, and allows you to adjust the fit individually.",
+          "Pleats along the waist and hips create a soft construction that flows into a smooth hem — minimalist yet striking.",
+          "Fabric: satin.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "chocolate"
+        ]
+      },
+      "FR": {
+        "category": "Robes",
+        "name": "Robe satinée ceinturée",
+        "description": [
+          "Conçue pour les occasions spéciales, cette robe en satin se distingue par une simplicité élégante et un jeu raffiné de textures. L'éclat doux du satin souligne chaque mouvement, tandis que la silhouette impeccable met en valeur votre féminité.",
+          "Des manches volumineuses au drapé souple forment une silhouette expressive et apportent une élégance contemporaine au modèle.",
+          "Une large ceinture en accent souligne la taille, structure le look et permet d'ajuster la coupe individuellement.",
+          "Des plis au niveau de la taille et des hanches créent une construction souple qui s'écoule vers un bas fluide — minimaliste mais saisissant.",
+          "Tissu : satin.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "chocolat"
+        ]
+      },
+      "UA": {
+        "category": "Сукні",
+        "name": "Сатинова сукня з поясом",
+        "description": [
+          "Створена для особливих подій, ця сатинова сукня вирізняється елегантною простотою та витонченою грою фактур. М'яке сяйво сатину підкреслює кожен рух, а бездоганний силует працює на вашу жіночність.",
+          "Об'ємні рукави з м'яким драпуванням формують виразний силует та додають моделі сучасної елегантності.",
+          "Акцентний широкий пояс підкреслює талію, структурує образ і дозволяє індивідуально регулювати посадку.",
+          "Складки по лінії талії та стегон формують м'яку, перетікаючу в плавний низ конструкцію — мінімалістичну, але вражаючу.",
+          "Тканина: сатин.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "шоколад"
+        ]
+      },
+      "RU": {
+        "category": "Платья",
+        "name": "Сатиновое платье с поясом",
+        "description": [
+          "Созданное для особых событий, это сатиновое платье выделяется элегантной простотой и утончённой игрой фактур. Мягкое сияние сатина подчёркивает каждое движение, а безупречный силуэт работает на вашу женственность.",
+          "Объёмные рукава с мягкой драпировкой формируют выразительный силуэт и добавляют модели современной элегантности.",
+          "Акцентный широкий пояс подчёркивает талию, структурирует образ и позволяет индивидуально регулировать посадку.",
+          "Складки по линии талии и бёдер формируют мягкую, перетекающую в плавный низ конструкцию — минималистичную, но впечатляющую.",
+          "Ткань: сатин.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "шоколад"
+        ]
+      }
+    }
+  },
+  {
+    "id": 391,
+    "price": 1400,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99531",
+    "color": "chocolate",
+    "size": "XS S M L XL",
+    "category": "Tops",
+    "image": "/Tops/Satin One-Shoulder Top/1.webp",
+    "images": [
+      "/Tops/Satin One-Shoulder Top/2.webp",
+      "/Tops/Satin One-Shoulder Top/3.webp",
+      "/Tops/Satin One-Shoulder Top/4.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Tops",
+        "name": "Satin One-Shoulder Top",
+        "description": [
+          "Light, fluid, and magnetic — a top made for special moments. The asymmetry reveals one shoulder, adding elegant drama and modern femininity to the look.",
+          "The satin softly shimmers with movement, and the relaxed silhouette flatters the figure, creating lightness and flowing lines. Pairs beautifully with both classic trousers and more extravagant pieces — the top always remains the focal point.",
+          "Fabric: satin.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "chocolate"
+        ]
+      },
+      "FR": {
+        "category": "Hauts",
+        "name": "Haut satiné asymétrique",
+        "description": [
+          "Léger, fluide et magnétique — un haut pensé pour les moments spéciaux. L'asymétrie dévoile une épaule, ajoutant au look un drame élégant et une féminité moderne.",
+          "Le satin chatoie doucement au mouvement, et la coupe ample joue harmonieusement avec la silhouette, créant légèreté et fluidité des lignes. Se marie aussi bien avec un pantalon classique qu'avec des pièces plus extravagantes — l'accent reste toujours sur le haut.",
+          "Tissu : satin.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "chocolat"
+        ]
+      },
+      "UA": {
+        "category": "Топи",
+        "name": "Сатиновий топ на одне плече",
+        "description": [
+          "Легкий, струмкий та магнетичний — топ, який створений для особливих моментів. Асиметрія відкриває одне плече, додаючи образу елегантної драматичності та сучасної жіночності.",
+          "Сатин м'яко переливається у русі, а вільний силует красиво грає на фігурі, створюючи легкість і плавність ліній. Поєднується як із класичними брюками, так і з більш екстравагантними моделями — акцент на топі завжди залишиться незмінним.",
+          "Тканина: сатин.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "шоколад"
+        ]
+      },
+      "RU": {
+        "category": "Топы",
+        "name": "Сатиновый топ на одно плечо",
+        "description": [
+          "Лёгкий, струящийся и магнетический — топ, созданный для особенных моментов. Асимметрия открывает одно плечо, добавляя образу элегантного драматизма и современной женственности.",
+          "Сатин мягко переливается в движении, а свободный силуэт красиво играет на фигуре, создавая лёгкость и плавность линий. Сочетается как с классическими брюками, так и с более экстравагантными моделями — акцент на топе всегда остаётся неизменным.",
+          "Ткань: сатин.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "шоколад"
+        ]
+      }
+    }
+  },
+  {
     "id": 390,
     "price": 5210,
     "isTop": false,

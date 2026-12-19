@@ -2,7 +2,7 @@ import products from '../../data/products.js';
 import fetch from 'node-fetch';
 
 // Заміни локальний URL на URL Render:
-const API_URL = 'https://shoopingsite-backend-1.onrender.com/api/seed-products';
+const API_URL = 'https://shoopingsite-backend-4dzi.onrender.com/api/seed-products';
 const BATCH_SIZE = 50;
 
 const delay = ms => new Promise(res => setTimeout(res, ms));
