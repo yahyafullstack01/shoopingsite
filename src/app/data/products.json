@@ -1,5 +1,89 @@
 [
   {
+    "id": 393,
+    "price": 3350,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99533",
+    "color": "leopard",
+    "size": "XS S M L XL",
+    "category": "Costumes",
+    "image": "/Costumes/Leo Sequin Suit/1.webp",
+    "images": [
+      "/Costumes/Leo Sequin Suit/2.webp",
+      "/Costumes/Leo Sequin Suit/3.webp",
+      "/Costumes/Leo Sequin Suit/4.webp",
+      "/Costumes/Leo Sequin Suit/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Costumes",
+        "name": "Leo Suit",
+        "description": [
+          "A striking set created for those who love the combination of comfort, femininity, and dramatic shine. The leopard sequin fabric looks luxurious while softly following the body's movement, adding a playful shimmer to the look.",
+          "Top: a cropped silhouette that accents the waist. A soft V-neckline that highlights the décolletage. A close fit thanks to the construction and fabric. Wide straps for comfort and stability.",
+          "Skirt: maxi length for an elegant, elongated silhouette. A light flare at the bottom — freedom of movement and a beautiful walk. A high waist that shapes the proportions and emphasizes the waistline. The soft shimmer of the sequins creates a dynamic effect in motion.",
+          "Fabric: leopard sequin.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "leopard"
+        ]
+      },
+      "FR": {
+        "category": "Costumes",
+        "name": "Costume Leo",
+        "description": [
+          "Un ensemble saisissant conçu pour celles qui aiment allier confort, féminité et éclat spectaculaire. Le tissu pailleté léopard paraît luxueux tout en épousant doucement les mouvements du corps, ajoutant une touche de scintillement ludique au look.",
+          "Haut : silhouette courte qui accentue la taille. Décolleté en V doux qui souligne la ligne du buste. Coupe ajustée grâce à la construction et au tissu. Larges bretelles pour un confort et une stabilité optimaux.",
+          "Jupe : longueur maxi pour une silhouette élégante et allongée. Léger évasement vers le bas — liberté de mouvement et démarche gracieuse. Taille haute qui structure les proportions et souligne la taille. Le doux scintillement des paillettes crée un effet dynamique en mouvement.",
+          "Tissu : paillettes léopard.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "léopard"
+        ]
+      },
+      "UA": {
+        "category": "Костюми",
+        "name": "Костюм Leo",
+        "description": [
+          "Ефектний комплект, створений для тих, хто любить поєднання комфорту, жіночності та драматичного блиску. Леопардова паєтка виглядає розкішно, але водночас м'яко лягає по фігурі, повторюючи рухи та додаючи образу грайливого сяйва.",
+          "Топ: вкорочений силует, що акцентує талію. М'який V-виріз, який підкреслює лінію декольте. Щільна посадка на фігурі завдяки конструкції та тканині. Широкі бретелі для комфорту й стабільності.",
+          "Спідниця: довжина максі для елегантного витягнутого силуету. Легке розкльошення донизу — свобода руху та красива хода. Висока посадка, яка формує пропорції та підкреслює талію. М'яке мерехтіння паєтки створює динамічний ефект під час руху.",
+          "Тканина: леопардова паєтка.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "леопард"
+        ]
+      },
+      "RU": {
+        "category": "Костюмы",
+        "name": "Костюм Leo",
+        "description": [
+          "Эффектный комплект, созданный для тех, кто любит сочетание комфорта, женственности и драматичного блеска. Леопардовая пайетка выглядит роскошно, но при этом мягко облегает фигуру, повторяя движения и добавляя образу игривого сияния.",
+          "Топ: укороченный силуэт, акцентирующий талию. Мягкий V-образный вырез, подчёркивающий линию декольте. Плотная посадка по фигуре благодаря конструкции и ткани. Широкие бретели для комфорта и устойчивости.",
+          "Юбка: длина макси для элегантного вытянутого силуэта. Лёгкое расклешение книзу — свобода движения и красивая походка. Высокая посадка, формирующая пропорции и подчёркивающая талию. Мягкое мерцание пайеток создаёт динамичный эффект в движении.",
+          "Ткань: леопардовая пайетка.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "леопард"
+        ]
+      }
+    }
+  },
+  {
     "id": 392,
     "price": 3300,
     "isNew": true,
