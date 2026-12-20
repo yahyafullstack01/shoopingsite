@@ -1,5 +1,204 @@
 const products = [
   {
+    "id": 396,
+    "price": 2100,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99536",
+    "color": "leopard",
+    "size": "XS S M L XL",
+    "category": "Pants",
+    "image": "/Pants/Leopard Sequin Pants/1.webp",
+    "images": [
+      "/Pants/Leopard Sequin Pants/2.webp",
+      "/Pants/Leopard Sequin Pants/3.webp",
+      "/Pants/Leopard Sequin Pants/4.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Pants",
+        "name": "Leopard Sequin Pants",
+        "description": [
+          "Pants that need no extra words — they set the mood and the tone of the whole look on their own. Made from fabric fully embroidered with leopard-print sequins: the shine softly shifts with movement, creating an effect of depth and luxurious texture.",
+          "A wide cut that elongates the silhouette and adds lightness to every step.",
+          "A comfortable fit that lets you feel confident in any situation — from a party to a bold everyday look.",
+          "Fabric with full sequin coverage.",
+          "A rich pattern with delicate shine.",
+          "Wide legs that visually elongate the legs.",
+          "Soft and comfortable fit.",
+          "Fabric: leopard sequin.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "leopard"
+        ]
+      },
+      "FR": {
+        "category": "Pantalons",
+        "name": "Pantalon Paillettes Léopard",
+        "description": [
+          "Un pantalon qui n'a besoin d'aucun mot supplémentaire — il crée l'ambiance et donne le ton à toute la tenue. Confectionné dans un tissu entièrement brodé de paillettes à imprimé léopard : l'éclat se déplace doucement avec le mouvement, créant un effet de profondeur et une texture luxueuse.",
+          "Une coupe large qui allonge la silhouette et apporte de la légèreté à chaque pas.",
+          "Une coupe confortable qui permet de se sentir sûre de soi en toute situation — d'une fête à un look quotidien audacieux.",
+          "Tissu entièrement recouvert de paillettes.",
+          "Un motif riche à l'éclat délicat.",
+          "Jambes larges qui allongent visuellement les jambes.",
+          "Coupe douce et confortable.",
+          "Tissu : paillettes léopard.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "léopard"
+        ]
+      },
+      "UA": {
+        "category": "Брюки",
+        "name": "Брюки у паєтку",
+        "description": [
+          "Брюки, що не потребують додаткових слів — вони самі створюють настрій і задають тон усьому образу. Модель виконана з тканини, розшитої паєтками з леопардовим принтом: блиск м'яко переливається при русі, створюючи ефект глибини та дорогої фактури.",
+          "Широкий крій подовжує силует та додає легкості кроку.",
+          "Комфортна посадка дозволяє відчувати себе впевнено у будь-якій ситуації — від вечірки до сміливого повсякденного луку.",
+          "Тканина з повним паєтковим покриттям.",
+          "Насичений візерунок з делікатним блиском.",
+          "Широкі брюки, що візуально подовжують ноги.",
+          "М'яке та комфортне прилягання.",
+          "Тканина: леопардова паєтка.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "леопард"
+        ]
+      },
+      "RU": {
+        "category": "Брюки",
+        "name": "Брюки в пайетку",
+        "description": [
+          "Брюки, которые не нуждаются в дополнительных словах — они сами создают настроение и задают тон всему образу. Модель выполнена из ткани, расшитой пайетками с леопардовым принтом: блеск мягко переливается при движении, создавая эффект глубины и дорогой фактуры.",
+          "Широкий крой удлиняет силуэт и добавляет лёгкости шагу.",
+          "Комфортная посадка позволяет чувствовать себя уверенно в любой ситуации — от вечеринки до смелого повседневного лука.",
+          "Ткань с полным пайеточным покрытием.",
+          "Насыщенный узор с деликатным блеском.",
+          "Широкие брюки, которые визуально удлиняют ноги.",
+          "Мягкая и комфортная посадка.",
+          "Ткань: леопардовая пайетка.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "леопард"
+        ]
+      }
+    }
+  },
+  {
+    "id": 395,
+    "price": 3250,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99535",
+    "color": "leopard",
+    "size": "XS S M L XL",
+    "category": "Dresses",
+    "image": "/Dress/Leo Sequin Dress/1.webp",
+    "images": [
+      "/Dress/Leo Sequin Dress/2.webp",
+      "/Dress/Leo Sequin Dress/3.webp",
+      "/Dress/Leo Sequin Dress/4.webp",
+      "/Dress/Leo Sequin Dress/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Dresses",
+        "name": "Leo Dress",
+        "description": [
+          "Bright, playful, and made to turn heads. This dress combines a fitted bodice with a defined waist and a voluminous asymmetric skirt with a tulle train — a look impossible to go unnoticed in.",
+          "Striking leopard sequins with deep shine.",
+          "A fitted silhouette that flatters the figure.",
+          "Long sleeves and a round neckline for a comfortable fit.",
+          "An asymmetric skirt with multi-layered tulle.",
+          "A light dramatic train that moves beautifully while walking.",
+          "A covered top construction paired with an accent on the legs.",
+          "Fabric: leopard sequin.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "leopard"
+        ]
+      },
+      "FR": {
+        "category": "Robes",
+        "name": "Robe Leo",
+        "description": [
+          "Vive, joueuse et faite pour attirer les regards. Cette robe allie un corsage ajusté à une taille marquée et une jupe asymétrique volumineuse avec une traîne en tulle — un look impossible à ignorer.",
+          "Paillettes léopard saisissantes à l'éclat profond.",
+          "Silhouette ajustée qui met la figure en valeur.",
+          "Manches longues et encolure ronde pour un confort optimal.",
+          "Jupe asymétrique en tulle multicouche.",
+          "Une traîne dramatique légère qui bouge magnifiquement en marchant.",
+          "Une construction couvrante en haut, associée à un accent sur les jambes.",
+          "Tissu : paillettes léopard.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "léopard"
+        ]
+      },
+      "UA": {
+        "category": "Сукні",
+        "name": "Сукня Leo",
+        "description": [
+          "Яскрава, грайлива і створена для того, щоб привертати увагу. Ця сукня поєднує обтислий верх із виразною талією та пишною асиметричною спідницею зі шлейфом із фатину — образ, у якому неможливо залишитися непоміченою.",
+          "Ефектна леопардова паєтка з глибоким сяйвом.",
+          "Приталений силует, який підкреслює фігуру.",
+          "Довгі рукави та круглий виріз для комфортної посадки.",
+          "Асиметрична спідниця з багатошаровим фатином.",
+          "Легкий драматичний шлейф, що красиво рухається під час ходьби.",
+          "Закрита конструкція зверху, поєднана з акцентом на ноги.",
+          "Тканина: леопардова паєтка.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "леопард"
+        ]
+      },
+      "RU": {
+        "category": "Платья",
+        "name": "Платье Leo",
+        "description": [
+          "Яркое, игривое и созданное для того, чтобы привлекать внимание. Это платье сочетает облегающий верх с выразительной талией и пышную асимметричную юбку со шлейфом из фатина — образ, в котором невозможно остаться незамеченной.",
+          "Эффектная леопардовая пайетка с глубоким сиянием.",
+          "Приталенный силуэт, подчёркивающий фигуру.",
+          "Длинные рукава и круглый вырез для комфортной посадки.",
+          "Асимметричная юбка с многослойным фатином.",
+          "Лёгкий драматичный шлейф, красиво двигающийся при ходьбе.",
+          "Закрытая конструкция сверху в сочетании с акцентом на ноги.",
+          "Ткань: леопардовая пайетка.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "леопард"
+        ]
+      }
+    }
+  },
+  {
     "id": 394,
     "price": 3510,
     "isNew": true,
