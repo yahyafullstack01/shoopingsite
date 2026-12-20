@@ -1,5 +1,709 @@
 [
   {
+    "id": 407,
+    "price": 4400,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99547",
+    "color": "graphite",
+    "size": "XS S M L XL",
+    "category": "Costumes",
+    "image": "/Costumes/Graphite Wool Suit/1.webp",
+    "images": [
+      "/Costumes/Graphite Wool Suit/2.webp",
+      "/Costumes/Graphite Wool Suit/3.webp",
+      "/Costumes/Graphite Wool Suit/4.webp",
+      "/Costumes/Graphite Wool Suit/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Costumes",
+        "name": "Graphite Suit",
+        "description": [
+          "An elegant wool set made for those who seek the perfect balance of warmth, comfort, and a refined silhouette. A clean-cut design, a waist accent, and a restrained texture make this set a versatile choice for winter — for formal events as well as everyday outings.",
+          "Jacket: a fitted silhouette that forms an expressive waistline.",
+          "Classic lapels and elegant decorative buttons.",
+          "Long sleeves and a perfect fit through the shoulders.",
+          "Dense, warm wool that holds its shape.",
+          "Mini skirt: a high waist that accentuates the waistline.",
+          "Wide pleats create beautiful volume and feminine movement.",
+          "A comfortable length and a dense fabric texture.",
+          "Fabric: 75% natural wool.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "graphite"
+        ]
+      },
+      "FR": {
+        "category": "Costumes",
+        "name": "Ensemble Graphite",
+        "description": [
+          "Un ensemble en laine élégant conçu pour celles qui recherchent l'équilibre parfait entre chaleur, confort et silhouette raffinée. Une coupe nette, un accent à la taille et une texture discrète font de cet ensemble un choix polyvalent pour l'hiver — pour les événements formels comme pour les sorties quotidiennes.",
+          "Veste : une silhouette ajustée qui forme une taille expressive.",
+          "Revers classiques et élégants boutons décoratifs.",
+          "Manches longues et coupe parfaite au niveau des épaules.",
+          "Laine dense et chaude qui garde sa forme.",
+          "Mini-jupe : une taille haute qui accentue la ligne de taille.",
+          "De larges plis créent un beau volume et un mouvement féminin.",
+          "Une longueur confortable et une texture de tissu dense.",
+          "Tissu : 75% laine naturelle.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "graphite"
+        ]
+      },
+      "UA": {
+        "category": "Костюми",
+        "name": "Костюм Graphite",
+        "description": [
+          "Елегантний вовняний комплект, створений для тих, хто шукає ідеальний баланс між теплом, комфортом і вишуканим силуетом. Лаконічний крій, акцент на талії та стримана фактура роблять цей сет універсальним вибором для зими — як для офіційних подій, так і для повсякденних виходів.",
+          "Жакет: приталений силует, що формує виразну талію.",
+          "Класичні лацкани та витончені декоративні ґудзики.",
+          "Довгі рукави та ідеальна посадка по плечах.",
+          "Щільна тепла вовна, що тримає форму.",
+          "Міні спідниця: висока посадка, що підкреслює лінію талії.",
+          "Широкі складки створюють красивий об'єм і жіночний рух.",
+          "Комфортна довжина та щільна текстура тканини.",
+          "Тканина: 75% натуральної вовни у складі.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "графіт"
+        ]
+      },
+      "RU": {
+        "category": "Костюмы",
+        "name": "Костюм Graphite",
+        "description": [
+          "Элегантный шерстяной комплект, созданный для тех, кто ищет идеальный баланс между теплом, комфортом и изысканным силуэтом. Лаконичный крой, акцент на талии и сдержанная фактура делают этот сет универсальным выбором для зимы — как для официальных событий, так и для повседневных выходов.",
+          "Жакет: приталенный силуэт, формирующий выразительную талию.",
+          "Классические лацканы и изящные декоративные пуговицы.",
+          "Длинные рукава и идеальная посадка по плечам.",
+          "Плотная тёплая шерсть, которая держит форму.",
+          "Мини-юбка: высокая посадка, подчёркивающая линию талии.",
+          "Широкие складки создают красивый объём и женственное движение.",
+          "Комфортная длина и плотная текстура ткани.",
+          "Ткань: 75% натуральной шерсти в составе.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "графит"
+        ]
+      }
+    }
+  },
+  {
+    "id": 406,
+    "price": 6300,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99546",
+    "color": "camel",
+    "size": "XS S M L XL",
+    "category": "Costumes",
+    "image": "/Costumes/Camel Wool Suit with Skirt/1.webp",
+    "images": [
+      "/Costumes/Camel Wool Suit with Skirt/2.webp",
+      "/Costumes/Camel Wool Suit with Skirt/3.webp",
+      "/Costumes/Camel Wool Suit with Skirt/4.webp",
+      "/Costumes/Camel Wool Suit with Skirt/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Costumes",
+        "name": "Camel Suit with Skirt",
+        "description": [
+          "A wool suit in a caramel shade — a refined duo made for a woman of taste.",
+          "A perfectly balanced silhouette: the structured jacket accentuates the shoulder line, while the asymmetric skirt adds smooth movement and elegance to the look. The top and bottom work as one refined set, yet each piece has its own character.",
+          "Premium wool fabric with a soft, warm feel.",
+          "An accent waist: the suit responds beautifully to a belt, forming a perfect silhouette.",
+          "A rich caramel color that flatters any skin tone.",
+          "A perfect fit on both the jacket and the skirt — the set creates the effect of an expensive, thoughtfully curated capsule.",
+          "Fabric: 75% natural wool.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "camel"
+        ]
+      },
+      "FR": {
+        "category": "Costumes",
+        "name": "Ensemble Camel avec Jupe",
+        "description": [
+          "Un costume en laine dans une teinte caramel — un duo raffiné conçu pour une femme de goût.",
+          "Une silhouette parfaitement équilibrée : la veste structurée accentue la ligne des épaules, tandis que la jupe asymétrique ajoute du mouvement fluide et de l'élégance au look. Le haut et le bas fonctionnent comme un seul ensemble raffiné, tout en gardant chacun son propre caractère.",
+          "Tissu en laine premium avec une sensation douce et chaude.",
+          "Une taille accentuée : le costume réagit magnifiquement à une ceinture, formant une silhouette parfaite.",
+          "Une riche couleur caramel qui flatte tous les tons de peau.",
+          "Une coupe parfaite tant pour la veste que pour la jupe — l'ensemble crée l'effet d'une capsule coûteuse et soigneusement pensée.",
+          "Tissu : 75% laine naturelle.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "camel"
+        ]
+      },
+      "UA": {
+        "category": "Костюми",
+        "name": "Camel костюм зі спідницею",
+        "description": [
+          "Вовняний костюм у відтінку карамелі — вишуканий дует, що створений для жінки зі смаком.",
+          "Ідеально збалансований силует: структурований жакет підкреслює лінію плечей, а асиметрична спідниця додає образу плавного руху та елегантності. Верх і низ працюють як один витончений комплект, але кожен елемент має власний характер.",
+          "Преміальна вовняна тканина з м'яким, теплим відчуттям.",
+          "Акцентна талія: костюм неймовірно реагує на ремінь, формуючи ідеальний силует.",
+          "Насичений карамельний колір, який компліментарний будь-якому тону шкіри.",
+          "Ідеальна посадка як у жакета, так і в спідниці — комплект створює ефект дорогої, продуманої капсули.",
+          "Тканина: 75% натуральної вовни у складі.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "кемел"
+        ]
+      },
+      "RU": {
+        "category": "Костюмы",
+        "name": "Camel костюм с юбкой",
+        "description": [
+          "Шерстяной костюм в оттенке карамели — изысканный дуэт, созданный для женщины со вкусом.",
+          "Идеально сбалансированный силуэт: структурированный жакет подчёркивает линию плеч, а асимметричная юбка добавляет образу плавного движения и элегантности. Верх и низ работают как единый изысканный комплект, но каждый элемент имеет свой характер.",
+          "Премиальная шерстяная ткань с мягким, тёплым ощущением.",
+          "Акцентная талия: костюм невероятно реагирует на ремень, формируя идеальный силуэт.",
+          "Насыщенный карамельный цвет, который комплиментарен любому тону кожи.",
+          "Идеальная посадка как у жакета, так и у юбки — комплект создаёт эффект дорогой, продуманной капсулы.",
+          "Ткань: 75% натуральной шерсти в составе.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "кэмел"
+        ]
+      }
+    }
+  },
+  {
+    "id": 405,
+    "price": 1800,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99545",
+    "color": "black",
+    "size": "XS S M L XL",
+    "category": "Sweaters",
+    "image": "/Sweaters/Lurex Cardigan/1.webp",
+    "images": [
+      "/Sweaters/Lurex Cardigan/2.webp",
+      "/Sweaters/Lurex Cardigan/3.webp",
+      "/Sweaters/Lurex Cardigan/4.webp",
+      "/Sweaters/Lurex Cardigan/5.webp",
+      "/Sweaters/Lurex Cardigan/6.webp",
+      "/Sweaters/Lurex Cardigan/7.webp",
+      "/Sweaters/Lurex Cardigan/8.webp",
+      "/Sweaters/Lurex Cardigan/9.webp"
+    ],
+    "colorImages": [
+      [
+        "/Sweaters/Lurex Cardigan/1.webp",
+        "/Sweaters/Lurex Cardigan/2.webp",
+        "/Sweaters/Lurex Cardigan/3.webp",
+        "/Sweaters/Lurex Cardigan/4.webp",
+        "/Sweaters/Lurex Cardigan/5.webp"
+      ],
+      [
+        "/Sweaters/Lurex Cardigan/6.webp",
+        "/Sweaters/Lurex Cardigan/7.webp",
+        "/Sweaters/Lurex Cardigan/8.webp",
+        "/Sweaters/Lurex Cardigan/9.webp"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Sweaters",
+        "name": "Lurex Cardigan",
+        "description": [
+          "Made for those who choose comfort but aren't ready to give up elegance. This cardigan combines soft warm knit with a delicate lurex shimmer, making the look both restrained and festive.",
+          "Textured knit creates beautiful volume and holds its shape, accentuating the waistline.",
+          "A waist accent with a decorative star clasp makes the silhouette refined and adds sophistication to the look.",
+          "¾ sleeves — the perfect length for ease of movement and a stylish appearance.",
+          "Lurex thread creates a light shimmer, visible in motion and under evening light.",
+          "Fabric: wool knit, 65% wool.",
+          "Color: black, gray.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "black",
+          "gray"
+        ]
+      },
+      "FR": {
+        "category": "Pulls",
+        "name": "Cardigan Lurex",
+        "description": [
+          "Conçu pour celles qui choisissent le confort sans renoncer à l'élégance. Ce cardigan associe une maille douce et chaude à un délicat scintillement lurex, rendant le look à la fois discret et festif.",
+          "La maille texturée crée un beau volume et garde sa forme, accentuant la ligne de taille.",
+          "Un accent à la taille avec une fermeture étoile décorative affine la silhouette et ajoute du raffinement au look.",
+          "Des manches ¾ — la longueur parfaite pour la liberté de mouvement et une allure élégante.",
+          "Le fil lurex crée un léger scintillement, visible en mouvement et sous la lumière du soir.",
+          "Tissu : maille de laine, 65% laine.",
+          "Couleur : noir, gris.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "noir",
+          "gris"
+        ]
+      },
+      "UA": {
+        "category": "Светри",
+        "name": "Кардиган із люрексом",
+        "description": [
+          "Створений для тих, хто обирає комфорт, але не готовий відмовлятися від елегантності. Цей кардиган — поєднання м'якого теплого трикотажу та делікатного мерехтіння люрексу, що робить образ водночас стриманим і святковим.",
+          "Фактурна в'язка створює красивий об'єм і тримає форму, підкреслюючи лінію талії.",
+          "Поясний акцент із декоративною застібкою-зіркою робить силует витонченим і додає образу вишуканості.",
+          "Рукав ¾ — ідеальна довжина для легкості рухів та стильного вигляду.",
+          "Люрекс у нитці створює легке сяйво, яке видно при русі та у вечірньому освітленні.",
+          "Тканина: вовняний трикотаж, 65% вовни.",
+          "Колір: чорний, сірий.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "чорний",
+          "сірий"
+        ]
+      },
+      "RU": {
+        "category": "Свитеры",
+        "name": "Кардиган с люрексом",
+        "description": [
+          "Создан для тех, кто выбирает комфорт, но не готов отказываться от элегантности. Этот кардиган — сочетание мягкого тёплого трикотажа и деликатного мерцания люрекса, что делает образ одновременно сдержанным и праздничным.",
+          "Фактурная вязка создаёт красивый объём и держит форму, подчёркивая линию талии.",
+          "Поясной акцент с декоративной застёжкой-звездой делает силуэт утончённым и добавляет образу изысканности.",
+          "Рукав ¾ — идеальная длина для лёгкости движений и стильного вида.",
+          "Люрекс в нити создаёт лёгкое сияние, заметное при движении и в вечернем освещении.",
+          "Ткань: шерстяной трикотаж, 65% шерсти.",
+          "Цвет: чёрный, серый.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "чёрный",
+          "серый"
+        ]
+      }
+    }
+  },
+  {
+    "id": 404,
+    "price": 5000,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99544",
+    "color": "beige",
+    "size": "XS S M L XL",
+    "category": "Costumes",
+    "image": "/Costumes/Asymmetric Pleated Suit/1.webp",
+    "images": [
+      "/Costumes/Asymmetric Pleated Suit/2.webp",
+      "/Costumes/Asymmetric Pleated Suit/3.webp",
+      "/Costumes/Asymmetric Pleated Suit/4.webp",
+      "/Costumes/Asymmetric Pleated Suit/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Costumes",
+        "name": "Asymmetric Suit",
+        "description": [
+          "A set made for evening outings and events where a flawless silhouette line matters.",
+          "A structured jacket with a shaped neckline accentuates the shoulders and forms an elegant waistline, while the asymmetric pleated skirt adds lightness and movement to the look.",
+          "A very feminine, elegant, and modern set that works as a complete look or as separate statement pieces in your wardrobe.",
+          "Perfect for holidays, events, photoshoots, and a smart-evening dress code.",
+          "Fabric: suiting, 75% viscose, 25% polyester.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "beige"
+        ]
+      },
+      "FR": {
+        "category": "Costumes",
+        "name": "Ensemble Asymétrique",
+        "description": [
+          "Un ensemble conçu pour les sorties en soirée et les événements où la perfection de la silhouette compte.",
+          "Une veste structurée à l'encolure dessinée accentue les épaules et forme une taille élégante, tandis que la jupe plissée asymétrique ajoute de la légèreté et du mouvement au look.",
+          "Un ensemble très féminin, élégant et moderne qui fonctionne comme une tenue complète ou comme des pièces fortes séparées dans votre garde-robe.",
+          "Parfait pour les fêtes, les événements, les séances photo et un dress code smart-evening.",
+          "Tissu : costume, 75% viscose, 25% polyester.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "beige"
+        ]
+      },
+      "UA": {
+        "category": "Костюми",
+        "name": "Костюм асиметричний",
+        "description": [
+          "Комплект, що створений для вечірніх виходів та подій, де важлива бездоганна лінія силуету.",
+          "Структурований жакет із фігурним вирізом підкреслює плечі та формує витончену талію, а асиметрична плісована спідниця додає образу легкості та руху.",
+          "Дуже жіночний, елегантний та сучасний сет, який працює як цілісний лук або як окремі виразні елементи у твоєму гардеробі.",
+          "Ідеальний для свят, івентів, фотосесій та smart-evening дрес-коду.",
+          "Тканина: костюмна, 75% віскози, 25% ПЕ.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "бежевий"
+        ]
+      },
+      "RU": {
+        "category": "Костюмы",
+        "name": "Костюм асимметричный",
+        "description": [
+          "Комплект, созданный для вечерних выходов и событий, где важна безупречная линия силуэта.",
+          "Структурированный жакет с фигурным вырезом подчёркивает плечи и формирует изящную талию, а асимметричная плиссированная юбка добавляет образу лёгкости и движения.",
+          "Очень женственный, элегантный и современный сет, который работает как цельный лук или как отдельные выразительные элементы в твоём гардеробе.",
+          "Идеальный для праздников, ивентов, фотосессий и smart-evening дресс-кода.",
+          "Ткань: костюмная, 75% вискозы, 25% ПЭ.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "бежевый"
+        ]
+      }
+    }
+  },
+  {
+    "id": 403,
+    "price": 3300,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99543",
+    "color": "white",
+    "size": "XS S M L XL",
+    "category": "Dresses",
+    "image": "/Dress/Off White Blazer Dress/1.webp",
+    "images": [
+      "/Dress/Off White Blazer Dress/2.webp",
+      "/Dress/Off White Blazer Dress/3.webp",
+      "/Dress/Off White Blazer Dress/4.webp",
+      "/Dress/Off White Blazer Dress/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Dresses",
+        "name": "Off White Dress",
+        "description": [
+          "A dress-jacket that combines the strength of a blazer with the delicacy of a dress. Made for festive evenings, events, and those moments when you want to look flawless without extra effort.",
+          "An elongated silhouette that creates a vertical line and elongates the figure.",
+          "Double-breasted closure with accent metal buttons.",
+          "A clean shoulder line and a perfect fit.",
+          "A dense, elegant fabric that holds its shape.",
+          "A length that allows it to be worn both as a dress and as an oversized jacket-dress.",
+          "Fabric: suiting, 75% viscose, 25% polyester.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "white"
+        ]
+      },
+      "FR": {
+        "category": "Robes",
+        "name": "Robe Off White",
+        "description": [
+          "Une robe-veste qui combine la force d'un blazer avec la délicatesse d'une robe. Conçue pour les soirées de fête, les événements et les moments où l'on veut paraître impeccable sans effort supplémentaire.",
+          "Une silhouette allongée qui crée une ligne verticale et étire la silhouette.",
+          "Fermeture croisée avec boutons métalliques accentués.",
+          "Une ligne d'épaule nette et une coupe parfaite.",
+          "Un tissu dense et élégant qui garde sa forme.",
+          "Une longueur qui permet de la porter à la fois comme robe et comme veste-robe surdimensionnée.",
+          "Tissu : costume, 75% viscose, 25% polyester.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "blanc"
+        ]
+      },
+      "UA": {
+        "category": "Сукні",
+        "name": "Сукня Off white",
+        "description": [
+          "Сукня-жакет, що поєднує в собі силу жакету та тендітність сукні. Створена для святкових вечорів, подій та тих моментів, коли хочеться виглядати бездоганно без зайвих зусиль.",
+          "Подовжений силует, що формує вертикаль і витягує фігуру.",
+          "Двобортне застібання з акцентними металевими ґудзиками.",
+          "Чітка лінія плеча та бездоганна посадка.",
+          "Щільна елегантна тканина, яка тримає форму.",
+          "Довжина, що дозволяє носити і як сукню, і як жакет-овердрес.",
+          "Тканина: костюмна, 75% віскози, 25% ПЕ.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "білий"
+        ]
+      },
+      "RU": {
+        "category": "Платья",
+        "name": "Платье Off white",
+        "description": [
+          "Платье-жакет, сочетающее в себе силу жакета и нежность платья. Создано для праздничных вечеров, событий и тех моментов, когда хочется выглядеть безупречно без лишних усилий.",
+          "Удлинённый силуэт, формирующий вертикаль и вытягивающий фигуру.",
+          "Двубортная застёжка с акцентными металлическими пуговицами.",
+          "Чёткая линия плеча и безупречная посадка.",
+          "Плотная элегантная ткань, которая держит форму.",
+          "Длина, позволяющая носить и как платье, и как жакет-овердресс.",
+          "Ткань: костюмная, 75% вискозы, 25% ПЭ.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "белый"
+        ]
+      }
+    }
+  },
+  {
+    "id": 402,
+    "price": 3510,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99542",
+    "color": "black",
+    "size": "XS S M L XL",
+    "category": "Costumes",
+    "image": "/Costumes/Noir Silk Set/1.webp",
+    "images": [
+      "/Costumes/Noir Silk Set/2.webp",
+      "/Costumes/Noir Silk Set/3.webp",
+      "/Costumes/Noir Silk Set/4.webp",
+      "/Costumes/Noir Silk Set/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Costumes",
+        "name": "Noir Set",
+        "description": [
+          "An elegant silk set made for those who value restrained luxury and a flawless silhouette. Soft, fluid silk beautifully drapes the figure, giving the look lightness and a noble shine — a case where minimalism looks effortlessly festive.",
+          "The blouse has a classic collar, an elongated placket line, and a perfect fit through the shoulders. A delicate satin sheen adds depth to the black color — restrained yet striking.",
+          "The midi skirt on a soft waistband continues the line of the blouse, forming a cohesive silhouette. The midi length makes the set versatile — for holidays, evening outings, or elegant everyday style.",
+          "The set can be worn together or styled separately — both pieces are self-sufficient enough to fit easily into any wardrobe.",
+          "Fabric: Armani silk.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "black"
+        ]
+      },
+      "FR": {
+        "category": "Costumes",
+        "name": "Ensemble Noir",
+        "description": [
+          "Un ensemble en soie élégant conçu pour celles qui apprécient un luxe discret et une silhouette impeccable. La soie douce et fluide drape magnifiquement la silhouette, apportant légèreté et un éclat noble au look — un cas où le minimalisme paraît sans effort festif.",
+          "Le chemisier a un col classique, une patte de boutonnage allongée et une coupe parfaite au niveau des épaules. Un délicat reflet satiné ajoute de la profondeur à la couleur noire — discret mais saisissant.",
+          "La jupe midi à ceinture souple prolonge la ligne du chemisier, formant une silhouette cohérente. La longueur midi rend l'ensemble polyvalent — pour les fêtes, les sorties en soirée ou un style quotidien élégant.",
+          "L'ensemble peut se porter en entier ou se combiner séparément — les deux pièces sont suffisamment autonomes pour s'intégrer facilement à toute garde-robe.",
+          "Tissu : soie Armani.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "noir"
+        ]
+      },
+      "UA": {
+        "category": "Костюми",
+        "name": "Комплект Noir",
+        "description": [
+          "Елегантний шовковий комплект, створений для тих, хто цінує стриману розкіш та бездоганний силует. М'який, текучий шовк красиво огортає фігуру й надає образу легкості та шляхетного блиску — саме той випадок, коли мінімалізм виглядає бездоганно святково.",
+          "Блуза з класичним коміром має подовжену лінію планки та ідеальну посадку по плечах. Делікатний сатиновий відблиск додає глибини чорному кольору — стримано, але ефектно.",
+          "Спідниця міді на м'якому поясі продовжує лінію блузи, утворюючи цілісний силует. Довжина міді робить комплект універсальним — для свят, вечірніх виходів чи елегантного повсякденного стилю.",
+          "Комплект можна носити разом або комбінувати окремо — обидві речі настільки самодостатні, що легко впишуться у будь-який гардероб.",
+          "Тканина: шовк Армані.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "чорний"
+        ]
+      },
+      "RU": {
+        "category": "Костюмы",
+        "name": "Комплект Noir",
+        "description": [
+          "Элегантный шёлковый комплект, созданный для тех, кто ценит сдержанную роскошь и безупречный силуэт. Мягкий, текучий шёлк красиво облегает фигуру и придаёт образу лёгкость и благородный блеск — именно тот случай, когда минимализм выглядит безупречно празднично.",
+          "Блуза с классическим воротником имеет удлинённую линию планки и идеальную посадку по плечам. Деликатный сатиновый отблеск добавляет глубины чёрному цвету — сдержанно, но эффектно.",
+          "Юбка миди на мягком поясе продолжает линию блузы, образуя цельный силуэт. Длина миди делает комплект универсальным — для праздников, вечерних выходов или элегантного повседневного стиля.",
+          "Комплект можно носить вместе или комбинировать отдельно — обе вещи настолько самодостаточны, что легко впишутся в любой гардероб.",
+          "Ткань: шёлк Армани.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "чёрный"
+        ]
+      }
+    }
+  },
+  {
+    "id": 401,
+    "price": 1840,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99541",
+    "color": "beige",
+    "size": "XS S M L XL",
+    "category": "Shirts",
+    "image": "/Shirts/Armani Silk Blouse with Tail/1.webp",
+    "images": [
+      "/Shirts/Armani Silk Blouse with Tail/2.webp",
+      "/Shirts/Armani Silk Blouse with Tail/3.webp",
+      "/Shirts/Armani Silk Blouse with Tail/4.webp",
+      "/Shirts/Armani Silk Blouse with Tail/5.webp",
+      "/Shirts/Armani Silk Blouse with Tail/6.webp",
+      "/Shirts/Armani Silk Blouse with Tail/7.webp",
+      "/Shirts/Armani Silk Blouse with Tail/8.webp"
+    ],
+    "colorImages": [
+      [
+        "/Shirts/Armani Silk Blouse with Tail/1.webp",
+        "/Shirts/Armani Silk Blouse with Tail/2.webp",
+        "/Shirts/Armani Silk Blouse with Tail/3.webp",
+        "/Shirts/Armani Silk Blouse with Tail/4.webp"
+      ],
+      [
+        "/Shirts/Armani Silk Blouse with Tail/5.webp",
+        "/Shirts/Armani Silk Blouse with Tail/6.webp",
+        "/Shirts/Armani Silk Blouse with Tail/7.webp",
+        "/Shirts/Armani Silk Blouse with Tail/8.webp"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Shirts",
+        "name": "Silk Blouse with Tail",
+        "description": [
+          "An exquisite silk blouse made for evening looks and festive moments. The soft silk shine beautifully catches the light, highlighting the femininity of every movement.",
+          "A wrap front and elongated ties form an elegant waistline.",
+          "Voluminous sleeves with ribbon ties add drama and lightness.",
+          "A delicate, smooth fabric — comfortable against the skin and creating a luxurious texture.",
+          "Fabric: Armani silk.",
+          "Color: beige, black.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "beige",
+          "black"
+        ]
+      },
+      "FR": {
+        "category": "Chemises",
+        "name": "Chemisier en Soie à Traîne",
+        "description": [
+          "Un chemisier en soie raffiné conçu pour les looks du soir et les moments festifs. Le doux éclat de la soie capte magnifiquement la lumière, soulignant la féminité de chaque mouvement.",
+          "Un devant cache-cœur et des liens allongés forment une taille élégante.",
+          "Des manches volumineuses à liens en ruban ajoutent du dramatique et de la légèreté.",
+          "Un tissu délicat et lisse — confortable contre la peau et créant une texture luxueuse.",
+          "Tissu : soie Armani.",
+          "Couleur : beige, noir.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "beige",
+          "noir"
+        ]
+      },
+      "UA": {
+        "category": "Блузи",
+        "name": "Шовкова блуза з хвостом",
+        "description": [
+          "Вишукана шовкова блуза, що створена для вечірніх образів і святкових моментів. М'яке шовкове сяйво красиво грає у світлі, підкреслюючи жіночність кожного руху.",
+          "Запах та подовжені зав'язки формують витончену лінію талії.",
+          "Об'ємні рукави зі стрічками додають драматичності та легкості.",
+          "Ніжна, гладка тканина — комфортна до тіла і створює ефект дорогої фактури.",
+          "Тканина: шовк Армані.",
+          "Колір: бежевий, чорний.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "бежевий",
+          "чорний"
+        ]
+      },
+      "RU": {
+        "category": "Блузы",
+        "name": "Шёлковая блуза с хвостом",
+        "description": [
+          "Изысканная шёлковая блуза, созданная для вечерних образов и праздничных моментов. Мягкий шёлковый блеск красиво играет на свету, подчёркивая женственность каждого движения.",
+          "Запах и удлинённые завязки формируют изящную линию талии.",
+          "Объёмные рукава с лентами добавляют драматичности и лёгкости.",
+          "Нежная, гладкая ткань — комфортная к телу и создающая эффект дорогой фактуры.",
+          "Ткань: шёлк Армани.",
+          "Цвет: бежевый, чёрный.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "бежевый",
+          "чёрный"
+        ]
+      }
+    }
+  },
+  {
     "id": 400,
     "price": 3100,
     "isNew": true,
