@@ -1,5 +1,406 @@
 const products = [
   {
+    "id": 400,
+    "price": 3100,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99540",
+    "color": "copper",
+    "size": "XS S",
+    "category": "Costumes",
+    "image": "/Costumes/Copper Sequin Set/1.webp",
+    "images": [
+      "/Costumes/Copper Sequin Set/2.webp",
+      "/Costumes/Copper Sequin Set/3.webp",
+      "/Costumes/Copper Sequin Set/4.webp",
+      "/Costumes/Copper Sequin Set/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Costumes",
+        "name": "Copper Sequin Set",
+        "description": [
+          "A striking festive set made for special occasions. Copper sequins with a deep metallic shine accentuate the silhouette and beautifully catch the light in motion.",
+          "Top: cropped cut.",
+          "A V-neckline at the front.",
+          "A fitted silhouette close to the body.",
+          "A soft stretch base, comfortable against the skin.",
+          "Skirt: midi length.",
+          "A side slit for ease of movement and a stylish accent.",
+          "An elastic waistband for a comfortable fit.",
+          "An even sequin shine along the entire length.",
+          "Fabric: copper sequin.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "copper"
+        ]
+      },
+      "FR": {
+        "category": "Costumes",
+        "name": "Ensemble Paillettes Cuivre",
+        "description": [
+          "Un ensemble de fête saisissant conçu pour les occasions spéciales. Les paillettes cuivrées à l'éclat métallique profond accentuent la silhouette et captent magnifiquement la lumière en mouvement.",
+          "Haut : coupe courte.",
+          "Un décolleté en V à l'avant.",
+          "Une silhouette ajustée près du corps.",
+          "Une base extensible douce, confortable contre la peau.",
+          "Jupe : longueur midi.",
+          "Une fente latérale pour la liberté de mouvement et une touche de style.",
+          "Une ceinture élastique pour un ajustement confortable.",
+          "Un éclat uniforme de paillettes sur toute la longueur.",
+          "Tissu : paillettes cuivre.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "cuivre"
+        ]
+      },
+      "UA": {
+        "category": "Костюми",
+        "name": "Мідний комплект",
+        "description": [
+          "Ефектний святковий комплект, створений для особливих подій. Мідна паєтка з глибоким металічним блиском підкреслює силует і красиво переливається в русі.",
+          "Топ: укорочений крій.",
+          "V-виріз спереду.",
+          "Щільна посадка по фігурі.",
+          "М'яка еластична основа, комфортна до тіла.",
+          "Спідниця: довжина міді.",
+          "Розріз збоку для зручності та акценту.",
+          "Еластичний пояс, що забезпечує комфортну посадку.",
+          "Рівномірне сяйво паєтки по всій довжині.",
+          "Тканина: мідна паєтка.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "мідний"
+        ]
+      },
+      "RU": {
+        "category": "Костюмы",
+        "name": "Медный комплект",
+        "description": [
+          "Эффектный праздничный комплект, созданный для особых событий. Медная пайетка с глубоким металлическим блеском подчёркивает силуэт и красиво переливается в движении.",
+          "Топ: укороченный крой.",
+          "V-вырез спереди.",
+          "Плотная посадка по фигуре.",
+          "Мягкая эластичная основа, комфортная к телу.",
+          "Юбка: длина миди.",
+          "Разрез сбоку для удобства и акцента.",
+          "Эластичный пояс, обеспечивающий комфортную посадку.",
+          "Равномерное сияние пайетки по всей длине.",
+          "Ткань: медная пайетка.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "медный"
+        ]
+      }
+    }
+  },
+  {
+    "id": 399,
+    "price": 1600,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99539",
+    "color": "black",
+    "size": "XS S M L XL",
+    "category": "Tops",
+    "image": "/Tops/Sequin Open Back Top/1.webp",
+    "images": [
+      "/Tops/Sequin Open Back Top/2.webp",
+      "/Tops/Sequin Open Back Top/3.webp",
+      "/Tops/Sequin Open Back Top/4.webp",
+      "/Tops/Sequin Open Back Top/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Tops",
+        "name": "Sequin Open Back Top",
+        "description": [
+          "A luxurious accent for your festive wardrobe. The top is made from shimmering fabric fully embroidered with sequins that beautifully catch the light.",
+          "The standout feature of this model is a striking open back tied with a ribbon, adding femininity and a touch of drama to the look.",
+          "Semi-sheer sleeves with sequins.",
+          "A fitted top that holds its shape well.",
+          "A deep open back with tie closure.",
+          "A comfortable fit with soft cuffs on the sleeves.",
+          "Fabric: black sequin.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "black"
+        ]
+      },
+      "FR": {
+        "category": "Hauts",
+        "name": "Haut Paillettes Dos Nu",
+        "description": [
+          "Un accent luxueux pour votre garde-robe de fête. Le haut est confectionné dans un tissu scintillant entièrement brodé de paillettes qui captent magnifiquement la lumière.",
+          "La particularité de ce modèle est un dos nu spectaculaire noué par un ruban, apportant féminité et une touche de dramatique au look.",
+          "Manches semi-transparentes avec paillettes.",
+          "Un haut ajusté qui garde bien sa forme.",
+          "Un dos profondément ouvert avec fermeture à nouer.",
+          "Une coupe confortable avec des poignets souples sur les manches.",
+          "Tissu : paillettes noires.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "noir"
+        ]
+      },
+      "UA": {
+        "category": "Топи",
+        "name": "Топ у паєтку з відкритою спинкою",
+        "description": [
+          "Розкішний акцент вашого святкового гардеробу. Топ створений із мерехтливого полотна, повністю розшитого паєтками, які красиво грають при будь-якому освітленні.",
+          "Особливість моделі — ефектна відкрита спинка, що зав'язується стрічкою, додаючи образу жіночності й легкої драматичності.",
+          "Напівпрозорі рукави з паєткою.",
+          "Щільний верх, що добре тримає форму.",
+          "Глибока відкрита спинка з зав'язками.",
+          "Комфортна посадка, м'які манжети на рукавах.",
+          "Тканина: чорна паєтка.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "чорний"
+        ]
+      },
+      "RU": {
+        "category": "Топы",
+        "name": "Топ в пайетку с открытой спиной",
+        "description": [
+          "Роскошный акцент вашего праздничного гардероба. Топ создан из мерцающего полотна, полностью расшитого пайетками, которые красиво играют при любом освещении.",
+          "Особенность модели — эффектная открытая спина, завязывающаяся лентой, добавляющая образу женственности и лёгкой драматичности.",
+          "Полупрозрачные рукава с пайеткой.",
+          "Плотный верх, хорошо держащий форму.",
+          "Глубокая открытая спина с завязками.",
+          "Комфортная посадка, мягкие манжеты на рукавах.",
+          "Ткань: чёрная пайетка.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "чёрный"
+        ]
+      }
+    }
+  },
+  {
+    "id": 398,
+    "price": 1080,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99538",
+    "color": "black",
+    "size": "XS S M L XL",
+    "category": "Tops",
+    "image": "/Tops/Sequin V-Neck Top/1.webp",
+    "images": [
+      "/Tops/Sequin V-Neck Top/2.webp",
+      "/Tops/Sequin V-Neck Top/3.webp",
+      "/Tops/Sequin V-Neck Top/4.webp",
+      "/Tops/Sequin V-Neck Top/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Tops",
+        "name": "Sequin V-Neck Top",
+        "description": [
+          "A top made for bold, statement looks.",
+          "The shimmer of sequins adds evening glamour, while the cropped length accentuates the waist and makes the silhouette more striking.",
+          "A luxurious sequin shine that catches the light with every movement.",
+          "A deep V-neckline — an elegant accent on the décolletage.",
+          "A cropped cut that pairs perfectly with high-waisted trousers or a skirt.",
+          "A soft stretch base for a comfortable fit.",
+          "Festive and evening-ready, yet versatile enough for stylish outings.",
+          "Fabric: black sequin.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "black"
+        ]
+      },
+      "FR": {
+        "category": "Hauts",
+        "name": "Haut Paillettes Col V",
+        "description": [
+          "Un haut conçu pour des looks audacieux et affirmés.",
+          "Le scintillement des paillettes ajoute une touche de glamour du soir, tandis que la longueur courte accentue la taille et rend la silhouette plus marquée.",
+          "Un éclat luxueux de paillettes qui capte la lumière à chaque mouvement.",
+          "Un décolleté en V profond — un accent élégant sur le décolleté.",
+          "Une coupe courte qui se marie parfaitement avec un pantalon ou une jupe taille haute.",
+          "Une base extensible douce pour un confort optimal.",
+          "Festif et idéal pour le soir, tout en restant polyvalent pour des sorties stylées.",
+          "Tissu : paillettes noires.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "noir"
+        ]
+      },
+      "UA": {
+        "category": "Топи",
+        "name": "Топ у паєтку",
+        "description": [
+          "Топ, який створений для сміливих, акцентних образів.",
+          "Мерехтіння паєток додає вечірньої розкоші, а укорочена довжина підкреслює талію та робить силует більш виразним.",
+          "Розкішне сяйво паєток, що переливається при кожному русі.",
+          "Глибоке V-декольте — елегантний акцент на зоні декольте.",
+          "Укорочений крій, який ідеально поєднується з високою посадкою брюк чи спідниці.",
+          "М'яка еластична основа для комфортної посадки.",
+          "Святковий, вечірній, але водночас універсальний для стильних виходів.",
+          "Тканина: чорна паєтка.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "чорний"
+        ]
+      },
+      "RU": {
+        "category": "Топы",
+        "name": "Топ в пайетку",
+        "description": [
+          "Топ, созданный для смелых, акцентных образов.",
+          "Мерцание пайеток добавляет вечерней роскоши, а укороченная длина подчёркивает талию и делает силуэт более выразительным.",
+          "Роскошное сияние пайеток, переливающееся при каждом движении.",
+          "Глубокое V-декольте — элегантный акцент на зоне декольте.",
+          "Укороченный крой, который идеально сочетается с высокой посадкой брюк или юбки.",
+          "Мягкая эластичная основа для комфортной посадки.",
+          "Праздничный, вечерний, но в то же время универсальный для стильных выходов.",
+          "Ткань: чёрная пайетка.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "чёрный"
+        ]
+      }
+    }
+  },
+  {
+    "id": 397,
+    "price": 1450,
+    "isNew": true,
+    "isTop": false,
+    "isSpecialOffer": false,
+    "isNewYearOffer": true,
+    "sku": "99537",
+    "color": "black",
+    "size": "XS S M L XL",
+    "category": "Tops",
+    "image": "/Tops/Sequin Long Sleeve Top/1.webp",
+    "images": [
+      "/Tops/Sequin Long Sleeve Top/2.webp",
+      "/Tops/Sequin Long Sleeve Top/3.webp",
+      "/Tops/Sequin Long Sleeve Top/4.webp",
+      "/Tops/Sequin Long Sleeve Top/5.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "translations": {
+      "EN": {
+        "category": "Tops",
+        "name": "Sequin Long Sleeve Top",
+        "description": [
+          "A top made for evenings when you want to shine — with a feeling of restrained luxury.",
+          "The light shimmer of sequins captivates at first glance, while stretch knit fabric provides comfort and a perfect fit.",
+          "A delicate sparkle that looks expensive without overloading the outfit.",
+          "A soft knit base — comfortable, pleasant to the touch, never itchy.",
+          "An elegant boat neckline that highlights the collarbone line.",
+          "A silhouette that pairs easily with any skirt or trousers.",
+          "A perfect choice for holidays, events, evening outings, or statement everyday looks.",
+          "Fabric: black sequin.",
+          "Season: autumn, winter, spring."
+        ],
+        "colors": [
+          "black"
+        ]
+      },
+      "FR": {
+        "category": "Hauts",
+        "name": "Haut Manches Longues Paillettes",
+        "description": [
+          "Un haut conçu pour les soirées où l'on veut briller — avec une sensation de luxe discret.",
+          "Le léger scintillement des paillettes séduit au premier regard, tandis que le tricot extensible assure confort et un ajustement parfait.",
+          "Un scintillement délicat qui paraît luxueux sans alourdir la tenue.",
+          "Une base en tricot doux — confortable, agréable au toucher, jamais irritante.",
+          "Une encolure bateau élégante qui met en valeur la ligne des clavicules.",
+          "Une silhouette qui se marie facilement avec n'importe quelle jupe ou pantalon.",
+          "Un choix parfait pour les fêtes, les événements, les sorties en soirée ou les looks du quotidien affirmés.",
+          "Tissu : paillettes noires.",
+          "Saison : automne, hiver, printemps."
+        ],
+        "colors": [
+          "noir"
+        ]
+      },
+      "UA": {
+        "category": "Топи",
+        "name": "Лонг у паєтку",
+        "description": [
+          "Топ, що створений для вечорів, де хочеться сяяти — але з відчуттям стриманої розкоші.",
+          "Легкий блиск паєток підкорює з першого погляду, а еластичний трикотаж забезпечує комфорт та ідеальну посадку по фігурі.",
+          "Делікатне мерехтіння, що виглядає дорого та не перевантажує образ.",
+          "М'який трикотажний базис — комфортний, приємний до тіла, не колеться.",
+          "Елегантний виріз човником, що підкреслює лінію ключиць.",
+          "Силует, який легко поєднується з будь-якими спідницями та брюками.",
+          "Ідеальний варіант для свят, подій, вечірніх виходів або акцентних повсякденних образів.",
+          "Тканина: чорна паєтка.",
+          "Сезон: осінь, зима, весна."
+        ],
+        "colors": [
+          "чорний"
+        ]
+      },
+      "RU": {
+        "category": "Топы",
+        "name": "Лонг в пайетку",
+        "description": [
+          "Топ, созданный для вечеров, где хочется сиять — но с ощущением сдержанной роскоши.",
+          "Лёгкий блеск пайеток покоряет с первого взгляда, а эластичный трикотаж обеспечивает комфорт и идеальную посадку по фигуре.",
+          "Деликатное мерцание, которое выглядит дорого и не перегружает образ.",
+          "Мягкий трикотажный базис — комфортный, приятный к телу, не колется.",
+          "Элегантный вырез лодочкой, подчёркивающий линию ключиц.",
+          "Силуэт, который легко сочетается с любыми юбками и брюками.",
+          "Идеальный вариант для праздников, событий, вечерних выходов или акцентных повседневных образов.",
+          "Ткань: чёрная пайетка.",
+          "Сезон: осень, зима, весна."
+        ],
+        "colors": [
+          "чёрный"
+        ]
+      }
+    }
+  },
+  {
     "id": 396,
     "price": 2100,
     "isNew": true,
