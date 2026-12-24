@@ -588,7 +588,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "discountPrice": 2980
   },
   {
     "id": 401,
@@ -701,7 +702,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "discountPrice": 1560
   },
   {
     "id": 400,
@@ -1002,7 +1004,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "discountPrice": 915
   },
   {
     "id": 397,
@@ -1102,7 +1105,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "discountPrice": 1230
   },
   {
     "id": 396,
@@ -1301,7 +1305,8 @@ const products = [
           "леопард"
         ]
       }
-    }
+    },
+    "discountPrice": 2760
   },
   {
     "id": 394,
@@ -1393,7 +1398,8 @@ const products = [
           "голубой"
         ]
       }
-    }
+    },
+    "discountPrice": 2980
   },
   {
     "id": 393,
@@ -1477,7 +1483,8 @@ const products = [
           "леопард"
         ]
       }
-    }
+    },
+    "discountPrice": 2845
   },
   {
     "id": 392,
@@ -1938,7 +1945,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1570
   },
   {
     "id": 386,
@@ -2276,7 +2284,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1825
   },
   {
     "id": 382,
@@ -2357,7 +2366,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2675
   },
   {
     "id": 381,
@@ -2660,7 +2670,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1570
   },
   {
     "id": 378,
@@ -2776,7 +2787,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3185
   },
   {
     "id": 377,
@@ -3442,7 +3454,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1825
   },
   {
     "id": 369,
@@ -3610,7 +3623,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4630
   },
   {
     "id": 367,
@@ -3795,7 +3809,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1100
   },
   {
     "id": 365,
@@ -4295,7 +4310,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2675
   },
   {
     "id": 359,
@@ -4378,7 +4394,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4425
   },
   {
     "id": 358,
@@ -4460,7 +4477,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1825
   },
   {
     "id": 357,
@@ -4920,7 +4938,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2610
   },
   {
     "id": 352,
@@ -5018,7 +5037,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1750
   },
   {
     "id": 351,
@@ -5122,7 +5142,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3535
   },
   {
     "id": 349,
@@ -5286,7 +5307,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4725
   },
   {
     "id": 341,
@@ -5453,7 +5475,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3535
   },
   {
     "id": 339,
@@ -5534,7 +5557,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2675
   },
   {
     "id": 338,
@@ -5846,7 +5870,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3270
   },
   {
     "id": 335,
@@ -9753,7 +9778,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1400
   },
   {
     "id": 284,
@@ -10199,7 +10225,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4290
   },
   {
     "id": 269,
@@ -11012,7 +11039,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": true
+    "isNewYearOffer": true,
+    "discountPrice": 1770
   },
   {
     "id": 233,
@@ -11376,7 +11404,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1750
   },
   {
     "id": 205,
@@ -11759,7 +11788,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1315
   },
   {
     "id": 102,
@@ -12424,7 +12454,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1495
   },
   {
     "id": 95,
@@ -13556,7 +13587,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1570
   },
   {
     "id": 161,
@@ -13864,7 +13896,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3440
   },
   {
     "id": 152,
@@ -16059,7 +16092,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2505
   },
   {
     "id": 114,
@@ -17191,7 +17225,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2960
   },
   {
     "id": 74,
@@ -18109,7 +18144,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2790
   },
   {
     "id": 46,

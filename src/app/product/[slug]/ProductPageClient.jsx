@@ -401,16 +401,18 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
                 {addToCartLabel}
               </button>
 
-              {status === "success" ? (
-                <p className="mt-3 text-sm text-emerald-600">
-                  {isUA ? "✅ Додано в кошик" : "✅ Added to cart"}
-                </p>
-              ) : null}
-              {status === "error" ? (
-                <p className="mt-3 text-sm text-red-500">
-                  {isUA ? "Помилка при додаванні в корзину" : "Error adding to cart"}
-                </p>
-              ) : null}
+              <div role="status" aria-live="polite">
+                {status === "success" ? (
+                  <p className="mt-3 text-sm text-emerald-600">
+                    {isUA ? "✅ Додано в кошик" : "✅ Added to cart"}
+                  </p>
+                ) : null}
+                {status === "error" ? (
+                  <p className="mt-3 text-sm text-red-500">
+                    {isUA ? "Помилка при додаванні в корзину" : "Error adding to cart"}
+                  </p>
+                ) : null}
+              </div>
             </div>
           </div>
         </div>

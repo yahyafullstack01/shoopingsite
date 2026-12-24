@@ -19,6 +19,7 @@ export function ProductColorSwatches({
   align = "md:text-left text-center",
 }) {
   if (!colors.length) return null;
+  const errorId = "color-error";
 
   return (
     <div className="mb-6 sm:mb-8">
@@ -37,6 +38,7 @@ export function ProductColorSwatches({
         className={`flex flex-wrap gap-3 sm:gap-2.5 ${rowJustify(align)}`}
         role="listbox"
         aria-label={label}
+        aria-describedby={error ? errorId : undefined}
       >
         {colors.map((c) => {
           const hex = approximateColorFromLabel(c);
@@ -73,7 +75,11 @@ export function ProductColorSwatches({
           );
         })}
       </div>
-      {error ? <p className="mt-2 text-sm text-red-500">{error}</p> : null}
+      {error ? (
+        <p id={errorId} role="alert" className="mt-2 text-sm text-red-500">
+          {error}
+        </p>
+      ) : null}
     </div>
   );
 }
@@ -94,6 +100,7 @@ export function ProductSizeButtons({
   align = "md:text-left text-center",
 }) {
   if (!sizes.length) return null;
+  const errorId = "size-error";
 
   return (
     <div className="mb-6 sm:mb-8">
@@ -112,6 +119,7 @@ export function ProductSizeButtons({
         className={`flex flex-wrap gap-2 ${rowJustify(align)}`}
         role="group"
         aria-label={label}
+        aria-describedby={error ? errorId : undefined}
       >
         {sizes.map((size) => (
           <button
@@ -125,7 +133,11 @@ export function ProductSizeButtons({
         ))}
       </div>
 
-      {error ? <p className="mt-2 text-sm text-red-500">{error}</p> : null}
+      {error ? (
+        <p id={errorId} role="alert" className="mt-2 text-sm text-red-500">
+          {error}
+        </p>
+      ) : null}
     </div>
   );
 }

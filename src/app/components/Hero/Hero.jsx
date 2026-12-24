@@ -73,13 +73,15 @@ export default function Hero() {
   const t = translateList("home", "hero");
   const isMobile = useIsMobile();
 
-  const slides = useMemo(
+  const mobileLike = isMobile === true;
+
+  const allSlides = useMemo(
     () => [
       {
         type: "image",
-        src: "/hoom/WinterCollection1-desk.webp?v=1",
-        mobileSrc: "/hoom/WinterCollection1-mobile.webp?v=1",
-        alt: "Latore Winter Collection banner",
+        src: "/hoom/NewYearSale1-desk.webp?v=1",
+        mobileSrc: "/hoom/NewYearSale1-mobile.webp?v=1",
+        alt: "Latore New Year Sale banner",
         ctaText: t[4],
         ctaHref: "/All-products",
         fit: "cover",
@@ -87,6 +89,7 @@ export default function Hero() {
         fitMobile: "cover",
         focusMobile: "center",
       },
+      // Video slide — mobile only (filtered out on desktop, see `slides` below).
       {
         type: "video",
         src: "/hoom/bannerblackvideo.mp4?v=9",
@@ -104,9 +107,21 @@ export default function Hero() {
       },
       {
         type: "image",
-        src: "/hoom/WinterCollection2-desk.webp?v=1",
-        mobileSrc: "/hoom/WinterCollection2-mobile.webp?v=1",
-        alt: "Latore Winter Collection banner",
+        src: "/hoom/NewYearSale2-desk.webp?v=1",
+        mobileSrc: "/hoom/NewYearSale2-mobile.webp?v=1",
+        alt: "Latore New Year Sale banner",
+        ctaText: t[4],
+        ctaHref: "/All-products",
+        fit: "cover",
+        focus: "center",
+        fitMobile: "cover",
+        focusMobile: "center",
+      },
+      {
+        type: "image",
+        src: "/hoom/NewYearSale3-desk.webp?v=1",
+        mobileSrc: "/hoom/NewYearSale3-mobile.webp?v=1",
+        alt: "Latore New Year Sale banner",
         ctaText: t[4],
         ctaHref: "/All-products",
         fit: "cover",
@@ -116,6 +131,12 @@ export default function Hero() {
       },
     ],
     [t]
+  );
+
+  // Desktop never sees the video slide — it stays mobile-only.
+  const slides = useMemo(
+    () => allSlides.filter((s) => mobileLike || s.type !== "video"),
+    [allSlides, mobileLike]
   );
 
   const [index, setIndex] = useState(0);
@@ -132,6 +153,12 @@ export default function Hero() {
   const next = () => setIndex((i) => (i + 1) % Math.max(slides.length, 1));
   const prev = () =>
     setIndex((i) => (i - 1 + Math.max(slides.length, 1)) % Math.max(slides.length, 1));
+
+  // Keep index in range when the slide count changes (e.g. mobile <-> desktop,
+  // since the video slide is filtered out on desktop).
+  useEffect(() => {
+    if (index >= slides.length) setIndex(0);
+  }, [slides.length, index]);
 
   useEffect(() => {
     if (isMobile === null) return;
@@ -214,7 +241,6 @@ export default function Hero() {
 
   const first = slides[0];
   const showSlider = hydrated && isMobile !== null;
-  const mobileLike = isMobile === true;
 
   return (
     <section
