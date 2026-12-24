@@ -114,11 +114,11 @@
     "color": "camel",
     "size": "XS S M L XL",
     "category": "Costumes",
-    "image": "/Costumes/Camel Wool Suit with Skirt/1.webp",
+    "image": "/Costumes/Camel Wool Suit with Skirt/3.webp",
     "images": [
       "/Costumes/Camel Wool Suit with Skirt/2.webp",
-      "/Costumes/Camel Wool Suit with Skirt/3.webp",
       "/Costumes/Camel Wool Suit with Skirt/4.webp",
+      "/Costumes/Camel Wool Suit with Skirt/1.webp",
       "/Costumes/Camel Wool Suit with Skirt/5.webp"
     ],
     "sizes": [
@@ -210,12 +210,12 @@
     "color": "black",
     "size": "XS S M L XL",
     "category": "Sweaters",
-    "image": "/Sweaters/Lurex Cardigan/1.webp",
+    "image": "/Sweaters/Lurex Cardigan/5.webp",
     "images": [
+      "/Sweaters/Lurex Cardigan/4.webp",
       "/Sweaters/Lurex Cardigan/2.webp",
       "/Sweaters/Lurex Cardigan/3.webp",
-      "/Sweaters/Lurex Cardigan/4.webp",
-      "/Sweaters/Lurex Cardigan/5.webp",
+      "/Sweaters/Lurex Cardigan/1.webp",
       "/Sweaters/Lurex Cardigan/6.webp",
       "/Sweaters/Lurex Cardigan/7.webp",
       "/Sweaters/Lurex Cardigan/8.webp",
@@ -223,11 +223,11 @@
     ],
     "colorImages": [
       [
-        "/Sweaters/Lurex Cardigan/1.webp",
+        "/Sweaters/Lurex Cardigan/5.webp",
+        "/Sweaters/Lurex Cardigan/4.webp",
         "/Sweaters/Lurex Cardigan/2.webp",
         "/Sweaters/Lurex Cardigan/3.webp",
-        "/Sweaters/Lurex Cardigan/4.webp",
-        "/Sweaters/Lurex Cardigan/5.webp"
+        "/Sweaters/Lurex Cardigan/1.webp"
       ],
       [
         "/Sweaters/Lurex Cardigan/6.webp",
@@ -1406,11 +1406,11 @@
     "color": "leopard",
     "size": "XS S M L XL",
     "category": "Costumes",
-    "image": "/Costumes/Leo Sequin Suit/1.webp",
+    "image": "/Costumes/Leo Sequin Suit/2.webp",
     "images": [
-      "/Costumes/Leo Sequin Suit/2.webp",
       "/Costumes/Leo Sequin Suit/3.webp",
       "/Costumes/Leo Sequin Suit/4.webp",
+      "/Costumes/Leo Sequin Suit/1.webp",
       "/Costumes/Leo Sequin Suit/5.webp"
     ],
     "sizes": [
