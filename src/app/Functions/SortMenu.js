@@ -34,15 +34,15 @@ export default function SortMenu({
   }, [isSortMenuOpen, toggleSortMenu]);
 
   return (
-    <div className="relative inline-block min-w-0 text-left" ref={rootRef}>
+    <div className="relative w-full min-w-0 text-left" ref={rootRef}>
       <button
         type="button"
         className="inline-flex w-full items-center justify-between gap-2 rounded-xl border border-gray-200 bg-white px-3 py-2.5 text-sm font-medium text-gray-900 transition hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-neutral-300 dark:border-gray-600 dark:bg-neutral-900 dark:text-white dark:hover:bg-neutral-800"
         onClick={toggleSortMenu}
         aria-expanded={isSortMenuOpen}
       >
-        <span className="truncate">
-          <span className="text-gray-500 dark:text-gray-400">
+        <span className="min-w-0 flex-1 truncate">
+          <span className="hidden text-gray-500 dark:text-gray-400 sm:inline">
             {(menuItems[0] || "Sort") + ": "}
           </span>
           {currentLabel}
@@ -64,7 +64,7 @@ export default function SortMenu({
 
       {isSortMenuOpen && (
         <div
-          className="absolute right-0 z-50 mt-2 w-56 origin-top-right rounded-xl border border-gray-200 bg-white py-1 shadow-lg dark:border-gray-600 dark:bg-neutral-900"
+          className="absolute right-0 z-50 mt-2 w-56 max-w-[calc(100vw-2rem)] origin-top-right rounded-xl border border-gray-200 bg-white py-1 shadow-lg dark:border-gray-600 dark:bg-neutral-900"
           role="menu"
         >
           {[

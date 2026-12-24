@@ -164,7 +164,7 @@ const ProductCard = ({ product, onClick, onAddToCart, priority = false }) => {
     <article className="flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-md ring-1 ring-black/5 transition-shadow duration-300 hover:shadow-lg dark:bg-[#0f172a] dark:ring-white/10">
       {/* Image opens product; arrows/dots/heart sit outside the Link so they only change media */}
       <figure
-        className="relative aspect-[3/4] w-full overflow-hidden bg-gray-200 dark:bg-gray-800"
+        className="group relative aspect-[3/4] w-full overflow-hidden bg-gray-200 dark:bg-gray-800"
         onTouchStart={onTouchStart}
         onTouchEnd={onTouchEnd}
       >
@@ -193,7 +193,7 @@ const ProductCard = ({ product, onClick, onAddToCart, priority = false }) => {
                   loading={priority && i === 0 ? "eager" : "lazy"}
                   fetchPriority={priority && i === 0 ? "high" : "auto"}
                   quality={70}
-                  className="object-cover"
+                  className="object-cover transition-transform duration-500 ease-out motion-safe:group-hover:scale-105"
                 />
               </div>
             );
@@ -318,7 +318,7 @@ const ProductCard = ({ product, onClick, onAddToCart, priority = false }) => {
         <button
           type="button"
           onClick={handleAddToCart}
-          className="mt-auto w-full rounded-xl bg-neutral-900 px-4 py-3 text-sm font-semibold tracking-wide text-white transition hover:bg-neutral-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-neutral-400 dark:bg-white dark:text-neutral-900 dark:hover:bg-gray-100"
+          className="mt-auto w-full rounded-xl bg-neutral-900 px-4 py-3 text-sm font-semibold tracking-wide text-white transition hover:bg-neutral-800 hover:shadow-md motion-safe:hover:scale-[1.02] focus:outline-none focus-visible:ring-2 focus-visible:ring-neutral-400 dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-200"
         >
           {cardTranslations.addToCart || "ADD TO CART"}
         </button>

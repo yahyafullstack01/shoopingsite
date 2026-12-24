@@ -1,9 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
+import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
-import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
+import { FaChevronLeft, FaChevronRight, FaMinus, FaPlus } from "react-icons/fa";
 import { useLanguage } from "../../Functions/useLanguage";
 import { getProductImageSrc } from "../../utils/productData";
 import { getCategoryPath } from "../../utils/categoryTranslation";
@@ -16,6 +17,8 @@ import {
   ProductSizeButtons,
 } from "../../components/ProductOptionPickers/ProductOptionPickers";
 import ProductCard from "../../components/products/ProductCard";
+
+const QuickAddModal = dynamic(() => import("../../components/QuickAddModal/QuickAddModal"));
 
 const MAX_GALLERY = 8;
 
@@ -45,6 +48,8 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
   const [sizeError, setSizeError] = useState("");
   const [slide, setSlide] = useState(0);
   const [status, setStatus] = useState(null); // "success" | "error" | null
+  const [isAddingToCart, setIsAddingToCart] = useState(false);
+  const [quickAddProduct, setQuickAddProduct] = useState(null);
 
   const menuItems = translateList("Catalogues", "header") || [];
   const formT = translateList("home", "infoForm") || {};
@@ -182,6 +187,7 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
   };
 
   const handleAddToCart = async () => {
+    if (isAddingToCart) return;
     let hasError = false;
     if (!selectedColor && translatedColors.length) {
       setColorError(formT.colorError || (isUA ? "Оберіть колір" : "Select a color"));
@@ -191,8 +197,14 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
       setSizeError(formT.sizeError || (isUA ? "Оберіть розмір" : "Select a size"));
       hasError = true;
     } else setSizeError("");
-    if (hasError) return;
+    if (hasError) {
+      document
+        .getElementById("product-options")
+        ?.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
 
+    setIsAddingToCart(true);
     const ok = await postToCart({
       product,
       selectedColor,
@@ -200,10 +212,12 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
       quantity,
     });
     setStatus(ok ? "success" : "error");
+    setIsAddingToCart(false);
   };
 
   const handleRelatedAddToCart = (arg) => {
     postToCart(arg).then((ok) => setStatus(ok ? "success" : "error"));
+    setQuickAddProduct(null);
   };
 
   const breadcrumbLabels = {
@@ -213,7 +227,7 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
 
   return (
     <div className="bg-gray-100 text-black dark:bg-black dark:text-white">
-      <div className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 md:px-8">
+      <div className="mx-auto w-full max-w-6xl px-4 py-6 pb-28 sm:px-6 md:px-8 lg:pb-6">
         {/* Breadcrumbs — also matches generateBreadcrumbSchema() JSON-LD in page.js */}
         <nav aria-label="Breadcrumb" className="mb-4 text-xs text-gray-500 dark:text-gray-400">
           <ol className="flex flex-wrap items-center gap-1">
@@ -251,7 +265,23 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
           {/* Gallery */}
           <div>
-            <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl bg-neutral-200 dark:bg-neutral-900">
+            <div
+              className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl bg-neutral-200 dark:bg-neutral-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 dark:focus-visible:ring-white"
+              role="group"
+              aria-roledescription="carousel"
+              aria-label={`${translatedName} photos`}
+              tabIndex={displayGallery.length > 1 ? 0 : -1}
+              onKeyDown={(e) => {
+                if (displayGallery.length <= 1) return;
+                if (e.key === "ArrowLeft") {
+                  e.preventDefault();
+                  go(-1);
+                } else if (e.key === "ArrowRight") {
+                  e.preventDefault();
+                  go(1);
+                }
+              }}
+            >
               <Image
                 src={displayGallery[slide] || displayGallery[0]}
                 alt={`${translatedName} ${slide + 1}`}
@@ -289,6 +319,8 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
                     key={src + i}
                     type="button"
                     onClick={() => goToSlide(i)}
+                    aria-label={`${translatedName} photo ${i + 1}`}
+                    aria-current={i === slide ? "true" : undefined}
                     className={`relative h-20 w-16 shrink-0 overflow-hidden rounded-lg transition ${
                       i === slide
                         ? "ring-2 ring-neutral-900 ring-offset-1 dark:ring-white"
@@ -321,7 +353,7 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
               {oldPrice != null ? (
                 <>
                   <span className="text-red-600">{price} UAH</span>{" "}
-                  <span className="font-normal text-neutral-400 line-through">{oldPrice} UAH</span>
+                  <span className="font-normal text-neutral-500 line-through dark:text-neutral-400">{oldPrice} UAH</span>
                 </>
               ) : (
                 <span>{price} UAH</span>
@@ -336,7 +368,7 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
               </div>
             ) : null}
 
-            <div className="mt-6">
+            <div id="product-options" className="mt-6">
               <ProductColorSwatches
                 label={menuItems[1] || "Color"}
                 colors={translatedColors}
@@ -365,17 +397,20 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
               />
 
               <div className="mb-6">
-                <label className="mb-2 block text-sm font-medium">{menuItems[4] || "Quantity"}</label>
+                <label htmlFor="product-quantity" className="mb-2 block text-sm font-medium">
+                  {menuItems[4] || "Quantity"}
+                </label>
                 <div className="inline-flex h-11 items-stretch overflow-hidden rounded-xl border border-neutral-200 bg-neutral-50 dark:border-neutral-700 dark:bg-neutral-900">
                   <button
                     type="button"
                     onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                    className="w-11 text-lg hover:bg-neutral-200 dark:hover:bg-neutral-800"
+                    className="grid w-11 place-items-center hover:bg-neutral-200 dark:hover:bg-neutral-800"
                     aria-label="Decrease quantity"
                   >
-                    –
+                    <FaMinus size={12} aria-hidden />
                   </button>
                   <input
+                    id="product-quantity"
                     type="number"
                     min="1"
                     value={quantity}
@@ -385,10 +420,10 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
                   <button
                     type="button"
                     onClick={() => setQuantity((q) => q + 1)}
-                    className="w-11 text-lg hover:bg-neutral-200 dark:hover:bg-neutral-800"
+                    className="grid w-11 place-items-center hover:bg-neutral-200 dark:hover:bg-neutral-800"
                     aria-label="Increase quantity"
                   >
-                    +
+                    <FaPlus size={12} aria-hidden />
                   </button>
                 </div>
               </div>
@@ -396,9 +431,11 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
               <button
                 type="button"
                 onClick={handleAddToCart}
-                className="w-full rounded-xl bg-neutral-900 px-4 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:bg-neutral-800 dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-200 sm:w-auto sm:px-8"
+                disabled={isAddingToCart}
+                aria-busy={isAddingToCart}
+                className="w-full rounded-xl bg-neutral-900 px-4 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:bg-neutral-800 hover:shadow-md motion-safe:hover:scale-[1.02] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:bg-neutral-900 disabled:hover:shadow-none disabled:hover:scale-100 dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-200 dark:disabled:hover:bg-white sm:w-auto sm:px-8"
               >
-                {addToCartLabel}
+                {isAddingToCart ? (isUA ? "Додаємо…" : "Adding…") : addToCartLabel}
               </button>
 
               <div role="status" aria-live="polite">
@@ -424,11 +461,50 @@ export default function ProductPageClient({ product, relatedProducts = [] }) {
             </h2>
             <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
               {relatedProducts.map((p) => (
-                <ProductCard key={p.id} product={p} onAddToCart={handleRelatedAddToCart} />
+                <ProductCard
+                  key={p.id}
+                  product={p}
+                  onAddToCart={() => setQuickAddProduct(p)}
+                />
               ))}
             </div>
           </section>
         ) : null}
+
+        {quickAddProduct ? (
+          <QuickAddModal
+            product={quickAddProduct}
+            onClose={() => setQuickAddProduct(null)}
+            onAddToCart={handleRelatedAddToCart}
+          />
+        ) : null}
+      </div>
+
+      {/* Sticky mobile Add-to-cart bar — keeps checkout reachable without scrolling back up */}
+      <div
+        className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-neutral-200 bg-white/95 px-4 py-3 backdrop-blur-sm [padding-bottom:max(0.75rem,env(safe-area-inset-bottom))] dark:border-neutral-800 dark:bg-black/95 lg:hidden"
+      >
+        <span className="text-sm font-semibold">
+          {oldPrice != null ? (
+            <>
+              <span className="text-red-600">{price} UAH</span>{" "}
+              <span className="font-normal text-neutral-500 line-through dark:text-neutral-400">
+                {oldPrice} UAH
+              </span>
+            </>
+          ) : (
+            <span>{price} UAH</span>
+          )}
+        </span>
+        <button
+          type="button"
+          onClick={handleAddToCart}
+          disabled={isAddingToCart}
+          aria-busy={isAddingToCart}
+          className="ml-auto flex-1 rounded-xl bg-neutral-900 px-4 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:bg-neutral-800 hover:shadow-md motion-safe:hover:scale-[1.02] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:bg-neutral-900 disabled:hover:shadow-none disabled:hover:scale-100 dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-200 dark:disabled:hover:bg-white"
+        >
+          {isAddingToCart ? (isUA ? "Додаємо…" : "Adding…") : addToCartLabel}
+        </button>
       </div>
     </div>
   );

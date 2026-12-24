@@ -369,7 +369,7 @@ export default function QuickAddModal({ product, onClose, onAddToCart }) {
             <button
               type="button"
               onClick={handleAddToCartClick}
-              className="flex-[1.4] rounded-xl bg-neutral-900 px-4 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:bg-neutral-800 dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-200"
+              className="flex-[1.4] rounded-xl bg-neutral-900 px-4 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:bg-neutral-800 hover:shadow-md motion-safe:hover:scale-[1.02] dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-200"
             >
               {addToCartLabel}
             </button>

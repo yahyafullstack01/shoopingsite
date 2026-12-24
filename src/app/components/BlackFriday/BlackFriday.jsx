@@ -68,7 +68,7 @@ export default function BlackFriday() {
   return (
     <section
       aria-labelledby="black-friday-heading"
-      className="bf-section relative isolate overflow-hidden text-[#f4f0ea]"
+      className="bf-section relative isolate overflow-hidden text-cream"
     >
       {/* Atmosphere */}
       <div className="absolute inset-0 -z-10">
@@ -88,7 +88,7 @@ export default function BlackFriday() {
       </div>
 
       <div className="mx-auto flex min-h-[78vh] w-full max-w-6xl flex-col justify-end px-5 pb-14 pt-24 sm:min-h-[70vh] sm:px-8 sm:pb-16 md:justify-center md:pb-20">
-        <p className="bf-fade-up mb-3 text-[11px] font-semibold uppercase tracking-[0.45em] text-[#c4a574] sm:text-xs">
+        <p className="bf-fade-up mb-3 text-[11px] font-semibold uppercase tracking-[0.45em] text-gold sm:text-xs">
           {brand}
         </p>
 
@@ -99,7 +99,7 @@ export default function BlackFriday() {
           {title}
         </h2>
 
-        <div className="bf-fade-up bf-delay-2 mt-5 h-px w-16 bg-[#c4a574] sm:w-24" />
+        <div className="bf-fade-up bf-delay-2 mt-5 h-px w-16 bg-gold sm:w-24" />
 
         <p className="bf-fade-up bf-delay-2 mt-5 max-w-md text-sm leading-relaxed text-white/75 sm:text-base">
           {subtitle}
@@ -146,7 +146,7 @@ export default function BlackFriday() {
           <button
             type="button"
             onClick={goShop}
-            className="group relative overflow-hidden bg-[#c4a574] px-8 py-3.5 text-sm font-semibold uppercase tracking-[0.18em] text-[#111] transition hover:bg-[#d4b888]"
+            className="group relative overflow-hidden bg-gold px-8 py-3.5 text-sm font-semibold uppercase tracking-[0.18em] text-[#111] transition hover:bg-gold-light"
           >
             <span className="relative z-10">{cta}</span>
             <span

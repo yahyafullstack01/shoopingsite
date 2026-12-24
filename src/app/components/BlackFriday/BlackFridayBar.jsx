@@ -16,13 +16,13 @@ export default function BlackFridayBar() {
   const shop = t.barCta || (isUA ? "Дивитися" : "Shop");
 
   return (
-    <div className="relative z-[60] bg-[#0a0a0a] text-[#f4f0ea]">
+    <div className="relative z-[60] bg-ink text-cream">
       <div className="mx-auto flex max-w-6xl items-center justify-center gap-3 px-4 py-2 text-center text-[11px] uppercase tracking-[0.22em] sm:text-xs">
-        <span className="text-[#c4a574]">●</span>
+        <span className="text-gold">●</span>
         <p className="truncate text-white/85">{message}</p>
         <Link
           href="/black-friday"
-          className="shrink-0 border-b border-[#c4a574]/70 pb-px text-[#c4a574] transition hover:text-white hover:border-white"
+          className="shrink-0 border-b border-gold/70 pb-px text-gold transition hover:text-white hover:border-white"
         >
           {shop}
         </Link>

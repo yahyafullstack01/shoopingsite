@@ -145,8 +145,8 @@ const NewYearOffersInfo = ({ products }) => {
           className="object-cover opacity-70 sm:hidden"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/10" />
-        <div className="relative z-10 px-5 text-center text-[#f4f0ea]">
-          <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.45em] text-[#c4a574] sm:text-xs">
+        <div className="relative z-10 px-5 text-center text-cream">
+          <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.45em] text-gold sm:text-xs">
             LATORE
           </p>
           <h2 className="text-3xl font-semibold uppercase tracking-wide sm:text-5xl">
@@ -195,7 +195,7 @@ const NewYearOffersInfo = ({ products }) => {
                   {isFav ? <FaHeart className="text-red-600" /> : <FaRegHeart />}
                 </button>
 
-                <span className="absolute top-2 left-2 rounded bg-[#0a0a0a] px-2 py-1 text-xs font-semibold uppercase tracking-wide text-[#c4a574]">
+                <span className="absolute top-2 left-2 rounded bg-ink px-2 py-1 text-xs font-semibold uppercase tracking-wide text-gold">
                   {newYearT.badge || "NEW YEAR"}
                 </span>
               </div>
@@ -221,7 +221,7 @@ const NewYearOffersInfo = ({ products }) => {
                   setSelectedProduct(product);
                   setShowModal(true);
                 }}
-                className="mt-3 w-full rounded bg-[#0a0a0a] py-2 text-sm font-semibold uppercase tracking-wide text-[#c4a574] transition hover:bg-neutral-900"
+                className="mt-3 w-full rounded bg-ink py-2 text-sm font-semibold uppercase tracking-wide text-gold transition hover:bg-neutral-900"
               >
                 {addToCartLabel}
               </button>

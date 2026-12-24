@@ -122,9 +122,9 @@ export default function BlackFridayInfo() {
   }, [productId, offerProducts]);
 
   return (
-    <section className="bg-[#0a0a0a] px-5 py-14 text-[#f4f0ea] transition-colors duration-300">
+    <section className="bg-ink px-5 py-14 text-cream transition-colors duration-300">
       <div className="mx-auto mb-10 max-w-4xl text-center">
-        <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.4em] text-[#c4a574]">
+        <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.4em] text-gold">
           LATORE
         </p>
         <h1 className="text-3xl font-semibold uppercase tracking-wide sm:text-4xl md:text-5xl">

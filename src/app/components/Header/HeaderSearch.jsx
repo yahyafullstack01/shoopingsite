@@ -154,7 +154,7 @@ export default function HeaderSearch({ isDarkMode }) {
         type="button"
         onClick={() => setOpen(true)}
         aria-label={t.aria}
-        className="p-2 rounded-full border border-gray-300 hover:bg-gray-200 dark:border-gray-700 dark:hover:bg-gray-600 transition duration-300"
+        className="flex h-11 w-11 items-center justify-center rounded-full border border-gray-300 hover:bg-gray-200 dark:border-gray-700 dark:hover:bg-gray-600 transition duration-300"
       >
         <FaSearch className="text-gray-900 dark:text-gray-300 text-sm sm:text-base" />
       </button>

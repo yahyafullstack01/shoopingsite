@@ -34,11 +34,15 @@ export default function CartIcon() {
 
   return (
     <div
-      className="relative p-1 sm:p-2 rounded-full border border-gray-300 hover:bg-gray-200 dark:border-gray-700 dark:hover:bg-gray-600 transition duration-300 text-xs sm:text-sm md:text-base lg:text-lg"
+      className="relative flex h-11 w-11 items-center justify-center rounded-full border border-gray-300 hover:bg-gray-200 dark:border-gray-700 dark:hover:bg-gray-600 transition duration-300"
       role="menuitem"
     >
-      <Link href="/Cart" aria-label="Перейти до корзини">
-        <FaShoppingCart size={16} />
+      <Link
+        href="/Cart"
+        aria-label="Перейти до корзини"
+        className="flex h-full w-full items-center justify-center"
+      >
+        <FaShoppingCart size={18} />
         {cartCount > 0 && (
           <span className="absolute -top-1 -right-2 bg-red-500 text-white rounded-full text-xs w-5 h-5 flex items-center justify-center">
             {cartCount}

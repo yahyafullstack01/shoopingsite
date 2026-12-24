@@ -15,6 +15,12 @@ export default {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        gold: {
+          DEFAULT: "#c4a574",
+          light: "#d4b888",
+        },
+        ink: "#0a0a0a",
+        cream: "#f4f0ea",
       },
       animation: {
         'fade-in-up': 'fadeInUp 0.3s ease-out',
