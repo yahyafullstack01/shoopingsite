@@ -1,5 +1,5 @@
 export const categoryKeys = [
-  "all", "new", "top-products", "costumes", "dresses", "shirts", "skirts",
+  "all", "new-year", "new", "top-products", "costumes", "dresses", "shirts", "skirts",
   "sweaters", "pants", "jackets", "tops", "outerwear", "shorts"
 ];
 
@@ -20,6 +20,7 @@ export const dedicatedCategoryKeys = [
 export const getCategoryPath = (key) => {
   const slug = (key || "").toLowerCase();
   if (!slug || slug === "all") return "/All-products";
+  if (slug === "new-year") return "/new-year-offers";
   if (dedicatedCategoryKeys.includes(slug)) return `/${slug}`;
   return `/All-products?category=${slug}`;
 };

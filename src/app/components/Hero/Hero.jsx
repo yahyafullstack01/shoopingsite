@@ -83,7 +83,7 @@ export default function Hero() {
         mobileSrc: "/hoom/NewYearSale1-mobile.webp?v=1",
         alt: "Latore New Year Sale banner",
         ctaText: t[4],
-        ctaHref: "/All-products",
+        ctaHref: "/special-offers",
         fit: "cover",
         focus: "center",
         fitMobile: "cover",
@@ -99,7 +99,7 @@ export default function Hero() {
         startAtSec: 2,
         alt: "Latore banner video",
         ctaText: t[4],
-        ctaHref: "/All-products",
+        ctaHref: "/new-year-offers",
         fit: "cover",
         focus: "center",
         fitMobile: "cover",
@@ -111,7 +111,7 @@ export default function Hero() {
         mobileSrc: "/hoom/NewYearSale2-mobile.webp?v=1",
         alt: "Latore New Year Sale banner",
         ctaText: t[4],
-        ctaHref: "/All-products",
+        ctaHref: "/new-year-offers",
         fit: "cover",
         focus: "center",
         fitMobile: "cover",
@@ -123,7 +123,7 @@ export default function Hero() {
         mobileSrc: "/hoom/NewYearSale3-mobile.webp?v=1",
         alt: "Latore New Year Sale banner",
         ctaText: t[4],
-        ctaHref: "/All-products",
+        ctaHref: "/new-year-offers",
         fit: "cover",
         focus: "center",
         fitMobile: "cover",
@@ -417,7 +417,10 @@ export default function Hero() {
                   </h1>
                 )}
                 {s.subtitle && (
-                  <p className="mt-2 text-sm drop-shadow sm:text-lg lg:text-2xl">
+                  <p
+                    className="mt-2 uppercase text-white/90 drop-shadow"
+                    style={{ fontSize: "11.3px", letterSpacing: "2.9px" }}
+                  >
                     {s.subtitle}
                   </p>
                 )}
@@ -426,7 +429,7 @@ export default function Hero() {
             {s.ctaText && s.ctaHref && (
               <a
                 href={s.ctaHref}
-                className="absolute left-1/2 top-[61%] z-10 -translate-x-1/2 -translate-y-1/2 inline-block rounded border border-white/60 bg-black/25 px-5 py-2 text-sm font-medium text-white backdrop-blur-[6px] hover:bg-black/35 focus:outline-none focus:ring-2 focus:ring-white/50 sm:text-base md:static md:left-auto md:top-auto md:mt-6 md:translate-x-0 md:translate-y-0"
+                className="absolute bottom-12 left-1/2 z-10 -translate-x-1/2 inline-block rounded border border-white/60 bg-black/25 px-5 py-2 text-sm font-medium text-white backdrop-blur-[6px] hover:bg-black/35 focus:outline-none focus:ring-2 focus:ring-white/50 sm:text-base md:bottom-10"
               >
                 {s.ctaText}
               </a>

@@ -61,7 +61,11 @@
         "heading": "New Year Collection",
         "subtitle": "Festive looks for the season ahead",
         "badge": "NEW YEAR",
-        "cta": "Shop the collection"
+        "cta": "Shop the collection",
+        "bar": "New Year Sale -15% at Latore — Dec 24 to Jan 10",
+        "barCta": "Shop",
+        "barCollection": "New Year 2027 Collection is here",
+        "barCollectionCta": "Explore"
       },
       "follow_us": ["Follow Us"],
       "Footer": ["Poltavskyi Shliakh St, 144 А Kharkiv", "Torhovyy Tsentr", "Kyyivsʹkyy Ivano Frankivsk"],
@@ -298,7 +302,7 @@
       ],
       "SizeCatalogue": [ "All", "S", "M", "L", "XL" ],
       "Categories": [
-        "All", "New", "Top products", "Costumes", "Dresses", "Shirts", "Skirts",
+        "All", "NEW YEAR -15%", "New", "Top products", "Costumes", "Dresses", "Shirts", "Skirts",
         "Sweaters",  "Pants", "Jackets", "Tops", "Outerwear", "Shorts "
       ],
       "PaginatedProducts": ["Prev", "Next"]
@@ -376,7 +380,11 @@
         "heading": "Новорічна колекція",
         "subtitle": "Святкові образи для прийдешнього сезону",
         "badge": "НОВИЙ РІК",
-        "cta": "До колекції"
+        "cta": "До колекції",
+        "bar": "Новорічний розпродаж -15% у Latore — з 24.12 до 10.01",
+        "barCta": "Дивитися",
+        "barCollection": "Новорічна колекція 2027 вже у Latore",
+        "barCollectionCta": "Переглянути"
       },
       "follow_us": ["Слідкуйте за нами"],
       "Footer": ["Вул.Полтавський шлях 144А Харків", "Торговий центр", "Київський Івано-Франківськ"],
@@ -616,7 +624,7 @@
       ],
       "SizeCatalogue": [ "Усі", "S", "M", "L", "XL" ],
       "Categories": [
-        "Усі", "Новинки", "Топ продажів", "Костюми", "Сукні", "Сорочки", "Спідниці",
+        "Усі", "НОВИЙ РІК -15%", "Новинки", "Топ продажів", "Костюми", "Сукні", "Сорочки", "Спідниці",
         "Светри", "Брюки", "Жакети", "Топи", "Верхній одяг", "Шорти"
       ],
       "PaginatedProducts": ["Попередня", "Наступна"]
@@ -706,7 +714,11 @@
         "heading": "Новогодняя коллекция",
         "subtitle": "Праздничные образы для нового сезона",
         "badge": "НОВЫЙ ГОД",
-        "cta": "К коллекции"
+        "cta": "К коллекции",
+        "bar": "Новогодняя распродажа -15% в Latore — с 24.12 по 10.01",
+        "barCta": "Смотреть",
+        "barCollection": "Новогодняя коллекция 2027 уже в Latore",
+        "barCollectionCta": "Смотреть"
       },
       "follow_us": ["Следите за нами"],
       "Footer": ["Ул. Полтавский шлях 144А Харьков", "Торговый центр", "Киевский Ивано-Франковск"],
@@ -956,7 +968,7 @@
       ],
       "SizeCatalogue": ["Все", "S", "M", "L", "XL"],
       "Categories": [
-        "Все", "Новинки", "Топ продаж", "Костюмы", "Платья", "Рубашки", "Юбки",
+        "Все", "НОВЫЙ ГОД -15%", "Новинки", "Топ продаж", "Костюмы", "Платья", "Рубашки", "Юбки",
         "Свитеры", "Брюки", "Жакеты", "Топы", "Верхняя одежда", "Шорты"
       ],
       "PaginatedProducts": ["Назад", "Далее"]

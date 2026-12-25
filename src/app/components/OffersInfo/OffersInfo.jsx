@@ -2,47 +2,36 @@
 
 import React, { useState, useEffect } from "react";
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useLanguage } from "../../Functions/useLanguage";
 import { handleContactButtonClick } from "../../utils/products";
-import Image from "next/image";
-const ProductBanner = dynamic(() => import("../../components/products/ProductBanner"));
+import { getProductImageSrc } from "../../utils/productData";
+import { getSessionId } from "../../utils/session";
+import { getBackendBaseUrl } from "../../utils/backendUrl";
+import { pushDataLayerEvent, toGtmItem } from "../../utils/gtm";
+import PaginatedProducts from "../../components/PaginatedProducts/PaginatedProducts";
+import Toast from "../../components/ToastCart/Toast";
 import products from "../../data/products";
 
-// допоміжна функція для вибору картинки
-const getProductSrc = (product) => {
-  const raw =
-    product.image ||
-    (Array.isArray(product.images) && product.images.length > 0
-      ? product.images[0]
-      : null) ||
-    "/placeholder/300x400.jpg";
-
-  if (typeof raw === "string") return raw;
-
-  if (raw && typeof raw === "object" && typeof raw.src === "string") {
-    return raw.src;
-  }
-
-  return "/placeholder/300x400.jpg";
-};
+const ProductBanner = dynamic(() => import("../../components/products/ProductBanner"));
 
 export default function OffersInfo() {
   const { translateList, language } = useLanguage();
-  const menuItems = translateList("SpecialOffers", "header");
+  const isUA = language === "UA";
+  const menuItems = translateList("SpecialOffers", "header") || [];
   const router = useRouter();
   const searchParams = useSearchParams();
 
-  const specialOffers = products.filter(
-    (product) => product.isSpecialOffer === true
-  );
+  const specialOffers = products.filter((product) => product.isSpecialOffer === true);
 
   const [selectedProduct, setSelectedProduct] = useState(null);
+  const [showToast, setShowToast] = useState(false);
+  const [lastProduct, setLastProduct] = useState(null);
 
-  // 🔹 беремо id з URL: /special-offers?product=219
+  // беремо id з URL: /special-offers?product=219
   const productId = searchParams.get("product");
 
-  // 🔹 коли змінюється ?product=... — оновлюємо selectedProduct
   useEffect(() => {
     if (productId) {
       const found = products.find((p) => String(p.id) === productId);
@@ -52,7 +41,6 @@ export default function OffersInfo() {
     }
   }, [productId]);
 
-  // клік по картці: оновлюємо URL і відкриваємо банер
   const handleProductClick = (product) => {
     router.push(`/special-offers?product=${product.id}`, { scroll: false });
     setSelectedProduct(product);
@@ -60,118 +48,161 @@ export default function OffersInfo() {
 
   const onContactClick = (selectedColor, selectedSize, quantity) => {
     if (selectedProduct) {
-      handleContactButtonClick(
-        router,
-        selectedProduct,
-        selectedColor,
-        selectedSize,
-        quantity,
-        language
-      );
+      handleContactButtonClick(router, selectedProduct, selectedColor, selectedSize, quantity, language);
     }
   };
 
-  // закриття банера: прибираємо ?product= з URL
   const handleCloseBanner = () => {
     const params = new URLSearchParams(searchParams.toString());
     params.delete("product");
     const query = params.toString();
-    router.push(
-      query ? `/special-offers?${query}` : "/special-offers",
-      { scroll: false }
-    );
+    router.push(query ? `/special-offers?${query}` : "/special-offers", { scroll: false });
     setSelectedProduct(null);
   };
 
+  // Same shape/behavior as AllProducts.jsx — keeps cart logic consistent
+  // across every listing page on the site.
+  const handleAddToCart = async (arg) => {
+    const sessionId = getSessionId();
+    if (!sessionId) {
+      alert(isUA ? "Не вдалося створити сесію. Спробуйте оновити сторінку." : "Could not create a session. Please refresh.");
+      return;
+    }
+
+    const product = arg?.product || arg;
+    const chosenColor = arg?.selectedColor || "";
+    const chosenSize = arg?.selectedSize || "";
+    const quantity = arg?.quantity || 1;
+    const name = product?.name || product?.title || "Unnamed Product";
+    const toNum = (v) => Number(String(v ?? "").replace(/[^\d.]/g, "")) || 0;
+
+    let listPrice;
+    let salePrice = null;
+    if (product?.oldPrice != null && toNum(product.oldPrice) > toNum(product.price)) {
+      listPrice = toNum(product.oldPrice);
+      salePrice = toNum(product.price);
+    } else if (
+      product?.discountPrice != null &&
+      toNum(product.discountPrice) > 0 &&
+      toNum(product.discountPrice) < toNum(product.price)
+    ) {
+      listPrice = toNum(product.price);
+      salePrice = toNum(product.discountPrice);
+    } else {
+      listPrice = toNum(product?.price);
+    }
+    const price = listPrice.toFixed(2);
+    const discountPrice = salePrice != null ? salePrice.toFixed(2) : null;
+
+    try {
+      const res = await fetch(`${getBackendBaseUrl()}/api/cart`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          sessionId,
+          productId: product?.id || "unknown",
+          name,
+          price,
+          discountPrice,
+          color: chosenColor,
+          size: chosenSize,
+          quantity,
+        }),
+      });
+
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        throw new Error(data.message || data.error || res.statusText || "Cart error");
+      }
+      pushDataLayerEvent("add_to_cart", {
+        currency: "UAH",
+        value: Number(discountPrice || price) * quantity,
+        items: [
+          toGtmItem(
+            { productId: product?.id, name, price: discountPrice || price },
+            { quantity, item_variant: chosenColor, item_size: chosenSize }
+          ),
+        ],
+      });
+      setLastProduct({
+        name,
+        price: discountPrice || price,
+        image: getProductImageSrc(product?.image),
+        quantity,
+      });
+      setShowToast(true);
+    } catch (err) {
+      console.error("❌ Add to cart error:", err);
+      alert(isUA ? "Помилка при додаванні в корзину" : "Error adding to cart");
+    }
+  };
+
   return (
-    <main className="dark:bg-gray-800 bg-[#fcf8f3] text-black dark:text-white min-h-screen px-4 py-8">
-      <header className="text-center">
-        <h1 className="text-3xl md:text-4xl font-bold mb-4">
-          {menuItems[0]}
-        </h1>
-        <p className="dark:text-gray-400 text:bg-black text-sm md:text-base mb-8">
-          {menuItems[1]}
-        </p>
-      </header>
+    <div className="bg-gray-100 text-black dark:bg-black dark:text-white min-h-screen">
+      <div className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 md:px-8">
+        <nav aria-label="Breadcrumb" className="mb-4 text-xs text-gray-500 dark:text-gray-400">
+          <ol className="flex flex-wrap items-center gap-1">
+            <li>
+              <Link href="/" className="hover:underline">
+                {isUA ? "Головна" : "Home"}
+              </Link>
+            </li>
+            <li aria-hidden>/</li>
+            <li className="text-gray-700 dark:text-gray-200" aria-current="page">
+              {menuItems[0] || (isUA ? "Спеціальні пропозиції" : "Special offers")}
+            </li>
+          </ol>
+        </nav>
 
-      {/* Якщо вибрано продукт, показуємо ProductBanner */}
-      {selectedProduct && (
-        <ProductBanner
-          selectedProduct={selectedProduct}
-          handleContactButtonClick={onContactClick}
-          onClose={handleCloseBanner}
-        />
-      )}
+        {selectedProduct && (
+          <ProductBanner
+            selectedProduct={selectedProduct}
+            handleContactButtonClick={onContactClick}
+            onClose={handleCloseBanner}
+            handleAddToCart={handleAddToCart}
+          />
+        )}
 
-      <section aria-labelledby="special-offers">
-        <h2 id="special-offers" className="sr-only">
-          {menuItems[2]}
-        </h2>
-        <div
-          className="bg-gray-100 dark:bg-gray-800 ml-8 max-h-[450px] md:max-h-[600px] overflow-y-scroll scrollbar-thin scrollbar-thumb-gray-700 scrollbar-track-gray-900 mb-8"
-          aria-label="Special offers list"
-          role="list"
-        >
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6 p-4">
-            {specialOffers.map((product) => {
-              const translatedName =
-                product.translations?.[language]?.name || product.title;
+        <header className="mb-6">
+          <h1 className="text-3xl sm:text-4xl font-semibold">
+            {menuItems[0] || (isUA ? "Спеціальні пропозиції" : "Special offers")}
+          </h1>
+          <p className="mt-2 text-sm text-gray-700 dark:text-gray-400 sm:text-base">
+            {menuItems[1] ||
+              (isUA
+                ? "Обмежені пропозиції на обрані товари — поки вони є в наявності."
+                : "Limited-time deals on selected items — while stock lasts.")}
+          </p>
+          <p className="mt-4 text-sm text-gray-700 dark:text-gray-400">
+            {specialOffers.length} {menuItems[2] || (isUA ? "товарів" : "products")}
+          </p>
+        </header>
 
-              const src = getProductSrc(product);
+        <section aria-labelledby="special-offers-list">
+          <h2 id="special-offers-list" className="sr-only">
+            {menuItems[2] || (isUA ? "Спеціальні пропозиції" : "Special offers")}
+          </h2>
 
-              return (
-                <article
-                  key={product.id}
-                  className="text-black bg-gray-100 dark:bg-white dark:text-black rounded shadow-lg hover:scale-105 transition-transform cursor-pointer"
-                  onClick={() => handleProductClick(product)}
-                  aria-labelledby={`product-title-${product.id}`}
-                  role="listitem"
-                >
-                  <div className="w-full h-[300px] sm:h-[350px] overflow-hidden rounded-t relative">
-                    <Image
-                      src={src}
-                      alt={`Preview of ${translatedName}`}
-                      width={300}
-                      height={350}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
+          {specialOffers.length === 0 ? (
+            <p className="rounded-2xl bg-white px-6 py-10 text-center text-gray-600 shadow-sm dark:bg-neutral-900 dark:text-gray-300">
+              {isUA
+                ? "Зараз немає активних спеціальних пропозицій. Перевірте пізніше."
+                : "There are no active special offers right now. Check back soon."}
+            </p>
+          ) : (
+            <PaginatedProducts
+              products={specialOffers}
+              productsPerPage={12}
+              onProductClick={handleProductClick}
+              onAddToCart={handleAddToCart}
+            />
+          )}
 
-                  <div className="p-2 sm:p-4 dark:bg-gray-200">
-                    <h3
-                      id={`product-title-${product.id}`}
-                      className="font-semibold text-sm sm:text-lg"
-                    >
-                      {translatedName}
-                    </h3>
-                    <div className="flex justify-between items-center">
-                      <p className="text-red-600 font-bold text-sm sm:text-base">
-                        Ціна: {product.discountPrice || product.price} UAH
-                      </p>
-                      {product.discountPrice && (
-                        <div className="flex gap-2 items-center">
-                          <p className="line-through text-gray-500 text-xs sm:text-sm">
-                            Ціна {product.price} UAH
-                          </p>
-                          <p className="text-green-600 text-xs sm:text-sm hidden">
-                            -
-                            {Math.round(
-                              ((product.price - product.discountPrice) /
-                                product.price) *
-                                100
-                            )}
-                            %
-                          </p>
-                        </div>
-                      )}
-                    </div>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-    </main>
+          {showToast && lastProduct && (
+            <Toast product={lastProduct} onClose={() => setShowToast(false)} />
+          )}
+        </section>
+      </div>
+    </div>
   );
 }

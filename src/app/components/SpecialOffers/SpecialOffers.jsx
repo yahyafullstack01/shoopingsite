@@ -25,9 +25,7 @@ export default function SpecialOffers() {
     <Image
       src="/hoom/special-offers.jpg"
       alt="Special Offers Image"
-      layout="responsive"
-      width={800}    // Базова ширина для збереження пропорцій
-      height={1000}  // Базова висота для збереження пропорцій (4:5)
+      fill
       style={{ objectFit: "cover" }}
       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 75vw, 50vw"
       className="rounded-lg"
