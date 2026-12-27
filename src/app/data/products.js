@@ -1667,7 +1667,7 @@ const products = [
     "price": 5210,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99521",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -1764,7 +1764,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4425
   },
   {
     "id": 388,
@@ -2472,7 +2473,7 @@ const products = [
     "price": 1900,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99511",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -2575,7 +2576,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1615
   },
   {
     "id": 379,
@@ -12795,7 +12797,9 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1530,
+    "isSpecialOffer": true
   },
   {
     "id": 192,
