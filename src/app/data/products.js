@@ -4,7 +4,7 @@ const products = [
     "price": 4400,
     "isNew": true,
     "isTop": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isNewYearOffer": true,
     "sku": "99547",
     "color": "graphite",
@@ -101,14 +101,15 @@ const products = [
           "графит"
         ]
       }
-    }
+    },
+    "discountPrice": 3740
   },
   {
     "id": 406,
     "price": 6300,
     "isNew": true,
     "isTop": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isNewYearOffer": true,
     "sku": "99546",
     "color": "camel",
@@ -197,14 +198,15 @@ const products = [
           "кэмел"
         ]
       }
-    }
+    },
+    "discountPrice": 5355
   },
   {
     "id": 405,
     "price": 1800,
     "isNew": true,
     "isTop": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isNewYearOffer": true,
     "sku": "99545",
     "color": "black",
@@ -316,14 +318,15 @@ const products = [
           "серый"
         ]
       }
-    }
+    },
+    "discountPrice": 1530
   },
   {
     "id": 404,
     "price": 5000,
     "isNew": true,
     "isTop": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isNewYearOffer": true,
     "sku": "99544",
     "color": "beige",
@@ -404,14 +407,15 @@ const products = [
           "бежевый"
         ]
       }
-    }
+    },
+    "discountPrice": 4250
   },
   {
     "id": 403,
     "price": 3300,
     "isNew": true,
     "isTop": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isNewYearOffer": true,
     "sku": "99543",
     "color": "white",
@@ -500,7 +504,8 @@ const products = [
           "белый"
         ]
       }
-    }
+    },
+    "discountPrice": 2805
   },
   {
     "id": 402,
@@ -710,7 +715,7 @@ const products = [
     "price": 3100,
     "isNew": true,
     "isTop": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isNewYearOffer": true,
     "sku": "99540",
     "color": "copper",
@@ -808,14 +813,15 @@ const products = [
           "медный"
         ]
       }
-    }
+    },
+    "discountPrice": 2635
   },
   {
     "id": 399,
     "price": 1600,
     "isNew": true,
     "isTop": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isNewYearOffer": true,
     "sku": "99539",
     "color": "black",
@@ -904,7 +910,8 @@ const products = [
           "чёрный"
         ]
       }
-    }
+    },
+    "discountPrice": 1360
   },
   {
     "id": 398,
@@ -1113,7 +1120,7 @@ const products = [
     "price": 2100,
     "isNew": true,
     "isTop": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isNewYearOffer": true,
     "sku": "99536",
     "color": "leopard",
@@ -1205,7 +1212,8 @@ const products = [
           "леопард"
         ]
       }
-    }
+    },
+    "discountPrice": 1785
   },
   {
     "id": 395,
@@ -1491,7 +1499,7 @@ const products = [
     "price": 3300,
     "isNew": true,
     "isTop": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isNewYearOffer": true,
     "sku": "99532",
     "color": "chocolate",
@@ -1571,14 +1579,15 @@ const products = [
           "шоколад"
         ]
       }
-    }
+    },
+    "discountPrice": 2805
   },
   {
     "id": 391,
     "price": 1400,
     "isNew": true,
     "isTop": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isNewYearOffer": true,
     "sku": "99531",
     "color": "chocolate",
@@ -1650,7 +1659,8 @@ const products = [
           "шоколад"
         ]
       }
-    }
+    },
+    "discountPrice": 1190
   },
   {
     "id": 390,
@@ -1761,7 +1771,7 @@ const products = [
     "price": 3200,
     "isTop": false,
     "isNew": true,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99519",
     "size": "XS S M L XL",
     "category": "Jackets",
@@ -1837,7 +1847,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2720
   },
   {
     "id": 387,
@@ -1953,7 +1964,7 @@ const products = [
     "price": 2300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99517",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -2028,14 +2039,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1955
   },
   {
     "id": 385,
     "price": 2300,
     "isTop": false,
     "isNew": true,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99516",
     "size": "XS S M L XL",
     "category": "Skirts",
@@ -2115,14 +2127,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1955
   },
   {
     "id": 384,
     "price": 5500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99515",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -2203,7 +2216,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4675
   },
   {
     "id": 383,
@@ -2374,7 +2388,7 @@ const products = [
     "price": 5300,
     "isTop": false,
     "isNew": true,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99512",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -2450,7 +2464,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4505
   },
   {
     "id": 380,
@@ -2795,7 +2810,7 @@ const products = [
     "price": 2300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99508",
     "size": "XS S M L XL",
     "category": "Skirts",
@@ -2870,14 +2885,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1955
   },
   {
     "id": 376,
     "price": 3500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99507",
     "size": "XS S M L XL",
     "category": "Jackets",
@@ -2952,14 +2968,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2975
   },
   {
     "id": 375,
     "price": 5800,
     "isTop": false,
     "isNew": true,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99506",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -3035,14 +3052,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4930
   },
   {
     "id": 374,
     "price": 3500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99505",
     "size": "XS S M L XL",
     "category": "Jackets",
@@ -3117,14 +3135,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2975
   },
   {
     "id": 373,
     "price": 2300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99504",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -3199,14 +3218,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1955
   },
   {
     "id": 372,
     "price": 5800,
     "isTop": false,
     "isNew": true,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99503",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -3286,14 +3306,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4930
   },
   {
     "id": 371,
     "price": 3300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99502",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -3373,7 +3394,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2805
   },
   {
     "id": 370,
@@ -3462,7 +3484,7 @@ const products = [
     "price": 3300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99500",
     "size": "XS S M L XL",
     "category": "Jackets",
@@ -3540,7 +3562,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2805
   },
   {
     "id": 368,
@@ -3631,7 +3654,7 @@ const products = [
     "price": 2300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99498",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -3707,7 +3730,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1955
   },
   {
     "id": 366,
@@ -3817,7 +3841,7 @@ const products = [
     "price": 6300,
     "isTop": false,
     "isNew": true,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99496",
     "size": "XS S M L XL",
     "category": "Outerwear",
@@ -3893,14 +3917,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 5355
   },
   {
     "id": 364,
     "price": 3100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99495",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -3975,14 +4000,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2635
   },
   {
     "id": 363,
     "price": 3800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99494",
     "size": "XS S M L XL",
     "category": "Jackets",
@@ -4058,14 +4084,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3230
   },
   {
     "id": 362,
     "price": 6200,
     "isTop": false,
     "isNew": true,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99493",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -4142,14 +4169,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 5270
   },
   {
     "id": 361,
     "price": 3600,
     "isTop": false,
     "isNew": true,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99492",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -4229,7 +4257,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3060
   },
   {
     "id": 360,
@@ -4485,7 +4514,7 @@ const products = [
     "price": 3150,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99488",
     "size": "XS S M L XL",
     "category": "Jackets",
@@ -4559,14 +4588,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2675
   },
   {
     "id": 356,
     "price": 5300,
     "isTop": false,
     "isNew": true,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99487",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -4642,14 +4672,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4505
   },
   {
     "id": 355,
     "price": 2150,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99486",
     "size": "XS S M L XL",
     "category": "Skirts",
@@ -4738,14 +4769,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1825
   },
   {
     "id": 354,
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99485",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -4836,7 +4868,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 353,
@@ -5150,7 +5183,7 @@ const products = [
     "price": 3500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99480",
     "size": "XS S M L XL",
     "category": "Outerwear",
@@ -5224,7 +5257,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2975
   },
   {
     "id": 348,
@@ -5315,7 +5349,7 @@ const products = [
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99472",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -5389,7 +5423,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 340,
@@ -5565,7 +5600,7 @@ const products = [
     "price": 5400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99469",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -5640,14 +5675,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4590
   },
   {
     "id": 337,
     "price": 2700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99468",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -5758,7 +5794,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2295
   },
   {
     "id": 336,
@@ -5878,7 +5915,7 @@ const products = [
     "price": 3700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99466",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -5981,14 +6018,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3145
   },
   {
     "id": 334,
     "price": 3200,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99465",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -6072,14 +6110,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2720
   },
   {
     "id": 333,
     "price": 4800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99464",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -6159,14 +6198,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4080
   },
   {
     "id": 332,
     "price": 3700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99463",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -6271,14 +6311,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3145
   },
   {
     "id": 331,
     "price": 3700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99462",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -6381,14 +6422,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3145
   },
   {
     "id": 330,
     "price": 1700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99461",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -6470,14 +6512,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1445
   },
   {
     "id": 329,
     "price": 2300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99460",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -6559,14 +6602,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1955
   },
   {
     "id": 328,
     "price": 2400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99459",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -6653,14 +6697,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2040
   },
   {
     "id": 327,
     "price": 6400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99458",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -6748,14 +6793,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 5440
   },
   {
     "id": 326,
     "price": 2000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99457",
     "size": "XS S M L XL",
     "category": "Skirts",
@@ -6839,14 +6885,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1700
   },
   {
     "id": 325,
     "price": 2000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99456",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -6930,14 +6977,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1700
   },
   {
     "id": 324,
     "price": 2400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99455",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -7020,14 +7068,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2040
   },
   {
     "id": 323,
     "price": 2400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99454",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -7110,14 +7159,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2040
   },
   {
     "id": 322,
     "price": 1600,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99453",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -7203,14 +7253,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1360
   },
   {
     "id": 321,
     "price": 1400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99452",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -7292,14 +7343,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1190
   },
   {
     "id": 320,
     "price": 3000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99451",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -7387,14 +7439,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2550
   },
   {
     "id": 319,
     "price": 4200,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99450",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -7478,14 +7531,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3570
   },
   {
     "id": 318,
     "price": 2000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99449",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -7568,14 +7622,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1700
   },
   {
     "id": 317,
     "price": 2300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99448",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -7659,14 +7714,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1955
   },
   {
     "id": 316,
     "price": 4100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99447",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -7754,14 +7810,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3485
   },
   {
     "id": 315,
     "price": 1700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99446",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -7844,14 +7901,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1445
   },
   {
     "id": 314,
     "price": 2300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99445",
     "size": "XS S M L XL",
     "category": "Skirts",
@@ -7938,14 +7996,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1955
   },
   {
     "id": 313,
     "price": 4000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99444",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -8033,14 +8092,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3400
   },
   {
     "id": 312,
     "price": 2600,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99443",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -8123,14 +8183,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2210
   },
   {
     "id": 311,
     "price": 5000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99442",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -8214,14 +8275,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4250
   },
   {
     "id": 310,
     "price": 3400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99441",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -8305,14 +8367,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2890
   },
   {
     "id": 309,
     "price": 2700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99440",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -8400,14 +8463,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2295
   },
   {
     "id": 308,
     "price": 2700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99439",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -8491,14 +8555,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2295
   },
   {
     "id": 307,
     "price": 3400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99438",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -8582,14 +8647,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2890
   },
   {
     "id": 306,
     "price": 4300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99437",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -8673,14 +8739,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3655
   },
   {
     "id": 305,
     "price": 4100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99436",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -8783,14 +8850,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3485
   },
   {
     "id": 304,
     "price": 4200,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99435",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -8874,14 +8942,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3570
   },
   {
     "id": 303,
     "price": 4100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99434",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -8961,14 +9030,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3485
   },
   {
     "id": 302,
     "price": 2000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99433",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -9042,14 +9112,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1700
   },
   {
     "id": 301,
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99432",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -9127,14 +9198,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 300,
     "price": 2400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99431",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -9241,14 +9313,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2040
   },
   {
     "id": 299,
     "price": 2900,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99430",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -9343,14 +9416,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2465
   },
   {
     "id": 298,
     "price": 1700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99429",
     "size": "XS S M L XL",
     "category": "Sweaters",
@@ -9426,14 +9500,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1445
   },
   {
     "id": 294,
     "price": 3000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99425",
     "size": "XS S M L XL",
     "category": "Jackets",
@@ -9511,14 +9586,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2550
   },
   {
     "id": 295,
     "price": 2800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99424",
     "size": "XS S M L XL",
     "category": "Jackets",
@@ -9596,14 +9672,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2380
   },
   {
     "id": 100,
     "price": 2100,
     "isTop": true,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98820",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -9684,7 +9761,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 286,
@@ -9786,7 +9864,7 @@ const products = [
     "price": 3100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99415",
     "size": "XS S M L XL",
     "category": "Jackets",
@@ -9874,14 +9952,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2635
   },
   {
     "id": 1,
     "price": 3700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99412",
     "size": "XS S M L XL",
     "category": "Outerwear",
@@ -9965,14 +10044,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3145
   },
   {
     "id": 282,
     "price": 3700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99422",
     "size": "XS S M L XL",
     "category": "Outerwear",
@@ -10051,14 +10131,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3145
   },
   {
     "id": 281,
     "price": 5600,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99421",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -10138,7 +10219,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4760
   },
   {
     "id": 270,
@@ -10233,7 +10315,7 @@ const products = [
     "price": 2000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99409",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -10313,14 +10395,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1700
   },
   {
     "id": 268,
     "price": 3200,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99408",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -10455,14 +10538,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2720
   },
   {
     "id": 267,
     "price": 2400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99407",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -10546,14 +10630,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2040
   },
   {
     "id": 266,
     "price": 3200,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99406",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -10633,14 +10718,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2720
   },
   {
     "id": 265,
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99405",
     "size": "XS S M L XL",
     "category": "Skirts",
@@ -10763,14 +10849,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 264,
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99404",
     "size": "XS S M L XL",
     "category": "Skirts",
@@ -10853,14 +10940,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 263,
     "price": 1500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99403",
     "size": "XS S M L XL",
     "category": "Sweaters",
@@ -10944,7 +11032,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1275
   },
   {
     "id": 253,
@@ -11047,7 +11136,7 @@ const products = [
     "price": 3100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99374",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -11135,14 +11224,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2635
   },
   {
     "id": 232,
     "price": 3500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99373",
     "size": "XS S M L XL",
     "category": "Jackets",
@@ -11238,14 +11328,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2975
   },
   {
     "id": 229,
     "price": 1700,
     "isTop": true,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99370",
     "size": "XS S M L XL",
     "category": "Sweaters",
@@ -11325,7 +11416,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1445
   },
   {
     "id": 222,
@@ -11412,7 +11504,7 @@ const products = [
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99347",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -11500,14 +11592,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 171,
     "price": 2300,
     "isTop": true,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98824",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -11587,14 +11680,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1955
   },
   {
     "id": 158,
     "price": 3100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98811",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -11689,7 +11783,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2635
   },
   {
     "id": 209,
@@ -11796,7 +11891,7 @@ const products = [
     "price": 2100,
     "isTop": true,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "45530",
     "size": "XS S M L XL",
     "category": "Skirts",
@@ -11867,14 +11962,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 201,
     "price": 5800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99343",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -11962,13 +12058,14 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4930
   },
   {
     "id": 13,
     "price": 3700,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "12345",
     "color": "beige",
     "size": "XS S M L XL",
@@ -12020,14 +12117,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3145
   },
   {
     "id": 36,
     "price": 1500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "12350",
     "color": "beige",
     "size": "XS S M L XL",
@@ -12129,14 +12227,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1275
   },
   {
     "id": 99,
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98819",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -12218,14 +12317,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 4,
     "price": 3100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "12345",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -12308,13 +12408,14 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2635
   },
   {
     "id": 30,
     "price": 2100,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isTop": false,
     "sku": "12346",
     "size": "XS S M L XL",
@@ -12368,7 +12469,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 27,
@@ -12462,7 +12564,7 @@ const products = [
     "price": 2400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98815",
     "size": "XS S M L XL",
     "category": "Skirts",
@@ -12513,14 +12615,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2040
   },
   {
     "id": 125,
     "price": 1800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67224",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -12572,14 +12675,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1530
   },
   {
     "id": 116,
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "33450",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -12631,7 +12735,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 14,
@@ -12697,7 +12802,7 @@ const products = [
     "price": 1900,
     "isTop": true,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99334",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -12776,14 +12881,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1615
   },
   {
     "id": 191,
     "price": 5600,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99333",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -12892,14 +12998,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4760
   },
   {
     "id": 190,
     "price": 6100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99332",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -12992,14 +13099,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 5185
   },
   {
     "id": 189,
     "price": 1700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99331",
     "size": "XS S M L XL",
     "category": "Sweaters",
@@ -13103,14 +13211,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1445
   },
   {
     "id": 26,
     "price": 2800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67896",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -13163,14 +13272,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2380
   },
   {
     "id": 182,
     "price": 2800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99324",
     "size": "XS S M L XL",
     "category": "Jackets",
@@ -13246,14 +13356,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2380
   },
   {
     "id": 181,
     "price": 5400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99323",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -13329,14 +13440,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4590
   },
   {
     "id": 180,
     "price": 5400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99322",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -13412,14 +13524,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4590
   },
   {
     "id": 178,
     "price": 2800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "99320",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -13499,7 +13612,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2380
   },
   {
     "id": 175,
@@ -13595,7 +13709,7 @@ const products = [
     "price": 5200,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98814",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -13706,14 +13820,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4420
   },
   {
     "id": 159,
     "price": 3100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98812",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -13797,7 +13912,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2635
   },
   {
     "id": 153,
@@ -13904,7 +14020,7 @@ const products = [
     "price": 4100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98805",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -13988,14 +14104,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3485
   },
   {
     "id": 151,
     "price": 5900,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98804",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -14075,14 +14192,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 5015
   },
   {
     "id": 147,
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98800",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -14174,14 +14292,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 146,
     "price": 4300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98799",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -14250,14 +14369,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3655
   },
   {
     "id": 145,
     "price": 4300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98798",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -14326,14 +14446,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3655
   },
   {
     "id": 144,
     "price": 3400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98797",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -14425,14 +14546,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2890
   },
   {
     "id": 143,
     "price": 3400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98796",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -14545,14 +14667,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2890
   },
   {
     "id": 142,
     "price": 3600,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67241",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -14643,14 +14766,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3060
   },
   {
     "id": 141,
     "price": 2900,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67240",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -14741,14 +14865,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2465
   },
   {
     "id": 140,
     "price": 3600,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67239",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -14856,14 +14981,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3060
   },
   {
     "id": 134,
     "price": 3500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67233",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -14915,14 +15041,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2975
   },
   {
     "id": 133,
     "price": 3100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67232",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -14988,14 +15115,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2635
   },
   {
     "id": 132,
     "price": 4000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67231",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -15063,14 +15191,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3400
   },
   {
     "id": 131,
     "price": 4300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67230",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -15157,14 +15286,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3655
   },
   {
     "id": 130,
     "price": 4000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67229",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -15273,14 +15403,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3400
   },
   {
     "id": 129,
     "price": 2000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67228",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -15332,14 +15463,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1700
   },
   {
     "id": 128,
     "price": 1800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67227",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -15391,14 +15523,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1530
   },
   {
     "id": 127,
     "price": 1800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67226",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -15449,14 +15582,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1530
   },
   {
     "id": 126,
     "price": 2000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67225",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -15508,14 +15642,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1700
   },
   {
     "id": 124,
     "price": 3900,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67223",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -15585,14 +15720,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3315
   },
   {
     "id": 123,
     "price": 4300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67222",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -15664,14 +15800,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3655
   },
   {
     "id": 122,
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67221",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -15723,14 +15860,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 120,
     "price": 2900,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67219",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -15835,14 +15973,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2465
   },
   {
     "id": 118,
     "price": 3700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67217",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -15945,14 +16084,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3145
   },
   {
     "id": 117,
     "price": 3600,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67216",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -16020,7 +16160,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3060
   },
   {
     "id": 115,
@@ -16100,7 +16241,7 @@ const products = [
     "price": 3500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "92110",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -16152,14 +16293,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2975
   },
   {
     "id": 113,
     "price": 4000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67214",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -16228,14 +16370,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3400
   },
   {
     "id": 112,
     "price": 4000,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67213",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -16301,14 +16444,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3400
   },
   {
     "id": 110,
     "price": 1900,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "78843",
     "size": "XS S M L XL",
     "category": "Shorts",
@@ -16360,14 +16504,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1615
   },
   {
     "id": 109,
     "price": 1700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "78842",
     "size": "XS S M L XL",
     "category": "Shorts",
@@ -16419,14 +16564,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1445
   },
   {
     "id": 108,
     "price": 1800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "78841",
     "size": "XS S M L XL",
     "category": "Shorts",
@@ -16478,14 +16624,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1530
   },
   {
     "id": 97,
     "price": 2800,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98817",
     "size": "XS S M L XL",
     "category": "Skirts",
@@ -16563,14 +16710,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2380
   },
   {
     "id": 92,
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98812",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -16663,14 +16811,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 91,
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98811",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -16759,14 +16908,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 90,
     "price": 2100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98810",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -16818,14 +16968,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 81,
     "price": 2400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98801",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -16875,14 +17026,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2040
   },
   {
     "id": 80,
     "price": 2400,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98800",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -16932,14 +17084,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2040
   },
   {
     "id": 79,
     "price": 2700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98799",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -16989,14 +17142,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2295
   },
   {
     "id": 78,
     "price": 1700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98798",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -17046,14 +17200,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1445
   },
   {
     "id": 77,
     "price": 4200,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98797",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -17105,14 +17260,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3570
   },
   {
     "id": 76,
     "price": 5100,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98796",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -17165,7 +17321,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 4335
   },
   {
     "id": 75,
@@ -17233,7 +17390,7 @@ const products = [
     "price": 2200,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98794",
     "size": "XS S M L XL",
     "category": "Pants",
@@ -17302,14 +17459,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1870
   },
   {
     "id": 72,
     "price": 1600,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98792",
     "size": "XS S M L XL",
     "category": "Tops",
@@ -17378,14 +17536,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1360
   },
   {
     "id": 63,
     "price": 2300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98784",
     "size": "XS S M L XL",
     "category": "Shirts",
@@ -17439,14 +17598,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1955
   },
   {
     "id": 62,
     "price": 4500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98783",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -17503,14 +17663,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3825
   },
   {
     "id": 57,
     "price": 3900,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98778",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -17581,14 +17742,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3315
   },
   {
     "id": 55,
     "price": 3700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98776",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -17688,14 +17850,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3145
   },
   {
     "id": 54,
     "price": 3700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98775",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -17757,14 +17920,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3145
   },
   {
     "id": 53,
     "price": 4300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98774",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -17826,14 +17990,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3655
   },
   {
     "id": 52,
     "price": 4300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98773",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -17919,14 +18084,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3655
   },
   {
     "id": 49,
     "price": 3500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98770",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -18030,7 +18196,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 2975
   },
   {
     "id": 47,
@@ -18152,7 +18319,7 @@ const products = [
     "price": 3835,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98767",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -18208,14 +18375,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3260
   },
   {
     "id": 45,
     "price": 3835,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98766",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -18323,14 +18491,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3260
   },
   {
     "id": 44,
     "price": 4300,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "98765",
     "size": "XS S M L XL",
     "category": "Dresses",
@@ -18420,14 +18589,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3655
   },
   {
     "id": 23,
     "price": 4200,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "67893",
     "size": "XS S M L XL",
     "category": "Costumes",
@@ -18474,13 +18644,14 @@ const products = [
         "color": "джинс"
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 3570
   },
   {
     "id": 28,
     "price": 2100,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isTop": false,
     "sku": "12345",
     "color": "red",
@@ -18534,13 +18705,14 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 29,
     "price": 2100,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "isTop": false,
     "sku": "12345",
     "color": "red",
@@ -18605,14 +18777,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1785
   },
   {
     "id": 37,
     "price": 1700,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "12351",
     "color": "black",
     "size": "XS S M L XL",
@@ -18690,14 +18863,15 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1445
   },
   {
     "id": 38,
     "price": 1500,
     "isTop": false,
     "isNew": false,
-    "isSpecialOffer": false,
+    "isSpecialOffer": true,
     "sku": "12352",
     "color": "black",
     "size": "XS S M L XL",
@@ -18749,7 +18923,8 @@ const products = [
         ]
       }
     },
-    "isNewYearOffer": false
+    "isNewYearOffer": false,
+    "discountPrice": 1275
   }
 ];
 
