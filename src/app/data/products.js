@@ -4974,7 +4974,7 @@ const products = [
       }
     },
     "isNewYearOffer": false,
-    "discountPrice": 2610
+    "discountPrice": 3610
   },
   {
     "id": 352,
